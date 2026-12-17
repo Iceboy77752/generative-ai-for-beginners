@@ -2,7 +2,8 @@ SYSTEM SPECIFICATION v1.9.1 — FINAL
 
 Documentary Production System
 
-Status: Final proposed operating specification
+Status: APPROVED BY OWNER — operational governing specification
+Approved: 2026-12-17
 Supersedes: SYSTEM SPECIFICATION v1.9
 Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
 ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
@@ -1061,7 +1062,7 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.9.1
+- Current system specification: v1.9.1 (approved by owner, operational)
 - Previous specification: v1.9
 - Current workflow stage: Stage 0
 - Topic selection: Open
