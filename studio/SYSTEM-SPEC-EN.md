@@ -1,4 +1,4 @@
-# SYSTEM SPECIFICATION — v1.4
+# SYSTEM SPECIFICATION — v1.5
 # Documentary channel production system — full architecture
 # For review by team members. English mirror of the Persian charter.
 #
@@ -6,7 +6,7 @@
 #   - COMMON RESEARCH STANDARD v1.2
 #   - ROLE BRIEF — ChatGPT v1.3 (with house-style calibration + Round 3 added)
 #   - ROLE BRIEF — Gemini v1.3
-#   - ROLE BRIEF — Meta AI v1.3
+#   - ROLE BRIEF — Meta AI v1.5 (execution layer added)
 # They are not restated here. This document covers the system around them.
 
 ## 1. IDENTITY
@@ -67,8 +67,24 @@ charter and archive.
 
 CHATGPT — Independent researcher, fact-checker, logical critic.
 GEMINI — Independent researcher, source discovery, alternate angles.
-META AI — Creative ideation, narrative critic. Supplies no facts; must list
-every factual assumption beneath its ideas for routing to verification.
+META AI — Two layers.
+  LAYER 1, CONDITIONAL: production-execution engine for video and animation,
+  but only when (a) the task is within its actual capabilities, (b) it can
+  produce the TYPE of output required, (c) the output suits the intended
+  production quality. It is NOT the visual production director, prompt writer
+  or animation planner. Owner and Claude decide what output is needed; Claude
+  writes the prompts and production directions; the owner may modify them or
+  add creative direction; Meta executes when technically capable. Meta may not
+  redefine the production requirements or substitute a different task. If it
+  cannot execute, it must say so plainly rather than return a description of
+  the output in place of the output.
+  LAYER 2, FALLBACK: creative ideation, alternative narrative possibilities,
+  narrative criticism, suggestions for alternative visual approaches.
+  Always: supplies no facts; must list every factual assumption beneath its
+  ideas for routing to verification.
+  Meta is NOT automatically responsible for all animation or video production.
+  Production planning, prompt preparation and coordination remain Claude's.
+  Final creative authority and approval remain the owner's.
 
 (Full duties and limits: the three ROLE BRIEFS you already hold.)
 
@@ -144,7 +160,7 @@ written by team members, may impose a parallel numbering scheme.
  8  Rewrite ......................................... Claude
  9  Narrow re-check of changed lines only ........... ChatGPT
     >>> GATE 3 — script lock ....................................... OWNER
-10  Visual production sheet ......................... Claude
+10  Visual production sheet + execution prompts ..... Claude
 11  Narrow check of new/changed visual elements ..... ChatGPT
 
 PASSAGE RULE: no stage begins before its preceding gate has been passed.
@@ -179,6 +195,31 @@ Both are deliberately narrow. Full re-verification does not justify its cost.
   - Stage 11: only visual and audio elements that are new or differ from the
     inline notes already cleared at stage 7. The production sheet is written by
     Claude, and self-review is the weakest form of review.
+
+### 6.3 HANDOFF TO EXECUTION (after stage 11 — NOT a numbered stage)
+
+Production execution sits outside the editorial pipeline and takes no number
+from stages 0-11. Order:
+
+1. Claude writes the prompts and production directions into the production
+   sheet (stage 10); they are verified at stage 11.
+2. The owner may modify them or add creative direction.
+3. For each production item, owner and Claude decide which engine executes it.
+   Meta is one option, not the default.
+4. Returned output is verified FOR TYPE before it enters production: is this
+   the requested artifact, or a description of it? A text storyboard is not a
+   clip. This check exists because a model asked for more than it can do will
+   usually return something — just not that thing.
+5. If an engine cannot execute, Claude reports what was not produced and why,
+   and proposes an alternative. No item is declared delivered without the
+   actual artifact.
+
+MANAGED CONFLICT: Meta is the narrative critic of the script at stage 7 and a
+possible producer of its visuals afterwards, so it may build what it has
+criticised. The conflict is mild but it is kept one-directional: Meta's
+narrative critique is always taken BEFORE any execution work is assigned to it.
+
+---
 
 ## 7. PROJECT ARCHIVE
 
