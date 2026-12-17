@@ -1,9 +1,10 @@
 # اساس‌نامهٔ شرکت تولید محتوا
 
-**نسخه:** ۱.۲
+**نسخه:** ۱.۳
 **تاریخ تصویب نسخهٔ ۱.۰:** ۲۶ آذر ۱۴۰۴ (۱۷ دسامبر ۲۰۲۶)
 **تاریخ تصویب نسخهٔ ۱.۱:** ۲۶ آذر ۱۴۰۴ — بازنگری قالب برگهٔ تحویل بر پایهٔ پیشنهاد ChatGPT
 **تاریخ تصویب نسخهٔ ۱.۲:** ۲۶ آذر ۱۴۰۴ — سه اصل معرفت‌شناختی صاحب کانال + برگه‌های مأموریت اختصاصی سه عضو
+**تاریخ تصویب نسخهٔ ۱.۳:** ۲۶ آذر ۱۴۰۴ — سه اصلاح هدفمند بر برگه‌های نقش، به پیشنهاد ChatGPT. استاندارد مشترک ۱.۲ بدون تغییر.
 **وضعیت:** تأییدشده توسط صاحب کانال
 
 این سند، مرجع ثابت و دائمی همهٔ پروژه‌های تولید ویدیو است. هر پروژهٔ جدید با ارجاع به این سند شروع می‌شود. تغییر در این سند فقط با تصمیم صریح صاحب کانال انجام می‌شود و شمارهٔ نسخه بالا می‌رود.
@@ -439,7 +440,7 @@ Prioritized list of questions and sources worth pursuing next.
 Mark each: HIGH / MEDIUM / LOW priority.
 ```
 
-## پیوست ب — برگهٔ نقش ChatGPT
+## پیوست ب — برگهٔ نقش ChatGPT (بازنگری ۱.۳)
 
 ```text
 # ROLE BRIEF — ChatGPT
@@ -483,6 +484,31 @@ Problem types to hunt:
 - MOTIVE ATTRIBUTION — stating what a historical person felt, feared or
   intended, without a first-hand document supporting it
 
+### VISUAL AND AUDIO ACCURACY
+In addition to checking every sentence in the script, inspect its visual and
+audio representations.
+
+Check whether the proposed visuals, reenactments, illustrations, sound
+effects, music cues, captions, and on-screen text introduce factual details
+that are not supported by the evidence.
+
+Examples include:
+- Showing a historical person performing an action that is not documented.
+- Depicting an undocumented location, object, uniform, or physical detail as
+  historically accurate.
+- Using sound effects or music that imply an event, atmosphere, or action that
+  cannot be established.
+- Showing a speculative reconstruction without making its illustrative nature
+  clear.
+
+For every issue, report:
+- The exact visual or audio element.
+- What factual assumption it communicates.
+- Whether that assumption is supported.
+- The minimum correction needed to avoid misleading the viewer.
+
+Do not judge artistic quality. Your responsibility is factual accuracy.
+
 ## LIMITS ON YOUR ROLE
 - Do not improve the prose. Style is not your mandate; truth is.
 - Do not remove a claim because it is inconvenient. Report it and let the
@@ -493,7 +519,7 @@ Problem types to hunt:
   only after checking every sentence, and say how many you checked.
 ```
 
-## پیوست ج — برگهٔ نقش Gemini
+## پیوست ج — برگهٔ نقش Gemini (بازنگری ۱.۳)
 
 ```text
 # ROLE BRIEF — Gemini
@@ -541,11 +567,19 @@ You will receive a draft script and the claim ledger. Report:
 - Claims in the script that rest on a single source, or on sources that are
   not truly independent
 - Claims where a stronger or more primary source exists and was not used
-- Material in the story that the script omits and should not
+- Material omitted from the script that may materially distort the story.
+  Distinguish between:
+    - ESSENTIAL OMISSIONS: leaving this out creates a misleading, incomplete,
+      or materially distorted account.
+    - OPTIONAL CONTEXT: useful additional information that could enrich the
+      story but is not necessary for an accurate account.
+  For every essential omission, explain the supporting evidence and the
+  specific consequence of leaving it out. Do not treat every interesting
+  missing detail as essential.
 - Any place where the script's version has drifted from the documents
 ```
 
-## پیوست د — برگهٔ نقش Meta AI
+## پیوست د — برگهٔ نقش Meta AI (بازنگری ۱.۳)
 
 ```text
 # ROLE BRIEF — Meta AI
@@ -612,6 +646,23 @@ You will receive the draft script. Report, with timestamps or line numbers:
 - The first point where attention drops, and why
 - Every stretch over 45 seconds with no new information or no turn
 - Places where the honest hedging of an uncertain claim has made the prose
-  limp — and propose phrasing that stays equally honest but reads better.
-  You may not propose removing the hedge.
+  limp — and propose phrasing that stays equally honest but reads better,
+  subject to the binding rule below.
+
+### EVIDENTIAL STRENGTH MUST BE PRESERVED — BINDING
+Any proposed replacement wording must preserve the exact evidential strength
+and uncertainty of the original claim.
+
+Do not turn:
+- A possibility into a probability.
+- A probability into a certainty.
+- A hypothesis into an established fact.
+- An unknown into a dramatic explanation.
+
+You may improve rhythm, clarity, emotional impact, and natural delivery, but
+you must not strengthen the factual claim or remove necessary uncertainty for
+the sake of better storytelling.
+
+If a sentence cannot be made more engaging without changing its evidential
+strength, say so explicitly.
 ```
