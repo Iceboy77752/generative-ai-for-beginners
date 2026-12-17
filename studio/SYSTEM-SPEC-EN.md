@@ -1,13 +1,18 @@
-SYSTEM SPECIFICATION v1.9 — FINAL
+SYSTEM SPECIFICATION v1.9.1 — FINAL
 
 Documentary Production System
 
 Status: Final proposed operating specification
-Supersedes: SYSTEM SPECIFICATION v1.8
+Supersedes: SYSTEM SPECIFICATION v1.9
 Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
 ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
 
-Revision note: v1.9 is a controlled revision of v1.8 applying the owner's
+Revision note: v1.9.1 applies one further owner clarification, to Section 5.1
+only: the classification of reliably refuted claims is made mandatory rather
+than conditional. No other section was modified. The version markers in this
+header and in Section 10 were updated accordingly.
+
+v1.9 was a controlled revision of v1.8 applying the owner's
 three further corrections: the B1/B2 claim-tier subdivision is removed and the
 official A-E classification restored unchanged, source independence becomes a
 separate Fact Ledger field rather than a tier, the relationship between Claim
@@ -372,14 +377,23 @@ REFUTED is not a new claim tier and must not be treated as synonymous with
 UNSUPPORTED. The two carry different evidentiary and narrative implications: an
 absence of support is not a demonstration of falsity.
 
-Where a refuted claim cannot appropriately receive an A-E classification,
-record:
+Mandatory classification of refuted claims
+
+Whenever a claim has been reliably refuted by credible evidence, record:
 
 - CLAIM TIER: N/A — REFUTED
 - EVIDENCE STATUS: REFUTED
 
-In every case of refutation, the Fact Ledger must preserve the original claim
-in its original wording, together with the evidence that refutes it.
+Do not assign Tier E to a claim merely because it has been refuted. Tier E is
+reserved for myths or unsupported claims that lack credible supporting
+evidence; it is not a substitute for the REFUTED evidence status.
+
+The original wording of the refuted claim and the evidence contradicting it
+must both be preserved in the Fact Ledger.
+
+This clarification does not change the official A-E classification or the
+binding research standard. It only removes ambiguity in the Fact Ledger's
+treatment of refuted claims.
 
 5.2 Source Tiers
 
@@ -1047,8 +1061,8 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.9
-- Previous specification: v1.8
+- Current system specification: v1.9.1
+- Previous specification: v1.9
 - Current workflow stage: Stage 0
 - Topic selection: Open
 - Factual research: Not started
