@@ -1,16 +1,20 @@
-SYSTEM SPECIFICATION v1.8 — FINAL
+SYSTEM SPECIFICATION v1.9 — FINAL
 
 Documentary Production System
 
 Status: Final proposed operating specification
-Supersedes: SYSTEM SPECIFICATION v1.7
+Supersedes: SYSTEM SPECIFICATION v1.8
 Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
 ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
 
-Revision note: v1.8 is a controlled revision of v1.7 applying the owner's
-authorized corrections A1-A4, B1-B5, C1-C2 and D1. All other sections and rules
-of v1.7 are preserved. No stage, gate, team member or binding document was
-added, removed or altered.
+Revision note: v1.9 is a controlled revision of v1.8 applying the owner's
+three further corrections: the B1/B2 claim-tier subdivision is removed and the
+official A-E classification restored unchanged, source independence becomes a
+separate Fact Ledger field rather than a tier, the relationship between Claim
+Tier and Evidence Status is made explicit, and the Stage 7 bullet lists are
+declared summaries that replace no requirement of the binding role briefs.
+All other sections and rules of v1.8 are preserved. No stage, gate, team member
+or binding document was added, removed or altered.
 
 ---
 
@@ -264,7 +268,17 @@ Claude alone maintains the official Fact Ledger.
 
 Researchers submit findings and evidence; they do not independently edit the official ledger.
 
-Every significant claim must have an identifiable status, supporting evidence, counter-evidence, and limitations. The evidence statuses UNSUPPORTED and REFUTED are defined in Section 5.1 and must never be recorded interchangeably.
+Every significant claim must have supporting evidence, counter-evidence, and limitations recorded.
+
+Separate Fact Ledger fields
+
+The Fact Ledger must maintain the following as SEPARATE fields. They answer different questions and must never be collapsed into one another:
+
+- CLAIM TIER: A-E, according to the binding COMMON RESEARCH STANDARD v1.2, or "N/A — REFUTED" in the case described in Section 5.1.
+- EVIDENCE STATUS: including UNSUPPORTED and REFUTED. These two must never be treated as synonymous.
+- SOURCE INDEPENDENCE: CONFIRMED or UNCONFIRMED, per Section 5.1.
+
+Definitions of these values are given in Section 5.1.
 
 4.4 Conflict Matrix Ownership
 
@@ -310,40 +324,62 @@ The following principles are mandatory.
 Every significant claim must be classified:
 
 - A — Documented fact: Supported by at least two genuinely independent Tier 1 or Tier 2 sources.
-- B1 — Prevailing consensus: A claim supported by a prevailing scholarly or scientific consensus but not meeting the strict requirements of Tier A.
-- B2 — Provisional evidence classification: A claim supported by potentially strong evidence whose source independence has not yet been sufficiently confirmed under the applicable research standard.
+- B — Prevailing consensus: A claim supported by a prevailing scholarly or historical consensus, but not meeting the strict requirements of Tier A.
 - C — Serious competing theory: A credible interpretation or theory with meaningful supporting evidence, but not established as fact.
 - D — Unproven hypothesis: A possibility or hypothesis lacking sufficient evidence.
 - E — Myth or unsupported claim: A claim lacking credible supporting evidence.
 
-Mandatory rules for Tier B:
+This is the official A-E classification of COMMON RESEARCH STANDARD v1.2,
+reproduced unchanged. This specification does not subdivide, extend or
+reinterpret it. Tier A requirements are not weakened or replaced.
 
-- B1 and B2 must be separately identified in the Fact Ledger.
-- B2 must not be presented as established consensus.
-- B2 cannot be upgraded to Tier A until the required source-independence checks are completed.
-- The existing Tier A requirements are not weakened or replaced.
-
-Ordering of confidence, highest to lowest: A, B1, B2, C, D, E. Where another
-section of this specification refers to a claim being above or below a tier,
-this ordering applies.
-
-Researcher labelling. The approved role briefs instruct researchers to label
-claims A-E. Researchers therefore report tier B without a subscript, together
-with the source-independence findings their brief already requires. Claude
-assigns B1 or B2 in the Fact Ledger at Stage 3 on the basis of those findings.
-The B1/B2 distinction is a Fact Ledger distinction and does not alter the
-labels required of researchers by their binding role briefs.
-
-REFUTED claims. A claim contradicted or refuted by reliable evidence is also
-excluded from factual assertion, but must be recorded in the Fact Ledger with
-the separate status REFUTED rather than UNSUPPORTED. These statuses must never
-be treated as equivalent because they carry different evidentiary and
-narrative implications.
-
-REFUTED is an evidence status, not a claim tier. No new claim tier is created
-for it.
+Ordering of confidence, highest to lowest: A, B, C, D, E. Where another section
+of this specification refers to a claim being above or below a tier, this
+ordering applies.
 
 These classifications must not be confused with source tiers.
+
+Source independence is not a claim tier
+
+Source independence is recorded in its own Fact Ledger field:
+
+- SOURCE INDEPENDENCE: CONFIRMED — the supporting sources have been checked and do not rest on a common origin.
+- SOURCE INDEPENDENCE: UNCONFIRMED — the check has not been completed, or its result is inconclusive.
+
+UNCONFIRMED source independence must be recorded as an EVIDENCE LIMITATION. It
+is not a claim tier, a tier subdivision, or a separate classification system.
+
+Under COMMON RESEARCH STANDARD v1.2 Rule 7, a claim whose source independence
+is unconfirmed cannot be awarded Tier A; it is capped at Tier B. That cap is
+the mechanism by which unconfirmed independence constrains confidence. No
+further tier machinery is required or permitted.
+
+Claim Tier and Evidence Status are separate fields
+
+- CLAIM TIER answers: how well is this claim evidenced, on the official A-E
+  scale of the binding standard?
+- EVIDENCE STATUS answers: what is the standing of the evidence itself —
+  including UNSUPPORTED and REFUTED?
+
+The two must be recorded separately in the Fact Ledger and must never be
+substituted for one another.
+
+UNSUPPORTED means no credible supporting evidence was found.
+
+REFUTED means reliable evidence contradicts or refutes the claim.
+
+REFUTED is not a new claim tier and must not be treated as synonymous with
+UNSUPPORTED. The two carry different evidentiary and narrative implications: an
+absence of support is not a demonstration of falsity.
+
+Where a refuted claim cannot appropriately receive an A-E classification,
+record:
+
+- CLAIM TIER: N/A — REFUTED
+- EVIDENCE STATUS: REFUTED
+
+In every case of refutation, the Fact Ledger must preserve the original claim
+in its original wording, together with the evidence that refutes it.
 
 5.2 Source Tiers
 
@@ -612,6 +648,13 @@ Responsible: ChatGPT, Gemini, and Meta AI
 
 The three reviewers examine the script independently.
 
+Non-replacement principle. The bullet lists below summarize each reviewer's
+responsibilities at this stage. They do not replace, narrow or override any
+requirement of the binding role briefs — ChatGPT ROLE BRIEF v1.3, Gemini ROLE
+BRIEF v1.3 and Meta AI ROLE BRIEF v1.6. Each reviewer must satisfy its complete
+role brief. Where a brief requires something these lists omit, the brief
+governs.
+
 ChatGPT:
 
 - Factual accuracy
@@ -632,6 +675,12 @@ Gemini:
 - Weak or incomplete explanations
 
 This distinction organizes the work; it does not prohibit Gemini from flagging an obvious factual error.
+
+Gemini must satisfy the complete Gemini ROLE BRIEF v1.3, including its Round 2
+SOURCE-GAP AUDIT. In particular, Gemini must distinguish ESSENTIAL OMISSIONS
+from OPTIONAL CONTEXT, and for every claimed essential omission must explain
+the supporting evidence and the specific narrative consequence of leaving it
+out. An interesting missing detail is not by itself an essential omission.
 
 Meta AI:
 
@@ -998,8 +1047,8 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.8
-- Previous specification: v1.7
+- Current system specification: v1.9
+- Previous specification: v1.8
 - Current workflow stage: Stage 0
 - Topic selection: Open
 - Factual research: Not started
