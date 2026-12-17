@@ -1,7 +1,8 @@
 # اساس‌نامهٔ شرکت تولید محتوا
 
-**نسخه:** ۱.۰
-**تاریخ تصویب:** ۲۶ آذر ۱۴۰۴ (۱۷ دسامبر ۲۰۲۶)
+**نسخه:** ۱.۱
+**تاریخ تصویب نسخهٔ ۱.۰:** ۲۶ آذر ۱۴۰۴ (۱۷ دسامبر ۲۰۲۶)
+**تاریخ تصویب نسخهٔ ۱.۱:** ۲۶ آذر ۱۴۰۴ — بازنگری قالب برگهٔ تحویل بر پایهٔ پیشنهاد ChatGPT
 **وضعیت:** تأییدشده توسط صاحب کانال
 
 این سند، مرجع ثابت و دائمی همهٔ پروژه‌های تولید ویدیو است. هر پروژهٔ جدید با ارجاع به این سند شروع می‌شود. تغییر در این سند فقط با تصمیم صریح صاحب کانال انجام می‌شود و شمارهٔ نسخه بالا می‌رود.
@@ -126,17 +127,33 @@
 ۶. مهلت/حجم: 
 ```
 
-### ۴.۴ — قالب ثابت «برگهٔ تحویل» (خروجی از هر عضو)
+### ۴.۴ — قالب ثابت «برگهٔ تحویل» (خروجی از هر عضو) — نسخهٔ ۱.۱
+
+هفت بخش. متن کامل و آمادهٔ ارسال، در پیوست الف است.
 
 ```
-۱. یافته‌های کلیدی — هر یافته با برچسب سطح A تا E
-۲. منابع — با درجهٔ ۱ تا ۴ و ارجاع دقیق (نام، تاریخ، لینک یا شمارهٔ صفحه)
+۱. یافته‌های کلیدی — در دو عمق:
+   ۱الف. ادعاهای باربر — فرم کامل:
+         ادعا / سطح A–E / مبنای اولیه یا ثانویه / شواهد پشتیبان /
+         منبع با لینک / شواهد مخالف / محدودیت و دامنهٔ قطعیت
+   ۱ب.  ادعاهای زمینه‌ای — فرم کوتاه: ادعا | سطح | یک منبع
+۲. منابع — عنوان / نویسنده یا مؤسسه / تاریخ انتشار / لینک یا ارجاع دقیق /
+   درجهٔ ۱–۴ / اولیه یا ثانویه / تاریخ بازیابی / کدام ادعا را پشتیبانی می‌کند
 ۳. آنچه نتوانستم تأیید کنم
 ۴. آنچه با روایت رایج تناقض دارد
 ۵. پرسش‌های باز
+۶. اختلاف میان منابع من — بدون انتخاب برنده
+۷. پیشنهاد برای تحقیق تکمیلی — مشورتی، با اولویت‌بندی
 ```
 
-بندهای ۳ و ۴ **اجباری** هستند. عضوی که بنویسد «همه چیز تأیید شد»، کارش ناقص است و برگه‌اش برگردانده می‌شود.
+**تعریف ادعای باربر:** هر ادعایی که در ویدیو با سطح A یا B بیان می‌شود، یا اگر غلط از آب درآید ویدیو می‌شکند. بقیه زمینه‌ای‌اند.
+
+**قواعد الزام‌آور این قالب:**
+- بندهای ۳، ۴ و ۶ اجباری‌اند. «چیزی برای گزارش نبود» برگهٔ ناقص است؛ اگر جست‌وجو شد و چیزی نبود، همین را بنویس.
+- **فیلد شواهد مخالف اجباری است.** خالی گذاشتنش مجاز نیست. اگر چیزی یافت نشد، بنویس «جست‌وجو شد، یافت نشد». این فیلد سدِّ سوگیری تأیید است.
+- **عضو حق حل کردن اختلاف را ندارد.** در بند ۶ هر دو موضع و قوت منابع هر طرف گزارش می‌شود و بس. داوری اختلاف، کار مدیر پروژه در بخش ۴.۶ است.
+- بند ۷ **مشورتی** است. تصمیم دربارهٔ دور دوم تحقیق، ایست تصمیم ۱ و متعلق به صاحب کانال است.
+- زبان برگهٔ تحویل **انگلیسی** است. ترجمه به فارسی فقط در مرحلهٔ ۵ (نگارش سناریو) انجام می‌شود.
 
 ### ۴.۵ — دفتر ادعاها (Fact Ledger) — نگهدارنده: Claude
 
@@ -178,6 +195,8 @@
 | **۲** | دانشنامه‌های معتبر، موزه‌ها، نشریات علمی شناخته‌شده | قابل‌قبول برای ادعای مهم |
 | **۳** | رسانه‌های خبری معتبر | فقط برای رویدادهای معاصر |
 | **۴** | ویکی‌پدیا، وبلاگ، ویدیوی یوتیوب | **فقط سرنخ برای یافتن منبع — هرگز خودِ منبع** |
+
+**اصلاح نسخهٔ ۱.۱ — درجه و دست‌اولی دو محور مستقل‌اند.** درجهٔ ۱ تا ۴ کیفیت منبع را می‌سنجد، نه فاصله‌اش از رویداد را. یک مقالهٔ داوری‌شدهٔ ۲۰۲۲ دربارهٔ رویدادی در ۱۹۴۸، درجهٔ ۱ است اما **ثانویه**. گزارش پلیسِ همان سال، شاید درجهٔ ۱ و **اولیه** باشد. هر منبع باید هر دو برچسب را بگیرد. ادعای سطح A ترجیحاً دست‌کم یک منبع **اولیه** داشته باشد.
 
 ### ۵.۳ — ممنوعیت‌های نگارشی
 
@@ -247,3 +266,119 @@ studio/projects/[شماره]-[نام-کوتاه]/
 ---
 
 *پایان اساس‌نامه — نسخهٔ ۱.۰*
+
+---
+
+## پیوست الف — متن آمادهٔ ارسال «برگهٔ تحویل» (نسخهٔ ۱.۱)
+
+این متن عیناً به هر عضو داده می‌شود، همراه با برگهٔ مأموریتِ آن پروژه.
+
+```text
+# RESEARCH DELIVERABLE — Project [##] — [Topic]
+
+Member: [ChatGPT / Gemini / Meta AI]
+Role in this mission: [Independent research / Line-by-line verification / Creative critique]
+Date:
+
+OUTPUT LANGUAGE: English. Sources and findings stay in English.
+Translation into Persian happens later, at the script stage — not here.
+
+## BINDING RULES
+
+1. Do not resolve disagreements between sources. Report every position
+   with the strength of each side's sources. Picking a winner is not your job.
+2. Sections 3, 4 and 6 are mandatory. "Nothing to report" is an incomplete
+   deliverable. If you searched and found nothing, write "searched, none found."
+3. The counter-evidence field is mandatory for every load-bearing claim.
+   Leaving it blank is not permitted.
+4. Tier-4 sources (Wikipedia, blogs, YouTube) are LEADS ONLY. Never cite one
+   as the source for a claim — use it to find the real source, then cite that.
+5. Do not fill gaps with inference presented as fact. An unknown is a finding.
+6. Section 7 is advisory only. The decision on further research belongs to
+   the channel owner, not to you and not to the project manager.
+
+## CLAIM TIERS — label every claim
+
+A — documented fact: two independent tier-1 or tier-2 sources
+B — prevailing scholarly or historical consensus
+C — serious competing theory
+D — unproven hypothesis
+E — myth, or a widely repeated claim with no supporting evidence
+
+## SOURCE TIERS — label every source
+
+1 — primary documents, peer-reviewed papers, archives, academic books
+2 — reputable encyclopedias, museums, established scientific press
+3 — reputable news media (contemporary events only)
+4 — Wikipedia, blogs, YouTube — LEADS ONLY, never a citation
+
+Tier and primary/secondary are independent axes. A 2022 peer-reviewed paper
+about a 1948 event is tier 1 but SECONDARY. Label both for every source.
+
+================================================================
+
+### 1. KEY FINDINGS
+
+#### 1A — LOAD-BEARING CLAIMS
+A load-bearing claim is anything that would be stated in the video as tier A
+or B, or that would break the video if it turned out to be wrong.
+Full form for each:
+
+- Claim (one precise sentence):
+- Tier (A-E):
+- Basis (primary / secondary):
+- Supporting evidence (what the evidence actually IS — the content of the
+  document, not merely where it was published):
+- Source (title + direct link):
+- COUNTER-EVIDENCE (what document, study or argument weakens this claim?
+  If none found: "searched, none found"):
+- Limits and degree of certainty (state the scope — what this claim does
+  NOT establish):
+
+#### 1B — BACKGROUND CLAIMS
+Dates, place names, atmospheric detail. Short form:
+
+- Claim | Tier | One source
+
+### 2. SOURCES
+
+For each source:
+
+- Title:
+- Author or institution:
+- Publication date:
+- Direct link, or exact citation (page / file / archive reference):
+- Source tier (1-4):
+- Primary or secondary:
+- Retrieval date (for anything online):
+- Which claim(s) from section 1 it supports:
+
+### 3. WHAT I COULD NOT CONFIRM
+
+Claims I encountered but found insufficient evidence for.
+For each, state what evidence WOULD settle it.
+
+### 4. WHAT CONTRADICTS THE POPULAR NARRATIVE
+
+Where my findings differ from the widely held version of this story.
+Include the documentation and explain the nature of the difference.
+
+### 5. OPEN QUESTIONS
+
+Questions that currently have no settled answer.
+
+### 6. DISAGREEMENTS AMONG MY SOURCES
+
+Where sources within my own research set reach different conclusions.
+For each:
+
+- Point of disagreement:
+- Position A — and its sources, with tiers:
+- Position B — and its sources, with tiers:
+- (Do NOT pick a winner.)
+
+### 7. SUGGESTED FURTHER RESEARCH — ADVISORY ONLY
+
+Prioritized list of questions and sources worth pursuing next.
+Mark each: HIGH / MEDIUM / LOW priority.
+```
