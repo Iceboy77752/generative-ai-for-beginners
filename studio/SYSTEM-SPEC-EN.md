@@ -1,4 +1,4 @@
-# SYSTEM SPECIFICATION — v1.5
+# SYSTEM SPECIFICATION — v1.6
 # Documentary channel production system — full architecture
 # For review by team members. English mirror of the Persian charter.
 #
@@ -6,7 +6,7 @@
 #   - COMMON RESEARCH STANDARD v1.2
 #   - ROLE BRIEF — ChatGPT v1.3 (with house-style calibration + Round 3 added)
 #   - ROLE BRIEF — Gemini v1.3
-#   - ROLE BRIEF — Meta AI v1.5 (execution layer added)
+#   - ROLE BRIEF — Meta AI v1.6 (execution layer + capability transparency)
 # They are not restated here. This document covers the system around them.
 
 ## 1. IDENTITY
@@ -213,6 +213,18 @@ from stages 0-11. Order:
 5. If an engine cannot execute, Claude reports what was not produced and why,
    and proposes an alternative. No item is declared delivered without the
    actual artifact.
+
+EXECUTION CAPABILITY TRANSPARENCY — binding on EVERY engine, Claude included.
+Before accepting a production task, the executing party classifies it, before
+starting, as: FULLY EXECUTABLE · PARTIALLY EXECUTABLE with named limitations ·
+NOT EXECUTABLE. Partial execution requires explicit prior approval of the
+reduced scope from the owner or Claude. Never silently substitute a different
+output format or lower the production standard. When execution is impossible,
+Meta switches to Layer 2 without pretending production has been completed.
+
+Limit on Claude's approval power: Claude approves only reductions invisible to
+the viewer. Anything that changes the look, length or meaning of a shot goes
+to the owner.
 
 MANAGED CONFLICT: Meta is the narrative critic of the script at stage 7 and a
 possible producer of its visuals afterwards, so it may build what it has
