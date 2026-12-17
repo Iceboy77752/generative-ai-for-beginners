@@ -1,10 +1,16 @@
-SYSTEM SPECIFICATION v1.7 — FINAL
+SYSTEM SPECIFICATION v1.8 — FINAL
 
 Documentary Production System
 
 Status: Final proposed operating specification
-Supersedes: SYSTEM SPECIFICATION v1.6
-Binding documents: COMMON RESEARCH STANDARD v1.2 and the current approved role briefs for ChatGPT, Gemini, and Meta AI.
+Supersedes: SYSTEM SPECIFICATION v1.7
+Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
+ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
+
+Revision note: v1.8 is a controlled revision of v1.7 applying the owner's
+authorized corrections A1-A4, B1-B5, C1-C2 and D1. All other sections and rules
+of v1.7 are preserved. No stage, gate, team member or binding document was
+added, removed or altered.
 
 ---
 
@@ -81,6 +87,7 @@ These rules apply to every project and every team member.
 15. The system must explicitly identify weaknesses, limitations, uncertainty, and counter-evidence.
 16. AI-generated images and videos are illustrations, not historical or scientific evidence.
 17. No team member may silently change the owner's approved topic, central question, narrative direction, or production requirements.
+18. The original wording of every materially disputed claim must be preserved in the Fact Ledger or source record. Any paraphrase must preserve the original meaning, qualifications, uncertainty, and disagreement. A paraphrase must never erase or silently resolve a dispute.
 
 ---
 
@@ -131,6 +138,8 @@ Claude must not:
 
 Claude may conduct additional research only when necessary to resolve a documented disagreement or fill a critical research gap. Such research must be identified separately as arbitration research and must not be presented as part of the original independent research round.
 
+Claude is responsible for technical and production coordination, not for independent factual certification.
+
 3.3 ChatGPT — Independent Researcher, Fact-Checker, and Logical Critic
 
 ChatGPT is responsible for:
@@ -143,8 +152,9 @@ ChatGPT is responsible for:
 - Examining causal reasoning and logical fallacies.
 - Identifying historical, scientific, and contextual errors.
 - Critiquing scripts for factual and logical weaknesses.
+- Examining the factual implications of inline visual and audio production notes.
 - Checking changed script lines during the narrow re-check stage.
-- Checking new or changed visual elements for factual accuracy.
+- Checking new or changed visual and audio elements for factual accuracy.
 
 ChatGPT must work independently and must not rely on the findings of Gemini or Claude during the initial research round.
 
@@ -160,7 +170,7 @@ Gemini is responsible for:
 - Identifying source genealogy and possible source dependence.
 - Reporting inaccessible, missing, or underrepresented evidence.
 - Identifying research gaps and significant omissions.
-- Critiquing factual and contextual weaknesses in scripts.
+- Critiquing the source foundation of scripts, and the contextual weaknesses that follow from it.
 
 Gemini must work independently and must not rely on ChatGPT's or Claude's findings during the initial research round.
 
@@ -254,7 +264,7 @@ Claude alone maintains the official Fact Ledger.
 
 Researchers submit findings and evidence; they do not independently edit the official ledger.
 
-Every significant claim must have an identifiable status, supporting evidence, counter-evidence, and limitations.
+Every significant claim must have an identifiable status, supporting evidence, counter-evidence, and limitations. The evidence statuses UNSUPPORTED and REFUTED are defined in Section 5.1 and must never be recorded interchangeably.
 
 4.4 Conflict Matrix Ownership
 
@@ -300,10 +310,38 @@ The following principles are mandatory.
 Every significant claim must be classified:
 
 - A — Documented fact: Supported by at least two genuinely independent Tier 1 or Tier 2 sources.
-- B — Prevailing consensus: Supported by a strong body of evidence or accepted scholarly/scientific consensus, but not meeting the strict requirements of Tier A.
+- B1 — Prevailing consensus: A claim supported by a prevailing scholarly or scientific consensus but not meeting the strict requirements of Tier A.
+- B2 — Provisional evidence classification: A claim supported by potentially strong evidence whose source independence has not yet been sufficiently confirmed under the applicable research standard.
 - C — Serious competing theory: A credible interpretation or theory with meaningful supporting evidence, but not established as fact.
 - D — Unproven hypothesis: A possibility or hypothesis lacking sufficient evidence.
-- E — Myth or unsupported claim: A claim lacking credible support or contradicted by reliable evidence.
+- E — Myth or unsupported claim: A claim lacking credible supporting evidence.
+
+Mandatory rules for Tier B:
+
+- B1 and B2 must be separately identified in the Fact Ledger.
+- B2 must not be presented as established consensus.
+- B2 cannot be upgraded to Tier A until the required source-independence checks are completed.
+- The existing Tier A requirements are not weakened or replaced.
+
+Ordering of confidence, highest to lowest: A, B1, B2, C, D, E. Where another
+section of this specification refers to a claim being above or below a tier,
+this ordering applies.
+
+Researcher labelling. The approved role briefs instruct researchers to label
+claims A-E. Researchers therefore report tier B without a subscript, together
+with the source-independence findings their brief already requires. Claude
+assigns B1 or B2 in the Fact Ledger at Stage 3 on the basis of those findings.
+The B1/B2 distinction is a Fact Ledger distinction and does not alter the
+labels required of researchers by their binding role briefs.
+
+REFUTED claims. A claim contradicted or refuted by reliable evidence is also
+excluded from factual assertion, but must be recorded in the Fact Ledger with
+the separate status REFUTED rather than UNSUPPORTED. These statuses must never
+be treated as equivalent because they carry different evidentiary and
+narrative implications.
+
+REFUTED is an evidence status, not a claim tier. No new claim tier is created
+for it.
 
 These classifications must not be confused with source tiers.
 
@@ -336,6 +374,11 @@ A research report must not present only evidence that supports its preferred con
 
 5.5 Absence of Evidence
 
+The three-category labelling scheme in COMMON RESEARCH STANDARD v1.2 Rule 9 is
+the binding authority for research deliverables. The five explanatory
+situations below do not create a competing classification system. The wording
+and meaning of Rule 9 remain unchanged.
+
 Researchers must distinguish:
 
 1. No evidence has been found.
@@ -345,6 +388,23 @@ Researchers must distinguish:
 5. There is positive evidence that the alleged event or action did not occur.
 
 These are not interchangeable conclusions.
+
+Mapping to the official research labels:
+
+Detailed situation in this section | Official research label
+1. No evidence has been found | (a) NO EVIDENCE FOUND
+2. Relevant evidence may not have survived or may be inaccessible | (a) NO EVIDENCE FOUND, with the limitation explicitly stated
+3. Available evidence does not support the claim | (a) NO EVIDENCE FOUND, unless identifiable counter-evidence exists
+4. Available evidence positively contradicts the claim | (b) EVIDENCE AGAINST THE CLAIM
+5. Positive evidence that the event did not occur | (c) POSITIVE EVIDENCE THE EVENT DID NOT OCCUR
+
+Mandatory rules:
+
+- Researchers must use the exact official labels (a), (b), and (c) in research deliverables.
+- The five situations may be used as explanatory detail in the limitations field.
+- Do not classify a mere lack of supporting evidence as evidence against a claim.
+- Do not classify positive evidence of non-occurrence as merely an absence of evidence.
+- Preserve the distinction between UNSUPPORTED and REFUTED in the Fact Ledger.
 
 5.6 Essential Omission
 
@@ -418,9 +478,9 @@ Meta AI independently examines creative and narrative possibilities without acti
 
 All assignments are sent before any responses are collected.
 
-Required outputs:
+Deliverable format: ChatGPT and Gemini must use the complete seven-section format defined in COMMON RESEARCH STANDARD v1.2. The output bullets below summarize required content and do not replace or modify that format. The seven-section standard remains binding.
 
-ChatGPT and Gemini:
+Required content, ChatGPT and Gemini:
 
 - Findings and significant claims
 - Supporting sources
@@ -432,11 +492,7 @@ ChatGPT and Gemini:
 
 Meta AI:
 
-- Creative possibilities
-- Potential narrative angles
-- Possible openings and hooks
-- Storytelling opportunities and risks
-- Assumptions requiring factual verification
+Meta AI must use the complete A-E deliverable format specified in its approved ROLE BRIEF v1.6. This system specification does not create a replacement format or remove any required section, including section E: what I would not do with this topic.
 
 Stage 3 — Merge and Claim Ledger
 
@@ -564,15 +620,18 @@ ChatGPT:
 - Unsupported certainty
 - Misleading wording
 - Historical and scientific errors
+- Inline visual and audio production notes — examine their factual implications and consistency with the available evidence, in accordance with the ChatGPT role brief's VISUAL AND AUDIO ACCURACY responsibility. This review establishes the baseline for identifying new or changed elements at Stage 11.
 
 Gemini:
 
-- Factual accuracy
+- Factual accuracy of sourcing — identify single-source claims, non-independent sources, stronger primary sources that were not used, and weaknesses in the source foundation.
 - Missing evidence
 - Alternative interpretations
 - Source limitations
 - Contextual omissions
 - Weak or incomplete explanations
+
+This distinction organizes the work; it does not prohibit Gemini from flagging an obvious factual error.
 
 Meta AI:
 
@@ -674,11 +733,11 @@ If a generated asset contains an inaccurate detail, it must be corrected, reject
 
 ---
 
-Stage 11 — Narrow Visual Accuracy Check
+Stage 11 — Narrow Visual and Audio Accuracy Check
 
 Responsible: ChatGPT
 
-ChatGPT checks only the new or changed visual elements that contain factual or historically meaningful details.
+ChatGPT checks only the new or changed visual and audio elements that contain factual or historically meaningful details.
 
 It examines whether:
 
@@ -686,6 +745,7 @@ It examines whether:
 - Scientific representations are accurate.
 - Objects, clothing, architecture, symbols, and settings are appropriate.
 - The visual direction introduces unsupported factual implications.
+- Sound effects and music cues must not imply an event, action, historical occurrence, or factual atmosphere that the available evidence cannot establish.
 - The production prompt contradicts the approved script or Fact Ledger.
 
 This is a narrow factual check, not a full creative approval.
@@ -783,7 +843,15 @@ The check should consider only criteria relevant to that item:
 - Are important historical or scientific details accurate?
 - Does the artifact introduce unintended or misleading content?
 
-The owner has final acceptance authority.
+Responsibility for the check
+
+Claude performs the initial post-production acceptance check and reports its findings.
+
+Where acceptance depends on historical or scientific accuracy, Claude must refer the relevant item to ChatGPT rather than making an unsupported factual judgment.
+
+Where necessary, Gemini may be asked to examine source gaps or overlooked evidence.
+
+The owner retains final acceptance authority.
 
 Stage 11 is a pre-execution factual check of production instructions. This post-production check is an examination of the actual generated artifact. They are separate responsibilities.
 
@@ -799,6 +867,28 @@ If an engine cannot produce the requested artifact, Claude must report:
 - What alternative could be considered
 
 The system must never conceal failed execution by presenting text or planning material as a completed production asset.
+
+7.6 Production Status Tracking
+
+Each production item must carry exactly one clearly recorded status:
+
+- PLANNED
+- PROMPT READY
+- EXECUTION PENDING
+- GENERATED — NOT REVIEWED
+- REVISION REQUIRED
+- ACCEPTED BY OWNER
+- REJECTED
+
+The status must be recorded in the Project State file or in the relevant production tracking document.
+
+Mandatory distinction:
+
+"GENERATED — NOT REVIEWED" does not mean accepted.
+
+Only an item explicitly marked "ACCEPTED BY OWNER" may be treated as an approved final production asset.
+
+This tracking records statuses only. It works alongside the Project State requirements in Section 8.2 and does not duplicate the full production documentation.
 
 ---
 
@@ -857,7 +947,9 @@ If a required document is missing or its version is unclear, Claude must report 
 
 8.3 Performance Log
 
-A shared "PERFORMANCE_LOG.md" may be maintained across projects.
+A shared "PERFORMANCE_LOG.md" is maintained across projects.
+
+Claude must read PERFORMANCE_LOG.md before preparing a research brief for every new project.
 
 Its purpose is to record recurring and meaningful performance observations, not every minor interaction.
 
@@ -871,6 +963,8 @@ At the end of each project, Claude should record:
 If there is nothing material to report, a one-line statement that no material update is needed is sufficient.
 
 Any change to a team member's formal role requires owner approval.
+
+The Performance Log and the Project State file serve different purposes and must both be maintained according to their respective rules.
 
 ---
 
@@ -904,8 +998,8 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.7
-- Previous specification: v1.6
+- Current system specification: v1.8
+- Previous specification: v1.7
 - Current workflow stage: Stage 0
 - Topic selection: Open
 - Factual research: Not started
