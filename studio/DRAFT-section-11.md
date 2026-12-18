@@ -1,4 +1,4 @@
-# DRAFT — SECTION 11, SHORT-FORM CONTENT POLICY v1.3
+# DRAFT — SECTION 11, SHORT-FORM CONTENT POLICY v1.4
 
 **STATUS: PROPOSAL. NOT INSTALLED.**
 
@@ -18,24 +18,39 @@ valid.
 - YouTube Help, "Music eligibility for YouTube Shorts" — answer/13486873
 - YouTube Help, "Create AI-generated soundtrack in Shorts with Dream Track" — answer/14151606
 - YouTube Help, "Create content for Shorts using AI-generated features" — answer/15260303
+- YouTube Help, "Upload YouTube Shorts" — answer/12779649
+- YouTube Help, "Create YouTube Shorts" — answer/10343433
+- YouTube Help, "Enhance your Shorts" — answer/16215842
+- YouTube Help, "Create YouTube Shorts from your videos" — answer/12836917
 
 Neither AI page contains any statement about Content ID or copyright claims.
 Searched both for "Content ID", "copyright claim" and "claim": no matches.
 YouTube therefore establishes claim-free status for exactly one audio category:
 YouTube Audio Library royalty-free music.
 
-## Change log, v1.2 to v1.3
+## Change log, v1.3 to v1.4
 
-| # | Clause | Change |
+| # | Paragraph | Change |
 |---|---|---|
-| 1 | 11.1 Production Format | Positive criteria added. Duration alone no longer implies short-form. Frame identified as the single genuine coupling point between format and classification. |
-| 2 | 11.1 Audio rights | Absolute claim-free guarantee REMOVED. Replaced by a five-category rights-and-risk framework with per-category documentation duties. |
-| 3 | 11.1 Usage method | New. In-app tool use distinguished from external import/sync, with YouTube's "when using YouTube tools" wording and the documented offline-sync failure mode. |
-| 4 | 11.1 Under one minute | New. Absence of the global-block rule stated not to exempt short Shorts from ordinary claims, takedowns or strikes. |
-| 5 | 11.10 | Publication authority restated against the risk framework rather than a guarantee. |
+| 1 | 11.1, criteria bullet 2 | "resolved within its running time" -> "brought to narrative completion within its running time". |
+| 2 | 11.1, criteria bullet 3 | "structured for an immediate opening hook and continuous retention, rather than for acts, chapters or a slow build" -> "designed for short-form audience attention, with a narrative rhythm chosen to suit the subject". |
+| 3 | 11.1, new block after the criteria | "Narrative completion does not require a definitive answer". Two valid endings defined; manufacturing certainty prohibited. |
+| 4 | 11.1, new block | "Retention without a formula". Pauses, pace changes, brief divisions and slower moments permitted; Founding Rule 13 restated as governing. |
+| 5 | 11.1, audio category 5 | Commercial-use restriction added, quoted verbatim. |
+| 6 | 11.1, usage method | Method C added, with per-path findings; Method A narrowed to the paths the documentation actually describes. |
+| 7 | 11.1, production rule | Category 5 treatment restated against both the method finding and the commercial-use finding. |
+| 8 | 11.10, new block | "Owner acceptance of risk does not bind the platform". |
 
-Unchanged: all 12 stages, all three gates, every role assignment, 11.2-11.9
-apart from the audio cross-reference in 11.9.
+Conflicts identified, not resolved unilaterally: corrections 1 and 2 did not
+conflict with any binding document. They removed conflicts that v1.3 had
+introduced. v1.3's "resolved within its running time" conflicted with Founding
+Rules 2, 10 and 15 by requiring a definitive answer the evidence may not
+support. v1.3's "continuous retention rather than acts, chapters or a slow
+build" conflicted with Founding Rule 13, which forbids a mandatory narrative
+template. Both conflicts were in wording I wrote, not in the owner's policy.
+
+Unchanged: all 12 stages, all three gates, every role assignment, every
+research standard, and 11.2 through 11.9.
 
 ---
 
@@ -77,15 +92,49 @@ A production is a Short when all of the following hold:
 
 - It was conceived for short-form viewing, not condensed, trimmed or extracted
   from a longer treatment.
-- It carries one central question, claim or revelation, resolved within its
-  running time, rather than a developed multi-part documentary argument.
-- It is structured for an immediate opening hook and continuous retention,
-  rather than for acts, chapters or a slow build.
+- It carries one central question, claim or revelation, brought to narrative
+  completion within its running time, rather than a developed multi-part
+  documentary argument.
+- It is designed for short-form audience attention, with a narrative rhythm
+  chosen to suit the subject.
 - It is complete in itself and requires no other video.
 - It is composed for a vertical or square frame as a production decision, not
   cropped to one afterwards.
 
 Duration alone never determines format.
+
+Narrative completion does not require a definitive answer
+
+A Short must reach a complete narrative conclusion. That conclusion may be
+either:
+
+- an evidence-supported conclusion; or
+- a clear account of what is known, what remains unknown, and why the available
+  evidence does not support a definitive answer.
+
+The second is a complete ending, not a failed one. For the subjects this
+channel covers, it will often be the only honest one.
+
+The system must never manufacture certainty in order to produce a satisfying
+ending. A Short whose ending requires a claim to be stated above its recorded
+claim tier is rewritten, not published, per Section 11.8 and Founding Rules 2,
+10 and 15.
+
+Retention without a formula
+
+A Short is designed for short-form audience attention, but its narrative rhythm
+remains adaptable to the subject.
+
+Pauses, changes of pace, brief structural divisions and deliberately slower
+moments are permitted wherever they serve the story.
+
+Retention optimization is not a mandatory visual or narrative formula. Nothing
+in this section overrides Founding Rule 13: no fixed narrative template is
+mandatory, and structure must serve the particular subject.
+
+What this does not relax is the distinction in Section 11.2. A Short is
+conceived as a short-form production; a long-form documentary that has merely
+been shortened, trimmed or extracted is not a Short, however well it is paced.
 
 A documentary that happens to run seven minutes is a short documentary, not a
 Short. A trimmed or condensed long-form documentary is not a Short, per
@@ -242,34 +291,104 @@ The five categories, each with its documentation duty:
    carries the note that its content "applies only to music partners who have a
    Shorts agreement with YouTube."
 
-   Document: track, the per-track duration the tool displays at selection, the
-   usage method per the clause below, and the date.
+   A further restriction applies to this category and is independent of
+   workflow. YouTube states, verbatim, of the in-app library reached by "Add
+   sound":
 
-Usage method - in-app creation is not the same as external editing
+     "The music and sounds found in our library are free of charge to use, but
+     only for personal, non-commercial use, unless you have the appropriate
+     licenses."
+
+   A monetized documentary channel is commercial use. On the face of this
+   wording, the in-app library is therefore not available to this channel for
+   its ordinary purposes without appropriate licenses, whatever the workflow.
+   Whether "our library" here is the same catalogue as the "Shorts Audio
+   Library" named on the three-minute page is not established by the
+   documentation and is recorded as UNVERIFIED.
+
+   Document: track, the per-track duration the tool displays at selection, the
+   usage method per the clause below, the commercial-use position, and the
+   date.
+
+Usage method - three paths, examined separately
 
 YouTube's duration allowance for Shorts Audio Library music is stated for use
 "when using YouTube tools", and the permitted length is shown by the tool
-itself when the audio is selected.
+itself when the audio is selected. The method therefore has to be identified
+before the allowance can be relied on.
 
-Method A - added through YouTube's own Shorts creation tools. The tool displays
-the permitted duration for that specific track, and that display is
-authoritative for it.
+YouTube repeats this caution twice, verbatim:
 
-Method B - downloaded, imported or synchronized externally during editing, then
-uploaded as a finished file. YouTube does not state that Shorts Audio Library
-permission extends to this method. The documentation points the other way: a
-first-party claim is described as arising precisely where a 1-3 minute Short
-was uploaded "with the label's music synced offline".
+  "Note that if you use copyright-protected content in your Shorts created
+  outside of YouTube's creation tools, your video may get a Content ID claim or
+  be removed due to a copyright removal request."
 
-Rule: permission to use a track through the Shorts Audio Library must never be
+Method A - music added inside YouTube's own Shorts creation tools, to footage
+recorded there. The tool displays the permitted duration for that specific
+track, and that display is authoritative for it.
+
+Method B - a track downloaded, imported or synchronized externally during
+editing, then uploaded as a finished file. YouTube does not state that Shorts
+Audio Library permission extends to this method. The documentation points the
+other way: a first-party claim is described as arising precisely where a 1-3
+minute Short was uploaded "with the label's music synced offline".
+
+Permission to use a track through the Shorts Audio Library must never be
 assumed to extend to external editing and upload.
 
-Consequence for this production system: our pipeline edits externally by
-construction, which is Method B. Shorts Audio Library catalogue music is
-therefore treated as NOT cleared for our Shorts unless the owner obtains
-explicit confirmation for the specific track and method. YouTube Audio Library
-royalty-free tracks are downloadable from YouTube Studio by design and are the
-appropriate choice for an externally edited Short.
+Method C - video and narration produced and edited externally, the finished
+video then taken into YouTube's Shorts creation workflow, and music added there
+through YouTube's own audio picker.
+
+This is not Method B merely because the picture was cut externally. It is a
+distinct path, and the documentation treats its variants differently.
+
+C1, mobile app, gallery import: supported, with conditions. The documentation
+describes importing device media into the Shorts creation flow - "tap Add at
+the bottom left corner to access your device's gallery", selecting media from
+photos or videos - and adding audio afterwards: "To add a song or other sound
+bite after you record, tap Sound make your selection", with volume balanced
+"across music, your original video's audio, and voiceover". Imported footage
+carrying its own narration is therefore contemplated. The import controls in
+the documentation name 15-second and 60-second lengths while another page
+allows up to 3 minutes of imported assets; this inconsistency is recorded as
+UNVERIFIED.
+
+C2, desktop upload through YouTube Studio: not established. The documented
+upload steps are to select a file up to 3 minutes with a square or vertical
+aspect ratio, complete the video details, and publish. No step for adding
+Audio Library music appears anywhere in that path. The same page addresses this
+production model directly, verbatim:
+
+  "If you upload a short video you've created elsewhere, make sure that any
+  copyright-protected material you've used is approved for your use on YouTube.
+  Using copyright-protected material could lead to you getting a Content ID
+  claim. Also if a copyright owner, artist's label, or distributor sends us a
+  valid and complete copyright takedown notice against your short video, it may
+  be removed, and you could get a copyright strike."
+
+That paragraph carries no duration qualifier.
+
+C3, "Edit into a Short" from an already-published video: prohibited for this
+purpose. YouTube states, verbatim: "You cannot use music or other sounds from
+our Audio Library on Shorts you create from your videos." The same path is
+limited to 60 seconds of the source video, requires the source to be public,
+and excludes any source carrying a third-party copyright claim.
+
+Consequence for this production system
+
+Our pipeline edits externally by construction. C1 is the only path on which
+Audio Library music could be added through YouTube's tools, and it is a mobile
+path, not the desktop upload path.
+
+Even on C1, the commercial-use restriction recorded under category 5 applies
+and is not a workflow question. Until that restriction is resolved for this
+channel, Shorts Audio Library music is treated as NOT cleared for our Shorts
+regardless of method, and the owner's explicit confirmation remains required.
+
+YouTube Audio Library royalty-free tracks are downloadable from YouTube Studio
+by design, carry YouTube's own claim-free statement, and remain the appropriate
+choice for an externally edited Short.
 
 Production rule derived from the above
 
@@ -279,8 +398,10 @@ remains, never to assert that exposure has been eliminated.
 For any Short over one minute, audio is assembled from categories 1, 2 and 4,
 with each item documented as required above, and category 4 preferred where
 music is needed. Category 3 is permitted where its clearance has actually been
-obtained and recorded. Category 5 under Method B is not used without the
-owner's explicit confirmation.
+obtained and recorded. Category 5 is not used on any method without the
+owner's explicit confirmation, for the two independent reasons recorded above:
+the method question on C2 and C3, and the commercial-use restriction on every
+method.
 
 Where the owner wants audio outside this rule in a Short over one minute, the
 global-block exposure is stated to the owner before production, not after a
@@ -548,4 +669,22 @@ explicit decision, made with that risk stated.
 No audio item is presented to the owner as guaranteed claim-free. Items are
 presented with their category, their documentation and their residual risk, so
 that the owner's decision is made on the evidence rather than on an assurance.
+
+Owner acceptance of risk does not bind the platform
+
+The owner may accept a documented and disclosed production risk. That
+acceptance governs this system's decision to proceed. It does not govern
+YouTube.
+
+Owner approval is never to be understood as a guarantee that a Short can be
+uploaded, played, recommended or monetized, or that it is protected from
+blocking, claiming, removal or any other copyright enforcement.
+
+For a Short over one minute, the rule recorded in Section 11.1 continues to
+apply in full: an active copyright claim of any type can result in global
+blocking, whatever the owner has approved.
+
+The owner decides whether to accept a disclosed risk. Platform enforcement
+remains outside the owner's control, and no approval recorded in this system
+alters it.
 ```
