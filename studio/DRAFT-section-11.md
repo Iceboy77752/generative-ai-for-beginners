@@ -1,35 +1,53 @@
-# DRAFT — SECTION 11, SHORT-FORM CONTENT POLICY v1.2
+# DRAFT — SECTION 11, SHORT-FORM CONTENT POLICY v1.3
 
 **STATUS: PROPOSAL. NOT INSTALLED.**
 
-SYSTEM SPECIFICATION v1.9.1 remains the operational governing document and
-contains no Section 11 of this kind; its Section 11 is FINAL OPERATING
-PRINCIPLE.
+SYSTEM SPECIFICATION v1.9.1 remains the operational governing document. Its
+Section 11 is FINAL OPERATING PRINCIPLE. If approved, installing this produces
+v1.10: this text becomes Section 11, the present Section 11 becomes Section 12,
+and one line is added to Section 1.2. No other section changes. No
+cross-reference breaks — the specification references only Sections 5.1, 8.2
+and 10.
 
-If approved, installing this produces v1.10, in which this text becomes
-Section 11, the present Section 11 is renumbered Section 12, and one line is
-added to Section 1.2. No other section changes. No cross-reference breaks: the
-specification references only Sections 5.1, 8.2 and 10.
+Sub-numbering 11.1-11.10 unchanged from v1.1 so owner review references stay
+valid.
 
-Sub-numbering 11.1-11.10 is deliberately unchanged from v1.1 so the owner's
-review references stay valid. New material from the owner's second review is
-placed inside 11.1 as labelled blocks rather than as new sub-sections.
+## Sources verified by direct retrieval, 18 December 2026
 
-Platform values in 11.1 were verified against the Tier 1 source on
-18 December 2026 by direct retrieval of the page. The quoted sentences are
-verbatim.
+- YouTube Help, "Understand three-minute YouTube Shorts" — answer/15424877
+- YouTube Help, "Music eligibility for YouTube Shorts" — answer/13486873
+- YouTube Help, "Create AI-generated soundtrack in Shorts with Dream Track" — answer/14151606
+- YouTube Help, "Create content for Shorts using AI-generated features" — answer/15260303
+
+Neither AI page contains any statement about Content ID or copyright claims.
+Searched both for "Content ID", "copyright claim" and "claim": no matches.
+YouTube therefore establishes claim-free status for exactly one audio category:
+YouTube Audio Library royalty-free music.
+
+## Change log, v1.2 to v1.3
+
+| # | Clause | Change |
+|---|---|---|
+| 1 | 11.1 Production Format | Positive criteria added. Duration alone no longer implies short-form. Frame identified as the single genuine coupling point between format and classification. |
+| 2 | 11.1 Audio rights | Absolute claim-free guarantee REMOVED. Replaced by a five-category rights-and-risk framework with per-category documentation duties. |
+| 3 | 11.1 Usage method | New. In-app tool use distinguished from external import/sync, with YouTube's "when using YouTube tools" wording and the documented offline-sync failure mode. |
+| 4 | 11.1 Under one minute | New. Absence of the global-block rule stated not to exempt short Shorts from ordinary claims, takedowns or strikes. |
+| 5 | 11.10 | Publication authority restated against the risk framework rather than a guarantee. |
+
+Unchanged: all 12 stages, all three gates, every role assignment, 11.2-11.9
+apart from the audio cross-reference in 11.9.
 
 ---
 
 ```text
-11. SHORT-FORM CONTENT POLICY v1.2
+11. SHORT-FORM CONTENT POLICY v1.3
 
 11.1 Production Format and Platform Classification
 
 Two different things
 
 Production Format is this system's architectural decision about how content is
-developed, researched, structured and written.
+conceived, researched, structured and written.
 
 Platform Classification is YouTube's decision about how an uploaded file is
 categorized.
@@ -52,11 +70,38 @@ the owner has not approved.
 
 Production Format - architectural, permanent
 
-A Short is an independent short-form video, substantially shorter than the
-8-15 minute documentary format of Section 1.2, and built for short-form
-viewing rather than adapted to it.
+A Short is an independently designed short-form narrative. It is identified by
+how it is conceived and built, not by how long it runs.
 
-This definition does not change when a platform changes its rules.
+A production is a Short when all of the following hold:
+
+- It was conceived for short-form viewing, not condensed, trimmed or extracted
+  from a longer treatment.
+- It carries one central question, claim or revelation, resolved within its
+  running time, rather than a developed multi-part documentary argument.
+- It is structured for an immediate opening hook and continuous retention,
+  rather than for acts, chapters or a slow build.
+- It is complete in itself and requires no other video.
+- It is composed for a vertical or square frame as a production decision, not
+  cropped to one afterwards.
+
+Duration alone never determines format.
+
+A documentary that happens to run seven minutes is a short documentary, not a
+Short. A trimmed or condensed long-form documentary is not a Short, per
+Section 11.2. A production that fails the criteria above is not a Short however
+briefly it runs, and must not be developed under this section.
+
+The one genuine coupling point
+
+The frame is the single parameter where Production Format and Platform
+Classification actually touch: it is chosen here as a production decision, and
+YouTube also uses it to classify. YouTube documents a wider frame, such as
+16:9, as the means of keeping a video out of Shorts classification.
+
+This coupling is stated rather than hidden. It does not make the platform's
+thresholds architectural, and it does not license deriving the Production
+Format from the platform's rules.
 
 Platform Classification - operational, current, verifiable
 
@@ -64,9 +109,11 @@ The values below record YouTube's rules as published by YouTube. They are a
 factual record of one platform's rules at a point in time, not architectural
 constraints of this system.
 
-Source: YouTube Help, "Understand three-minute YouTube Shorts",
+Primary source: YouTube Help, "Understand three-minute YouTube Shorts",
 https://support.google.com/youtube/answer/15424877
-Verified: 18 December 2026, by direct retrieval. The page shows no
+Supporting source: YouTube Help, "Music eligibility for YouTube Shorts",
+https://support.google.com/youtube/answer/13486873
+Verified: 18 December 2026, by direct retrieval. Neither page shows a
 last-updated date.
 
 Classification
@@ -77,9 +124,7 @@ Classification
 - A wider aspect ratio, such as 16:9, is the documented means of keeping a
   video out of Shorts classification.
 - Official Artist Channels and channels linked to a music Content Owner: the
-  corresponding date is 8 December 2025. Videos with these parameters uploaded
-  before that date remain long-form; those uploaded on or after it are
-  classified as Shorts.
+  corresponding date is 8 December 2025.
 
 Copyright - the operative restriction above one minute
 
@@ -90,15 +135,10 @@ YouTube states, verbatim:
   The video will not be playable or recommended on YouTube, and will not be
   eligible for monetization. There are no penalties to your channel."
 
-And, in the same page's FAQ, verbatim:
+And, verbatim:
 
   "Shorts longer than one minute that have an active Content ID claim,
   regardless of the policy, will be blocked on YouTube."
-
-The page also states, verbatim:
-
-  "There are no changes in limitations for Shorts that are less than one minute
-  in length."
 
 A claim is resolvable. Claimed content may be removed, or a claim disputed if
 believed to be in error; once resolved, the Short becomes viewable and
@@ -109,32 +149,146 @@ a claim its own label creates automatically, where a 1-3 minute Short uses the
 label's music synced offline. Release of such a claim is obtained from the
 label.
 
-Music - duration limits
+Shorts of one minute or less - what the threshold does and does not mean
 
 YouTube states, verbatim:
 
-  "You can use any song available in the Shorts Audio Library. You can use most
-  songs for up to 90 seconds in a 3 minute Short. However, some tracks may be
-  limited to 60 or 30 seconds. You may also use royalty-free music from the
-  YouTube Audio Library. The royalty-free music won't receive a Content ID
-  claim."
+  "There are no changes in limitations for Shorts that are less than one minute
+  in length."
+
+This means the additional global-block restriction above does not apply. It
+does not mean such Shorts are exempt from copyright.
+
+A Short of one minute or less remains fully subject to ordinary copyright law
+and to YouTube's ordinary enforcement: Content ID claims may still be asserted,
+with whatever consequences the claimant's policy carries; copyright removal
+requests may still be filed; and copyright strikes may still be issued. Nothing
+in the one-minute threshold reduces the rights of a rights-holder or the
+obligations of this production.
+
+The threshold narrows one specific additional restriction. It is not a safe
+harbour, and must never be presented to the owner as one.
+
+Audio rights and risk - no category is guaranteed claim-free
+
+No audio category is described as universally immune to copyright claims unless
+YouTube explicitly establishes that status. At the verification date, YouTube
+explicitly establishes it for exactly one category: YouTube Audio Library
+royalty-free music.
+
+A licence establishes permission under its terms. It does not by itself prevent
+a Content ID claim, because claims are asserted through Content ID by
+rights-holders independently of any licence this project holds. An erroneous or
+disputed claim remains possible against any audio, including original and
+AI-generated material. The dispute path is therefore part of the production
+plan, not an exception to it.
+
+The five categories, each with its documentation duty:
+
+1. Original narration produced for the project
+
+   YouTube makes no statement specific to this category. Risk is lowest because
+   no third party holds the sound recording, but it is not zero: an erroneous
+   match is possible, and any third-party audio quoted or embedded inside the
+   narration carries its own rights.
+
+   Document: who or what produced it, with which tool and on what date, and a
+   confirmation that no third-party audio is embedded.
+
+2. AI-generated music
+
+   NOT established as claim-free. YouTube's pages on Dream Track and on
+   AI-generated Shorts features contain no statement about Content ID or
+   copyright claims, and YouTube states that creators remain responsible for
+   content created with AI tools.
+
+   Document: provider and model, generation date, the provider's licence and
+   output-ownership terms, whether commercial use is granted, and whether the
+   provider offers any indemnity. Record the absence of a YouTube claim-free
+   statement as a standing limitation.
+
+3. Music licensed specifically for the project
+
+   A licence is permission, not immunity. Some licensors also place their
+   catalogue in Content ID, so a licensed track can still be claimed; many
+   require a channel to be cleared or whitelisted before a claim is suppressed.
+
+   Document: licensor, licence scope, term and territory, whether the licensor
+   participates in Content ID, and whether a channel clearance or whitelist is
+   required and has been obtained. An unobtained clearance is recorded as an
+   open risk, not as a cleared track.
+
+4. YouTube Audio Library royalty-free tracks
+
+   The only category for which YouTube states a claim-free status, verbatim and
+   on two separate pages:
+
+     "The royalty-free music won't receive a Content ID claim."
+
+   Document: track title, artist and the date obtained from the YouTube Studio
+   Audio Library.
+
+5. Shorts Audio Library music
+
+   YouTube states, verbatim:
+
+     "To avoid copyright claims, you can use the music available in the Shorts
+     Audio Library. Depending on the song, you may be able to add up to 90
+     seconds of music in your 3 minutes Short when using YouTube tools.
+     Selecting an audio will show you how many seconds the music will cover."
+
+   This is a risk reduction tied to a usage method, not a guarantee, and the
+   duration allowance varies by track. The page carrying these criteria also
+   carries the note that its content "applies only to music partners who have a
+   Shorts agreement with YouTube."
+
+   Document: track, the per-track duration the tool displays at selection, the
+   usage method per the clause below, and the date.
+
+Usage method - in-app creation is not the same as external editing
+
+YouTube's duration allowance for Shorts Audio Library music is stated for use
+"when using YouTube tools", and the permitted length is shown by the tool
+itself when the audio is selected.
+
+Method A - added through YouTube's own Shorts creation tools. The tool displays
+the permitted duration for that specific track, and that display is
+authoritative for it.
+
+Method B - downloaded, imported or synchronized externally during editing, then
+uploaded as a finished file. YouTube does not state that Shorts Audio Library
+permission extends to this method. The documentation points the other way: a
+first-party claim is described as arising precisely where a 1-3 minute Short
+was uploaded "with the label's music synced offline".
+
+Rule: permission to use a track through the Shorts Audio Library must never be
+assumed to extend to external editing and upload.
+
+Consequence for this production system: our pipeline edits externally by
+construction, which is Method B. Shorts Audio Library catalogue music is
+therefore treated as NOT cleared for our Shorts unless the owner obtains
+explicit confirmation for the specific track and method. YouTube Audio Library
+royalty-free tracks are downloadable from YouTube Studio by design and are the
+appropriate choice for an externally edited Short.
 
 Production rule derived from the above
 
-These restrictions are platform-specific operational rules, not architectural
-constraints. The architectural response is to remove the exposure rather than
-to estimate it.
+The architectural response to this risk is to reduce exposure and document what
+remains, never to assert that exposure has been eliminated.
 
-For any Short over one minute, the audio must consist only of material that
-cannot attract a Content ID claim: narration produced for this project,
-generated or licensed music held for this project, or YouTube Audio Library
-royalty-free tracks, which YouTube states do not receive a Content ID claim.
+For any Short over one minute, audio is assembled from categories 1, 2 and 4,
+with each item documented as required above, and category 4 preferred where
+music is needed. Category 3 is permitted where its clearance has actually been
+obtained and recorded. Category 5 under Method B is not used without the
+owner's explicit confirmation.
 
-Where the owner wants catalog music in a Short over one minute, the exposure
-must be stated to the owner before production, not after a block.
+Where the owner wants audio outside this rule in a Short over one minute, the
+global-block exposure is stated to the owner before production, not after a
+block.
 
-A Short of one minute or less is not subject to the above restriction and is
-the lower-risk option whenever catalog music is wanted.
+A Short of one minute or less is not subject to the global-block restriction
+and is the lower-risk option whenever a wanted track cannot be cleared. It
+remains subject to ordinary copyright, per the clause above.
 
 Updating and verifying these values
 
@@ -143,9 +297,10 @@ verification date and source recorded. No stage, gate, role, research standard
 or archive requirement changes as a result, and no redesign of the production
 architecture is required.
 
-A platform parameter is not one of the system-level items reserved to the owner
-under Section 9. Claude may update it, and must report the change and its
-source. The Production Format definition above may not be changed this way.
+Claude may update the recorded platform facts, and must report the change and
+its source. Claude may not change the Production Format definition, nor the
+derived production rule above, which is a production responsibility reserved to
+the owner under Section 9.
 
 The platform values must be re-verified, and the verification date recorded, at
 Stage 0 of every short-form project, and again before publication of any Short
@@ -376,8 +531,9 @@ directory, with its own PROJECT_STATE file, which must name the parent project
 and the parent Fact Ledger entries it draws on, together with the date of the
 records check required by Section 11.7.
 
-The platform verification required by Section 11.1 is recorded in the
-project's production documentation, with its date and source.
+The platform verification required by Section 11.1 is recorded in the project's
+production documentation, with its date and source, as is the audio rights
+record required by Section 11.1 for every audio item used.
 
 11.10 Owner Authority
 
@@ -385,7 +541,11 @@ The owner decides whether a Short is independent or connected to an existing
 long-form project, approves its topic at Stage 0, and retains every authority
 listed in Section 1.4.
 
-Publication of a Short over one minute whose audio is not claim-free under
-Section 11.1 requires the owner's explicit decision, made with the global-block
-exposure stated.
+Publication of a Short over one minute whose audio is not fully documented
+under Section 11.1, or which carries a recorded open risk, requires the owner's
+explicit decision, made with that risk stated.
+
+No audio item is presented to the owner as guaranteed claim-free. Items are
+presented with their category, their documentation and their residual risk, so
+that the owner's decision is made on the evidence rather than on an assurance.
 ```
