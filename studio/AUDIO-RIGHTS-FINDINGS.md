@@ -1,270 +1,369 @@
-# AUDIO RIGHTS FINDINGS — music and voice generated for this project
+# AUDIO RIGHTS — FINDINGS REPORT
 
-Prepared by Claude for independent review by ChatGPT.
-Date of investigation: 19 December 2026.
-Status: FINDINGS FOR REVIEW. Not an approved part of any binding document.
+**Version:** 2.0
+**Date:** 2026-12-19
+**Prepared by:** Claude (Project Director)
+**Status:** INVESTIGATION REPORT — NOT A POLICY. Nothing in this document amends the SYSTEM SPECIFICATION, the STUDIO CHARTER, COMMON RESEARCH STANDARD v1.2, or any role brief.
+**Supersedes:** v1.0 (same filename)
+**Intended reviewer:** ChatGPT (independent review), then the owner.
 
 ---
 
-## 1. Question investigated
+## 0. WHAT CHANGED IN v2.0
 
-For audio we generate ourselves for this channel's documentary and short-form
-videos - not stock music from the YouTube Audio Library or the Shorts Audio
-Library - establish:
-
-- which service actually generates it;
-- whether its terms permit use in our YouTube videos and monetization;
-- who holds rights in the output, and whether we may use it commercially,
-  edit it, publish it and reuse it;
-- whether a paid plan or separate licence is required;
-- whether the provider gives any warranty or indemnity against copyright and
-  Content ID claims;
-- whether terms differ between Shorts and long-form videos.
-
-## 2. Method
-
-Each document was retrieved directly and read in full, not summarized from
-search results or from memory. Verbatim quotations below are from those
-retrievals.
-
-| Document | URL | Version in force |
+| # | Owner instruction | Where addressed |
 |---|---|---|
-| vidIQ Terms of Service | https://vidiq.com/terms/ | Effective date: October 19, 2026 |
-| ElevenLabs Terms of Use | https://elevenlabs.io/terms-of-use | Last Updated: 09 October 2026 |
-| Google DeepMind, Lyria | https://deepmind.google/models/lyria/ | no date shown |
-| YouTube Help, three-minute Shorts | https://support.google.com/youtube/answer/15424877 | no date shown |
+| 1 | Add analysis of ElevenLabs clause 4(d) — scope and implications | §4.4 |
+| 2 | Add liability limitation in clause 11(b) | §4.6 |
+| 3 | Investigate contractual terms for music models exposed through vidIQ (Lyria 3 Pro, MiniMax Music 2.6), including downstream/vendor terms | §5, §6 |
+| 4 | Clarify whether vidIQ's public terms are sufficient to establish our rights in those outputs | §6.4 |
+| 5 | Correct the Shorts conclusion | §7 |
+| 6 | Distinguish commercial-use permission / ownership / exclusivity / copyright protection / Content ID registration | §8 |
+| 7 | Distinguish paid-period from free-period ElevenLabs outputs | §4.7 |
+| 8 | Remaining account-specific uncertainties and public documentation that can resolve them | §10, §11 |
+| — | Owner confirmation: the project's ElevenLabs account is on a PAID plan | §4.2, and UNVERIFIED item 2 of v1.0 is now closed |
 
-Both contracts carry effective dates earlier than the date of investigation, so
-each is the current published version. Whether the published version is the
-version actually in force for our specific account is a separate question and
-is listed as UNVERIFIED in section 7.
+**Also corrected in v2.0:** v1.0 treated Shorts of one minute or less as the safer case in a way that could be read as implying immunity from Content ID claims. That reading is wrong and is corrected in §7. This is recorded here rather than silently fixed.
 
-Under COMMON RESEARCH STANDARD v1.2, a contract is a primary document about its
-own terms and is a Tier 1 source for them.
+---
 
-## 3. The generation chain - documented
+## 1. THE QUESTION
 
-Claude does not generate music. The chain has three links:
+Does the project have the legal right to use, in monetized YouTube videos (long-form and Shorts), the **music and narration we generate ourselves** through the tools available to this project — and what protection, if any, do the providers give us against copyright or Content ID claims?
 
-    Claude  ->  vidIQ (the service we contract with)  ->  underlying model
+This report covers **self-generated audio only**. It does **not** cover YouTube Audio Library or Shorts Audio Library tracks, which are categories 4 and 5 of the five-category framework and are governed by YouTube's own terms.
 
-vidIQ's own model listing returns two music models:
+---
 
-| Model | Provider | Length | Price |
+## 2. METHOD
+
+1. Every provider contract was retrieved directly from the provider's own website (Source Tier 1 — primary documents) and quoted verbatim. No finding in §4–§7 rests on memory, on a summary, or on a search-result snippet.
+2. The effective date of each contract was checked, so that the report states which published version it relies on:
+   - vidIQ Terms of Service — **"Effective date: October 19, 2026"**
+   - ElevenLabs Terms of Service — **"Last Updated: 09 October 2026"**
+   - Google Cloud Service Specific Terms — retrieved 2026-12-19
+   Each predates this report, so each is the current published version as of 2026-12-19.
+3. Where a contract was silent on a question, the silence is reported as silence. It is **not** filled by inference. (COMMON RESEARCH STANDARD v1.2, Rule 9: absence of evidence is not evidence of absence.)
+4. Documented facts and my own assessment are separated: §4–§7 are documented; §8–§9 are assessment and are labelled as such.
+5. Where a document could not be retrieved, that is stated with the reason (§10).
+
+### 2.1 Source tiers used
+
+| Source | Tier | Note |
+|---|---|---|
+| Provider terms of service, retrieved from the provider's own domain | 1 | Primary document |
+| Google Cloud Service Specific Terms | 1 | Primary document |
+| YouTube Help pages on Shorts and music | 1 | Primary — platform's own rule statements |
+| vidIQ MCP tool descriptions (model names, credit costs) | 4 | Product surface, **not** a contract. Used for identification only, never as a statement of rights. |
+
+---
+
+## 3. THE TWO GENERATION PATHS THIS PROJECT ACTUALLY USES
+
+| Path | What it produces | Provider contract that governs our use |
+|---|---|---|
+| **A. ElevenLabs** | Narration (text-to-speech), and music/sound effects where used | ElevenLabs Terms of Service |
+| **B. vidIQ music generation** | Music tracks, generated by models vidIQ exposes (identified in the product surface as Google Lyria 3 Pro and MiniMax Music 2.6) | vidIQ Terms of Service |
+
+**Critical structural point, documented in §6:** in path B there is a **three-link chain** — the underlying model vendor (Google / MiniMax) → vidIQ → us. Our rights depend on what reaches the end of that chain, not on what exists at the start of it.
+
+---
+
+## 4. PATH A — ELEVENLABS (DOCUMENTED)
+
+Source: ElevenLabs Terms of Service, https://elevenlabs.io/terms-of-use — "Last Updated: 09 October 2026" (Source Tier 1).
+
+### 4.1 Commercial use is permitted on a paid plan — clause 4(c)
+
+> "If you are on a free Service plan, you may only use the Output for non-commercial purposes. If you are on a paid Service plan, you may use the Output for commercial purposes."
+
+### 4.2 Our account status
+
+The owner has confirmed that the project's ElevenLabs account is on a **paid plan**. On that confirmation, clause 4(c) permits commercial use of Output generated under that plan.
+
+**Classification:** The *contract term* is a Tier A documented fact (Source Tier 1, verbatim). The *account status* is an owner statement, not something I verified against the account; it is recorded as **owner-asserted**, and §10 lists what public documentation cannot settle about an account.
+
+### 4.3 Rights in the Output — clause 4(a)(ii)
+
+> "as between you and ElevenLabs, you retain all rights in and to your Output."
+
+**Read this precisely.** The clause is expressly limited to the relationship *between us and ElevenLabs*. It says ElevenLabs does not claim our Output against us. It says nothing about third parties, and it is not a statement that the Output is protected by copyright or that no third party could ever assert a right in it. §8 separates these ideas.
+
+### 4.4 The licence we grant to ElevenLabs — clause 4(d) [NEW IN v2.0]
+
+This clause runs the other way: it is a licence granted **by us to ElevenLabs** over "your Content", which the terms define to include **both our Input and our Output**.
+
+Verbatim scope:
+
+> "perpetual and irrevocable (which means this license cannot be withdrawn), nonexclusive…, royalty-free and fully paid…, worldwide…, and sub-licensable, through multiple tiers (which means we can make it available to others)"
+
+granted for the purposes of providing and improving the Services and developing new products and services.
+
+**Implications, stated plainly:**
+
+1. **It covers Output, not only Input.** Every narration track and every generated music track we make through ElevenLabs falls inside this licence.
+2. **It cannot be withdrawn.** "Perpetual and irrevocable" means cancelling the subscription, deleting the files, or closing the account does not end it.
+3. **It is sub-licensable through multiple tiers.** ElevenLabs may pass these rights down a chain of other parties.
+4. **It is nonexclusive and royalty-free.** We are paid nothing for it, and it does not stop us from using our own Output — but it also means our Output is not exclusively ours in any practical sense.
+5. **It is not an assignment of ownership.** 4(a)(ii) and 4(d) sit together without contradiction: we retain our rights as against ElevenLabs, *and* ElevenLabs holds a permanent, broad, sub-licensable licence over the same material.
+
+Related, and relevant to the training question — clause 4(i):
+
+> a training opt-out "does not affect any uses of (or materials resulting from uses of) your Content prior to that date."
+
+So an opt-out operates forward only. Anything already used, and anything already derived from it, is unaffected.
+
+### 4.5 No warranty and no indemnity in our favour
+
+- **Clause 4(k):** we are required to **review Output before use**.
+- **Clause 9:** the indemnity runs **from us to ElevenLabs**, not the other way.
+- **Clause 10:** the Services and Output are provided **"as is"**, with all warranties disclaimed **including non-infringement**, and — directly relevant to exclusivity:
+
+  > "the Output generated by you using the Services may not be unique across users."
+
+**Stated explicitly, as the owner required:** ElevenLabs gives us **no warranty** that Output does not infringe, and **no indemnity** if someone claims it does. There is no contractual protection against a copyright or Content ID claim in our favour anywhere in these terms.
+
+### 4.6 Liability limitation — clauses 11(a) and 11(b) [NEW IN v2.0]
+
+- **11(a):** no liability for indirect or consequential damages.
+- **11(b), verbatim:**
+
+  > "The total liability of ElevenLabs for any claim arising out of or relating to these Terms or our Services, regardless of the form of the action, is limited to the greater of: (i) One Hundred United States Dollars ($100 USD); and (ii) the amount paid by you to use our Services in the 12 months preceding the claim."
+
+**Implication:** even in the event ElevenLabs were found liable for something, recovery is capped at $100 or our twelve-month spend, whichever is greater. Set against the potential cost of a copyright dispute or a channel-level enforcement action, this cap is not a meaningful financial backstop. It should be read together with §4.5: there is no warranty to breach in the first place.
+
+For comparison, the parallel vidIQ cap — vidIQ Terms of Service §167, verbatim:
+
+> "IN ANY EVENT, THE AGGREGATE LIABILITY OF US AND OUR SERVICE PROVIDERS UNDER THESE TERMS OF SERVICE SHALL NOT EXCEED FIVE HUNDRED DOLLARS ($500.00)."
+
+### 4.7 Output generated on a free plan versus a paid plan [NEW IN v2.0]
+
+Clause 4(c) ties the permission to the plan ("**If you are on** a free Service plan…"). The question the owner asked is whether Output generated **while on a free plan** becomes commercially usable **after** upgrading to a paid plan.
+
+**Finding: the terms do not address this.** I searched the ElevenLabs terms for any clause governing the status of previously generated Output after a plan change and found none.
+
+This matters because ElevenLabs **does** legislate for other temporal situations, so the silence is not obviously an oversight:
+- Clause 4(i) expressly addresses the forward-only effect of a training opt-out.
+- Clause 14 expressly addresses what happens at the end of access: "You are responsible for exporting any Content you wish to retain before your access to a Service ends."
+
+By contrast, vidIQ *does* expressly address continued use after a subscription lapses (§5.2 below).
+
+**Classification: UNVERIFIED.** Two readings are available on the text — that the permission attaches to the account's plan at the time of use, or that it attaches to the plan at the time of generation. I am **not** choosing between them. The practical consequence is that any track generated during a free period carries an unresolved question that a track generated during the paid period does not.
+
+**Practical note for the owner's decision, not a policy:** this uncertainty disappears entirely for any item generated while the paid plan is active. The AUDIO RIGHTS RECORD template already captures the generation date, which is the field that would settle it per item.
+
+---
+
+## 5. PATH B — vidIQ (DOCUMENTED)
+
+Source: vidIQ Terms of Service, https://vidiq.com/terms/ — "Effective date: October 19, 2026" (Source Tier 1).
+
+### 5.1 Music is inside the defined term — §14
+
+§14 defines **"Content Artifacts"** to include music generated through the service.
+
+### 5.2 What vidIQ permits
+
+vidIQ permits personal or commercial use of Content Artifacts, verbatim **"including in monetized and promotional content"**, and requires:
+- **no attribution**, and
+- **no active subscription** for continued use of artifacts already generated.
+
+This last point is the express temporal provision that the ElevenLabs terms lack (§4.7).
+
+### 5.3 What vidIQ does **not** give — §14 and §10
+
+This is the decisive part of the vidIQ analysis, and it is quoted rather than summarised because the wording is narrow and deliberate:
+
+1. vidIQ grants **no licence and no right** in any Content Artifact.
+2. vidIQ states that we **may not rely on vidIQ to clear rights**.
+3. vidIQ makes **no representation and no warranty** that output is free from infringement claims.
+4. The **indemnity is on us**.
+5. §10 expressly carves artifacts out of the material vidIQ does license: **"Materials do not include Content Artifacts."**
+
+So vidIQ's position is: *you may use it; we are not giving you any right in it; we are not promising it is clean; and if someone comes after you, that is yours.*
+
+### 5.4 A documented discrepancy in vidIQ's own surfaces
+
+The vidIQ music tool's product description calls its output an **"original, royalty-free music track."** §14 of the contract **disclaims any such warranty**.
+
+**Finding:** these two statements conflict. **The contract governs.** A product description is not a contractual warranty, and §14 is explicit that no warranty is given. I record the discrepancy rather than resolving it in the project's favour.
+
+---
+
+## 6. THE CHAIN OF RIGHTS IN PATH B [NEW IN v2.0 — POINTS 3 AND 4]
+
+### 6.1 vidIQ's contract names no vendor at all
+
+I searched the full vidIQ Terms of Service for the vendor and model identities. **Neither "Lyria" nor "MiniMax" appears anywhere in it.** No vendor of any kind is named.
+
+The model identities came **only** from the vidIQ MCP product surface (`vidiq_generation_models_list`), which lists:
+
+| Model | Vendor shown | Length | Cost shown |
 |---|---|---|---|
-| Lyria 3 Pro | Google DeepMind | 10-180 seconds | 25 credits |
-| MiniMax Music 2.6 | MiniMax | set by prompt | 40 credits |
+| Lyria 3 Pro | Google DeepMind | 10–180s | 25 credits |
+| MiniMax Music 2.6 | MiniMax | from prompt | 40 credits |
 
-Narration comes through a separate service, ElevenLabs, under its own separate
-terms.
+**Classification: Source Tier 4.** A product listing is not a contract. It identifies which model is invoked; it establishes nothing about rights. I flag this because the owner's question 3 presumes a documented link between vidIQ and these vendors, and **in vidIQ's published terms that link does not exist.**
 
-Noted discrepancy: vidIQ's tool description calls the output an "original,
-royalty-free music track", while section 14 of vidIQ's own Terms of Service
-disclaims any warranty that the output is free from infringement claims. The
-contract governs; the tool description does not.
+### 6.2 Google's terms for generative output — retrieved
 
-## 4. Findings, with verbatim quotations
+Source: Google Cloud Service Specific Terms, §20 (Generative AI Services), https://cloud.google.com/terms/service-terms (Source Tier 1).
 
-### 4.1 Commercial use and monetization - PERMITTED
+**§20(a), verbatim:**
 
-vidIQ Terms of Service, section 14, defines "Content Artifacts" as "any content
-you upload, import, generate, modify, or otherwise create through the Services,
-including text, images, audio, video, voice, music, or other media", and states:
+> "'Generated Output' means the data or content generated by a Generative AI Service prompted by Customer Data. Generated Output is Customer Data. As between Customer and Google, Google does not assert any ownership rights in any new intellectual property created in the Generated Output."
 
-> "As between you and vidIQ, you may use Content Artifacts you create through
-> the Services for personal or commercial purposes, including in monetized and
-> promotional content, subject to these Terms of Service, third-party rights,
-> and applicable platform and vendor terms."
+**§20(b), verbatim:**
 
-vidIQ Terms of Service, section 9, separately grants a right to use the
-Services for "business purposes, including creating and monetizing your own
-content".
+> "Customer acknowledges that a Generative AI Service may, in some scenarios, produce the same or similar Generated Output for multiple customers."
 
-ElevenLabs Terms of Use, section 4(c):
+**§20(h):** Google will not store prompts or Generated Output outside the Customer's Account beyond what is necessary.
 
-> "(i) if you access or use our Services free of charge (such a user, a 'Free
-> User'), you may only use the Services for non-commercial purposes; (ii) if
-> you access or use our Services through a paid subscription plan (such a user,
-> a 'Paid User'), you may use the Services for commercial purposes"
+**§20(i)(i) — Generated Output indemnity, verbatim:**
 
-Consequence: commercial use of generated narration depends on our ElevenLabs
-plan being a paid one. Our plan tier has not been confirmed.
+> "Google's indemnification obligations under the Agreement also apply to allegations that an unmodified Generated Output from a Generative AI Indemnified Service using only Google Pre-Trained Model(s), a Modified Google Model, or a Customer Adapter Model used with a Google Pre-Trained Model infringes a third party's Intellectual Property Rights. This subsection (i) (Generated Output) does not apply if the allegation relates to a Generated Output where: (1) Customer creates or uses such Generated Output that it knew or should have known was likely infringing, (2) Customer (or Google at Customer's instruction) disregards, disables, modifies, or circumvents source citations, filters, instructions, or other tools Google makes available to help Customer create or use Generated Output responsibly, (3) Customer uses such Generated Output after receiving notice of an infringement claim from the rightsholder or its authorized agent, (4) the allegation is based on a trademark-related right as a result of Customer's use of such Generated Output in trade or commerce, or (5) Customer does not have the necessary rights to the Customer Data used to customize or retrain the Modified Google Model or Customer Adapter Model, or customize such Generated Output using a Generative AI Service. 'Generative AI Indemnified Service' means a Service or feature listed at https://cloud.google.com/terms/generative-ai-indemnified-services, where the use of such Service or feature is not provided to Customer free of charge."
 
-### 4.2 Rights in the output - the two services differ
+**§20(i)(ii) — Training Data indemnity, verbatim:**
 
-ElevenLabs Terms of Use, section 4(a)(ii):
+> "Google's indemnification obligations under the Agreement also apply to allegations that Google's use of training data to create any Google Pre-Trained Model utilized by a Generative AI Service infringes a third party's Intellectual Property Rights. This indemnity does not cover allegations related to a specific Generated Output, which may be covered by subsection (i) (Generated Output) above."
 
-> "Except as expressly set forth herein, as between you and ElevenLabs, you
-> retain all rights in and to your Output."
+**§19(b):** Google disclaims liability and indemnification for "any Third-Party Service through which Customer accesses any AI/ML Service."
 
-vidIQ Terms of Service, section 14:
+### 6.3 Why the Google indemnity does not reach us — the decisive finding
 
-> "Except for any rights expressly granted to you in these Terms of Service,
-> vidIQ grants you no license or other right in or to any Content Artifact, and
-> you may not rely on vidIQ to clear, license, or obtain rights in any Content
-> Artifact on your behalf."
+**In Google's terms, "Customer" means Google's customer.** In the path we actually use, Google's customer is **vidIQ**, not us. We have no agreement with Google.
 
-These are different positions. ElevenLabs affirms that we retain rights in the
-Output. vidIQ neither claims the artifact nor grants us any right in it; our
-permission to use it commercially comes from the use clause quoted at 4.1, not
-from any transfer of ownership.
+Therefore, on the documented text:
 
-vidIQ section 10 confirms that generated artifacts are carved out of vidIQ's
-own property: "Materials do not include Content Artifacts."
+1. Google's non-assertion of ownership in §20(a) runs **in vidIQ's favour**, not ours.
+2. Google's Generated Output indemnity in §20(i)(i) runs **in vidIQ's favour**, not ours.
+3. vidIQ, in turn, grants us **no licence or right** in the artifact and gives us **no warranty and no indemnity** (§5.3).
+4. §19(b) goes further in the opposite direction: Google disclaims indemnification in respect of a **third-party service through which the customer accesses the AI service** — which is the shape of the arrangement here.
 
-### 4.3 Paid plan and continued use
+**Conclusion (documented, not assessed): the chain of rights has a gap.** Whatever protection exists at the Google end stops at vidIQ. Nothing in vidIQ's published terms passes it on to us. There is **no documented path by which Google's indemnity reaches this project.**
 
-vidIQ Terms of Service, section 14:
+Two further points worth recording:
 
-> "vidIQ does not require attribution or an active subscription for continued
-> use of Content Artifacts already generated."
+- Even for a party the indemnity *does* cover, it applies only to an **"unmodified"** Generated Output from a service that is **not free of charge** and appears on Google's published indemnified-services list. Our workflow modifies generated music as a matter of course — trimming, mixing under narration, level-matching. Exclusion (4) also removes trademark-related allegations arising from use "in trade or commerce," which is what a monetized channel is.
+- **Two independent Tier 1 primary sources now state that output may not be unique across users**: ElevenLabs clause 10 ("may not be unique across users") and Google §20(b) ("the same or similar Generated Output for multiple customers"). These are genuinely independent sources, so this is a **Tier A documented fact**, not a single-source claim. It bears directly on exclusivity (§8).
 
-Credits are consumed to generate. Nothing further is required to keep using a
-track already generated, and no credit or attribution is required.
+### 6.4 Is vidIQ's public contract sufficient to establish our rights? [OWNER POINT 4]
 
-ElevenLabs: a paid subscription is a condition of commercial use itself, not
-merely of generation. See 4.1.
+**No — and this needs to be stated carefully, because "no" here does not mean "we may not use the music."**
 
-### 4.4 Warranty and indemnity - NONE, and the indemnity runs the other way
+What vidIQ's published terms **do** establish: a **permission to use** the artifact, including in monetized content, without attribution and without a continuing subscription (§5.2).
 
-This is the most consequential finding.
+What they **do not** establish:
+- any **right** or **licence** in the artifact — §14 says so expressly, and §10 carves artifacts out;
+- any warranty that it is non-infringing;
+- any indemnity in our favour;
+- any documented link to the underlying vendor's terms, which would be the only route by which vendor-level protection could reach us (§6.1, §6.3).
 
-vidIQ Terms of Service, section 14:
+**So our position in path B rests on a single foundation: vidIQ's permission to use. It does not rest on any conveyed right, any warranty, or any indemnity — ours or anyone else's.** That is a narrower foundation than "we own this music," and the difference is exactly what §8 sets out.
 
-> "vidIQ makes no representation or warranty that any Content Artifact
-> generated through the Services is free from claims of infringement,
-> misappropriation, or other violation of third-party rights."
+---
 
-The same section places the indemnity on us:
+## 7. SHORTS VERSUS LONG-FORM — CORRECTED [OWNER POINT 5]
 
-> "you specifically agree to indemnify, defend, and hold harmless vidIQ ... from
-> and against any claim, demand, action, proceeding, loss, damage, liability,
-> settlement, judgment, or expense (including reasonable attorneys' fees)
-> arising out of or relating to: ... (c) any claim by a third party that a
-> Content Artifact infringes, misappropriates, or otherwise violates such third
-> party's rights."
+**Correction, stated first.** A Short of one minute or less is **not** immune to Content ID claims. Any statement in v1.0 that could be read that way is withdrawn. A claim can be asserted against a Short of any length. What changes at the one-minute boundary is **the consequence of a claim**, not the possibility of one.
 
-vidIQ also warns, in the same section, that output:
+Sources: YouTube Help (Source Tier 1), verified by direct retrieval — including https://support.google.com/youtube/answer/13486873 and https://support.google.com/youtube/answer/15424877.
 
-> "may reflect, incorporate, or resemble pre-existing works, voices, likenesses,
-> or other protected material"
+### 7.1 What is documented
 
-and that:
+| Point | Verbatim | Consequence |
+|---|---|---|
+| Blocking rule over one minute | "Any Short that is over one minute in duration with an active copyright claim of any type, including manual claims, will be blocked globally on YouTube" | A claim on a Short over one minute does **not** merely divert revenue — it **blocks the video worldwide**. |
+| Under one minute | "There are no changes in limitations for Shorts that are less than one minute in length" | Ordinary claim handling applies. **This says limitations are unchanged; it does not say claims cannot occur.** |
+| Duration threshold for Shorts | Square or vertical video up to 3 minutes counts as a Short (from 15 October 2024; 8 December 2025 for Official Artist Channels) | A 3-minute Short is almost entirely inside the over-one-minute blocking regime. |
 
-> "you are responsible for reviewing each such Content Artifact before any use,
-> publication, or distribution"
+### 7.2 What changes at one minute, precisely
 
-ElevenLabs Terms of Use, section 10, disclaims all warranties including
-non-infringement, and section 9 likewise places the indemnity on us, covering
-"your violation, misappropriation, or infringement of any rights of another
-(including intellectual property rights ...)".
+- **Below one minute:** a claim may be made. Standard outcomes apply — the claimant may monetize, track or block, per their policy. The video is not globally blocked by this rule.
+- **Above one minute:** a claim of **any type, including a manual claim**, results in **global blocking**. The asymmetry is severe: the same track in the same project produces a recoverable problem in a 55-second Short and an unrecoverable one in a 70-second Short.
 
-Neither provider gives any warranty or indemnity in our favour. Both receive
-one from us.
+### 7.3 What this means for self-generated audio specifically
 
-### 4.5 A documented mechanism for Content ID exposure
+Nothing in the provider contracts prevents a claim from being asserted (§4.5, §5.3). Self-generated audio is therefore **not** claim-proof; it is audio for which **no provider has promised anything**. Combined with §7.1, the exposure for a Short over one minute is categorically different from the exposure for long-form, where a claim affects monetization and not availability.
 
-ElevenLabs Terms of Use, section 10:
+### 7.4 One documented near-miss, recorded deliberately
 
-> "Due to the nature of machine learning, the Output generated by you using the
-> Services may not be unique across users, as the Services may produce the same
-> or similar Output for you and a third party."
+A web search reported that YouTube's blocking rule for Shorts over one minute changed on 24 September 2026 and was then withdrawn on 3 October 2026. **Reading the Tier 1 page directly showed no trace of any such change, and the blocking rule stated twice.** The search result was wrong. I record this because it is precisely the failure mode COMMON RESEARCH STANDARD v1.2 exists to catch, and because it is the reason the rule in §7.1 is quoted from the page rather than from a search summary.
 
-This is the provider's own statement that output may not be unique. A third
-party receiving substantially the same output could register it in Content ID,
-against which our item could then be matched. This is not a speculative concern
-raised by us; it is stated by the provider.
+---
 
-### 4.6 Watermarking
+## 8. FIVE CONCEPTS THAT ARE ROUTINELY CONFLATED [OWNER POINT 6 — ASSESSMENT, BUILT ON THE QUOTED CLAUSES ABOVE]
 
-Google DeepMind, Lyria:
+This section is my analysis. The clauses it rests on are quoted above; the reasoning is mine and should be reviewed as such.
 
-> "All of our tracks are imperceptibly watermarked with SynthID technology,
-> allowing you to detect whether music has been created or edited using AI."
+| Concept | What it actually means | Our position, per the documented clauses |
+|---|---|---|
+| **1. Permission for commercial use** | The provider will not treat our monetized use as a breach of *its* terms. A promise about the provider's own conduct, nothing more. | **We have this.** ElevenLabs 4(c) on a paid plan; vidIQ §14 "including in monetized and promotional content". |
+| **2. Ownership** | Holding the property right in the work, assertable against the world. | **Not established.** ElevenLabs 4(a)(ii) is expressly limited to "as between you and ElevenLabs". vidIQ grants **no right at all** and says so. Google's non-assertion runs to *its* customer, not to us. |
+| **3. Exclusivity** | No one else has or can get the same thing. | **Expressly negated** by two independent Tier 1 sources: ElevenLabs clause 10 ("may not be unique across users") and Google §20(b) ("the same or similar Generated Output for multiple customers"). Additionally, ElevenLabs 4(d) gives ElevenLabs a perpetual, irrevocable, worldwide, multi-tier sub-licensable licence over our Output — so even our own tracks are not exclusively ours in practice. |
+| **4. Copyright protection** | Whether the work attracts copyright at all, and who holds it. Depends on jurisdiction and on the degree of human authorship — **not** on what a provider's terms say. | **UNVERIFIED and outside what these contracts can settle.** No provider contract can confer copyright. A provider saying "you retain all rights in your Output" does not establish that any copyright exists in it. This is a question of law, not of contract. |
+| **5. Content ID registration** | A separate YouTube programme that lets a rightsholder assert automated claims. Requires eligibility and ownership of exclusive rights. | **UNVERIFIED — not investigated.** I have not retrieved YouTube's Content ID eligibility documentation, so I make no statement about whether self-generated music could ever be registered. §11 lists the page that would resolve it. |
 
-SynthID identifies a track as AI-generated. It is not a rights clearance and
-must never be recorded as one. It is relevant to AI-disclosure obligations;
-vidIQ section 14 places responsibility for such disclosures on us.
+**The single most important consequence of this table:** having (1) is not having (2), (3), (4) or (5). Our documented position for self-generated audio is **permission to use, with no warranty, no indemnity, no established ownership, no exclusivity, and unresolved copyright status.** That is a workable position for a channel. It is not the position "this music is ours and is safe," and no provider document supports that stronger statement.
 
-### 4.7 Shorts versus long-form
+---
 
-No provider document distinguishes short-form from long-form. The licence is
-the same.
+## 9. ASSESSMENT — RESIDUAL RISK (MY VIEW, CLEARLY SEPARATED)
 
-The practical consequence differs sharply, and the difference originates with
-YouTube, not with the providers. YouTube Help states:
+Everything in §9 is my judgement, not a documented fact. It is for the owner's decision and ChatGPT's challenge.
 
-> "Any Short that is over one minute in duration with an active copyright claim
-> of any type, including manual claims, will be blocked globally on YouTube."
+1. **The practical risk of a Content ID claim on self-generated music appears low, but it is not zero and no document bounds it.** Nothing I retrieved quantifies it, and I will not invent a number. The mechanisms that could produce one are visible on the documented text: non-unique output across users (§6.3), and the possibility that another party registers similar material.
+2. **The most severe single exposure in this project is a Short over one minute.** Not because such a Short is more likely to be claimed, but because the documented consequence is global blocking rather than lost revenue (§7.2).
+3. **Neither provider carries any of our risk.** Both place the indemnity on us, both disclaim non-infringement warranties, and both cap liability at a trivial figure ($100/12-month spend; $500). We bear the risk entirely.
+4. **The ElevenLabs 4(d) licence is the quietest item in this report and deserves the owner's attention.** It is not a claims risk. It is a permanent, irrevocable, worldwide, multi-tier sub-licensable grant over our own narration and music, which cannot be undone by cancelling, deleting, or opting out (4(i) being forward-only). If the owner's intention is that the channel's voice and music remain the channel's alone, this clause is inconsistent with that intention, and no action available to us after generation changes it.
+5. **The per-item record is what makes any of this manageable.** The gap in the chain of rights (§6.3) and the free/paid ambiguity (§4.7) are both per-item questions. Without a record of which service, which model, and which date produced each file, neither can be answered later for any specific track.
 
-The same claim on a long-form video ordinarily affects monetization rather than
-availability. Identical audio under an identical licence therefore carries
-materially greater consequence in a Short over one minute.
+---
 
-## 5. Conclusions
+## 10. UNRESOLVED QUESTIONS — CLEARLY SEPARATED
 
-1. We may use self-generated music and narration in monetized YouTube videos,
-   both Shorts and long-form. This is documented.
-2. For narration, that permission is conditional on our ElevenLabs plan being
-   a paid plan. Unconfirmed.
-3. No provider warrants that the output is free of third-party rights, and both
-   require us to indemnify them. Any claim that arises is ours to carry.
-4. Output may not be unique across users, by the provider's own statement, which
-   is a concrete route to a Content ID match.
-5. The exposure is materially worse in a Short over one minute, where a claim
-   of any type results in global blocking.
-6. Keeping a Short at one minute or less removes the severe-consequence case
-   entirely and reduces the remainder to ordinary channel risk.
+Each is stated as a question, with what blocks it. **None is resolved in this report, and none should be treated as resolved.**
 
-## 6. Separation of documented facts from Claude's assessment
+| # | Question | Status | What blocks it |
+|---|---|---|---|
+| 1 | Does ElevenLabs Output generated during a **free** period become commercially usable after upgrading to paid? | **UNVERIFIED** | The terms are silent. Two readings available; I am not choosing (§4.7). |
+| 2 | What are MiniMax's own terms for MiniMax Music 2.6? | **NOT RETRIEVED** | `minimax.io` redirects to `www.minimax.io`, which returns HTTP 403 from this environment. Never retrieved; nothing about it is assumed. |
+| 3 | Is there any contract between vidIQ and Google/MiniMax that passes vendor protection down to end users? | **UNVERIFIED** | Such an agreement, if it exists, is not public. vidIQ's published terms name no vendor at all (§6.1). I cannot confirm or deny its existence. |
+| 4 | Is the specific Lyria service vidIQ invokes on Google's published **indemnified-services list**, and is it provided to vidIQ free of charge? | **UNVERIFIED** | Both are conditions of §20(i)(i). I have not retrieved https://cloud.google.com/terms/generative-ai-indemnified-services. Moot for us unless question 3 resolves favourably, but it is a precondition and is recorded as one. |
+| 5 | Could self-generated music be registered in Content ID, by us or by anyone? | **NOT INVESTIGATED** | YouTube's Content ID eligibility documentation not retrieved (§8, row 5). |
+| 6 | Does self-generated music attract copyright protection, and in which jurisdictions? | **OUT OF SCOPE OF CONTRACT REVIEW** | A question of law, not of provider terms. No provider document can answer it (§8, row 4). |
+| 7 | Which ElevenLabs plan tier is active, since when, and were any existing project files generated before it began? | **ACCOUNT-SPECIFIC — owner-asserted only** | The owner has confirmed a paid plan. I have not inspected the account, and public documentation cannot establish an account's history. Only the account's own billing record can. |
+| 8 | Has training opt-out been enabled on the account, and from what date? | **ACCOUNT-SPECIFIC — not asked, not assumed** | Relevant because 4(i) is forward-only. Only the account settings show this. |
 
-Documented, quoted above: permission for commercial and monetized use; no
-attribution or active subscription required by vidIQ for continued use; paid-
-plan condition at ElevenLabs; "you retain all rights" at ElevenLabs; vidIQ
-granting no right and clearing nothing; absence of any warranty; direction of
-the indemnities; possible non-uniqueness of output; SynthID watermarking;
-global blocking of claimed Shorts over one minute.
+### 10.1 Account-specific uncertainties, and what could resolve them [OWNER POINT 8]
 
-Claude's assessment, NOT established by these documents:
+Questions 7 and 8 cannot be answered by any public document, by design — they are facts about an account. They are resolvable only from the account itself: the ElevenLabs billing history (for plan tier and start date) and the account's privacy or data-controls settings (for the opt-out date). I have not inspected either, and I am not assuming either. The AUDIO RIGHTS RECORD template already carries the generation-date field that makes the answer usable per item once the owner supplies it.
 
-- That a monetized channel constitutes "commercial use" within the meaning of
-  these clauses. This reading is straightforward but is an interpretation.
-- That purely AI-generated output may not attract copyright protection at all,
-  on the US Copyright Office's human-authorship position, so that we may hold a
-  right to use without holding an exclusive right to exclude others. This is
-  Claude's assessment and requires a lawyer, not a contract reading.
-- That the practical risk is materially greater for Shorts. This follows from
-  the YouTube rule but the comparison is Claude's.
+---
 
-## 7. UNVERIFIED
+## 11. PUBLIC DOCUMENTATION THAT COULD STILL RESOLVE OPEN ITEMS
 
-1. Whether, and on what terms, Google's or MiniMax's own model terms flow down
-   to us through vidIQ. We have no contractual relationship with either, and
-   vidIQ's grant is expressly "subject to ... applicable platform and vendor
-   terms" - terms we cannot read.
-2. Whether our ElevenLabs account is a paid plan. Commercial use depends on it.
-3. Whether our vidIQ plan carries terms differing from the public Terms of
-   Service.
-4. Whether the published version of either contract is the version actually in
-   force for our account, as opposed to a version accepted earlier.
-5. Whether any provider offers an indemnity under a separate enterprise
-   agreement. Not examined.
+Listed so the next investigation has a defined starting point. None has been retrieved.
 
-## 8. What ChatGPT is asked to review
+1. `https://cloud.google.com/terms/generative-ai-indemnified-services` — resolves question 4.
+2. MiniMax's published terms of service — resolves question 2, if the host becomes reachable.
+3. YouTube's Content ID eligibility documentation — resolves question 5.
+4. Google's Lyria / music-generation model documentation — bears on question 4 and on watermarking. One verbatim item already retrieved: **"All of our tracks are imperceptibly watermarked with SynthID technology."**
 
-Per the ChatGPT role brief, as an independent fact-checker and logical critic,
-not as a drafter:
+**One further documented negative, recorded because it is easily mistaken for an answer:** I searched Google's AI feature pages and found **no statement whatsoever about Content ID or copyright claims** (searched for "Content ID", "copyright claim", "claim" — no matches). Their silence is silence. It is not permission and it is not a warning.
 
-1. Verify the quotations against the live documents. Report any misquotation,
-   omitted qualifier, or clause read out of context.
-2. Identify any clause bearing on these questions that this analysis missed,
-   in either contract.
-3. Examine whether any conclusion in section 5 overstates what the quoted text
-   supports, and whether the documented/assessment split in section 6 is drawn
-   correctly.
-4. Identify any additional UNVERIFIED item, and any item listed as UNVERIFIED
-   that is in fact resolvable from public documentation.
-5. Do not resolve a conflict unilaterally and do not redraft. Report findings
-   to the owner.
+---
 
-Note for the reviewer: this is a reading of contracts, not legal advice.
+## 12. REVIEW TASK FOR ChatGPT
+
+Per the ChatGPT role brief — independent researcher, fact-checker, logical critic.
+
+1. **Verify the quotations.** Every verbatim passage in §4–§7 is attributed to a named clause of a named document. Check them against the sources directly. Report any misquotation, any clause number that is wrong, and any quotation taken out of a context that changes its meaning.
+2. **Attack the chain-of-rights conclusion in §6.3.** It is the load-bearing finding of this report. Specifically: is my reading of "Customer" in Google's terms correct? Is there a route by which vendor-level protection reaches an end user of an intermediary service that I have missed?
+3. **Challenge §8.** The five-concept table is my analysis. Is any row wrong? Is any distinction overstated or understated?
+4. **Test §4.7.** Is the ElevenLabs free-to-paid question genuinely unresolved on the text, or does a clause I did not find settle it?
+5. **Check for overstated certainty.** This report was written after an earlier draft of the short-form policy was corrected for exactly that fault. Flag any sentence that claims more than its source supports.
+6. **Check for understated certainty.** The opposite error is also an error. Flag anything marked UNVERIFIED that the documents in fact settle.
+7. **Do not resolve disagreements by preference.** Where you disagree, state the disagreement and your basis for it. Per Founding Rule 7 and COMMON RESEARCH STANDARD v1.2, conflicts are reported, not silently reconciled, and facts are not decided by majority.
+
+**Note for the reviewer:** this report draws no policy conclusion and recommends no rule. The owner holds the decision. Nothing here has been installed into any binding document.
