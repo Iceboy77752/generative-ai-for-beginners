@@ -5,6 +5,8 @@
 **Prepared by:** Claude (Project Director)
 **Status:** INVESTIGATION REPORT — NOT A POLICY. Nothing here amends the SYSTEM SPECIFICATION, the STUDIO CHARTER, COMMON RESEARCH STANDARD v1.2, or any role brief. No audio policy is approved and no Content ID registration is proposed.
 **Supersedes:** v2.1
+**Account facts confirmed by the owner, 2026-12-19:** residence **Turkey** (not EEA/Switzerland/UK → the **non-EEA** terms govern, which is the version analysed here); ElevenLabs plan **Creator**, upgraded from Starter; **no audio file was generated during any free period.** These close unresolved items 1, 9, 11 and 12, and make item 13 answerable. See §0.2.
+
 **Incorporates:** ChatGPT's SECOND REVIEW of v2.1 — each point verified independently against the live documents before acceptance.
 
 ---
@@ -17,6 +19,19 @@
 - **Confirmed by the review and left standing: 2** (Google/Lyria; ElevenLabs 4(d))
 - **Found by me in this round, raised by neither review: 1 — and it is the most important document in the whole investigation** (§4A)
 - **An error of the opposite kind corrected: 1** — an item both reviews insisted be left UNVERIFIED turns out to be **expressly settled** by a document neither of us had read (R14). Understating certainty is as much an error as overstating it.
+
+## 0.2 EFFECT OF THE OWNER'S CONFIRMED ACCOUNT FACTS
+
+| Confirmed | Consequence for this report |
+|---|---|
+| **Residence: Turkey** | Turkey is not in the EEA, Switzerland or the UK, so the **non-EEA** Terms of Service apply — the version retrieved and analysed throughout. **Item 11 closed.** The EEA/CH/UK version is no longer relevant and review task 3 of §12 is withdrawn. |
+| **Plan: Creator** (upgraded from Starter) | The governing row of Exhibit A is **Creator**. **Item 12 closed.** Per Music Terms §1.5, Output created during the Starter period is now subject to the Creator plan. |
+| **No free-period audio** | **Item 1 is moot and item 9 is closed.** The free/paid transition question, which occupied §4.7 of v2.0 and R7/R14 of later versions, has no application to this project. The analysis is retained for its reasoning but is **no longer a live question.** |
+| **Individual operation** | Creator is *"For Individual Use Only"*. This is satisfied while the owner operates the channel personally. **It would cease to be satisfied if the channel were operated by a registered entity**, which would require Scale or above. Item 13 reframed as a forward-looking condition, not an open question. |
+
+**One practically material finding that is not a rights question.** Exhibit A, row *"High-Quality Downloads (lossless WAV or 192 kbps mp3)"*: **Free No · Starter No · Creator No · Pro Yes · Scale Yes · Business Yes**. On the Creator plan, high-quality music downloads are **not available**. This has no bearing on permission — Creator carries full online commercial Media Rights — but it caps delivered audio quality below 192 kbps mp3, and **Pro is the first tier offering lossless WAV.** For a cinematic documentary channel this is the one documented reason to consider a higher tier, and it is a production-quality decision, not a legal one.
+
+**Scope note, recorded in fairness to the owner's challenge.** The owner asked why a paid-plan account warranted so much investigation of free-plan terms. The answer: one reason was legitimate — §1(c) ties commercial-use permission to plan status, so any file generated before the paid plan began would have carried a real question, and that could not be known until asked. The owner has now confirmed no such file exists. **The remainder of the free-plan material in v2.0–v2.2 — the Free column of Exhibit A, the Free download prohibition, the Free attribution requirement — was not needed for this project and is retained only as part of the quoted source table.** Reporting a whole table because the whole table was found is thoroughness that became noise, and it is recorded as such.
 
 ---
 
