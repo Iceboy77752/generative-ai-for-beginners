@@ -1,19 +1,136 @@
-SYSTEM SPECIFICATION v1.10
+SYSTEM SPECIFICATION v1.11
 
 Documentary Production System
 
-Status: IMPLEMENTED — awaiting owner acceptance
+Status: IMPLEMENTED — AWAITING OWNER ACCEPTANCE
 Implemented: 2026-12-20
-Supersedes: SYSTEM SPECIFICATION v1.9.1 (preserved at SYSTEM-SPEC-EN-v1.9.1.md)
+Supersedes: SYSTEM SPECIFICATION v1.10 (preserved at SYSTEM-SPEC-EN-v1.10.md)
+Earlier version preserved: v1.9.1 (SYSTEM-SPEC-EN-v1.9.1.md)
 Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
 ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
 
-Revision note: v1.10 installs the SHORT-FORM CONTENT POLICY as Section 11,
-moves the former Section 11 (FINAL OPERATING PRINCIPLE) to Section 12, corrects
-three structural defects in Section 8, resolves four open issues, and adds a
-Tier 1 source archiving procedure. No stage, gate, team member, claim tier,
-source tier, evidence status or approval authority was added, removed or
-altered. COMMON RESEARCH STANDARD v1.2 and every role brief are untouched.
+Revision note: v1.11 is a controlled corrective revision of v1.10. It implements
+eleven of the twelve corrections of the independent review, implements the
+twelfth in part on verified evidence that contradicts part of its premise, and
+reverses one element installed by v1.10. Every platform value it touches was
+re-verified by direct retrieval on 20 December 2026. No stage, gate, team member,
+claim tier, source tier, evidence status or approval authority was added, removed
+or altered. No archive folder was renamed or removed. COMMON RESEARCH STANDARD
+v1.2 and every role brief are untouched.
+
+Change log, v1.10 to v1.11:
+
+ 1. Section 1.2 — the 8-15 minute target is stated to apply to long-form
+    documentary productions and is expressly not imposed on an independently
+    designed Short. (Review correction 12.)
+ 2. Section 5.5 — the interim label for a disputed classification is withdrawn.
+    v1.10 directed that the claim carry "the more cautious" of the contested
+    labels on Rule 9's strength ordering. That amounted to a general ranking
+    applied to labels that differ in meaning, and a standing default to (a)
+    could collide with this section's own rule that positive evidence of
+    non-occurrence must not be classified as a mere absence of evidence. No
+    interim operative label is now designated: both contested labels are
+    recorded, the dispute goes to the Conflict Matrix, and the question is
+    referred to the owner and listed in Section 10. PROVISIONAL — DISPUTED is
+    retained as a status marking, not a label. (Review correction 11. This
+    reverses part of the v1.10 final correction pass.)
+ 3. Section 8.1 — the 05-decision mapping row now names the project's permanent
+    owner decision record. The folder is neither renamed nor removed.
+    (Review correction 10.)
+ 4. Section 8.2 — a permanent, append-only owner decision record is designated,
+    "OWNER_DECISIONS.md" in the project's 05-decision folder, created from the
+    new master template OWNER_DECISIONS.template.md. Project State field 4
+    continues to show the latest decision and field 10 carries the path to the
+    record; the record governs where the two differ. Project State still
+    contains exactly the ten required data fields. (Review correction 10.)
+ 5. Section 8.4 — the archive scope is split into two classes: Class 1, Tier 1
+    research evidence supporting a Fact Ledger claim; Class 2, standing
+    operational authority such as a platform rule or a provider's terms. A
+    Class 2 source is not entered in the Fact Ledger merely because it has been
+    archived. This resolves the inconsistency with Section 11.1, which records
+    platform-rule verification in production documentation and never in the
+    ledger. (Review correction 8.)
+ 6. Section 8.4 — the archiving obligation is made event-based rather than tied
+    to Stage 3, covering sources introduced at Stage 4 arbitration, later
+    fact-checking, the Stage 9 re-check, revisions and production verification.
+    Responsibility is allocated to Claude, following from existing Fact Ledger
+    ownership under Section 4.3; no new role is created. Stage 3 reworded to
+    match. (Review correction 9.)
+ 7. Section 11.1 — the sixty-second boundary. v1.10 treated a Short of exactly
+    one minute as belonging to the lower-risk band, under a heading reading "one
+    minute or less", although the relieving clause it relies on is worded "less
+    than one minute". Three operational bands are now stated: under 60 seconds,
+    exactly 60 seconds (a boundary case, not confirmed exempt, re-verified
+    before publication and treated as the higher-risk band while the
+    documentation is silent), and over 60 seconds to three minutes. The review's
+    premise that a page describes the affected range as "one to three minutes"
+    was tested by direct retrieval and NOT adopted: that wording appears on the
+    music-eligibility page as a statement about upload categorization, not as the
+    blocking threshold, and the two pages agree on the threshold itself. The
+    difference in the scope of the claim across the pages, and the difference in
+    the stated effect of resolving one, are recorded. (Review correction 4.)
+ 8. Section 11.1 — "claim-free" is withdrawn as a description of any category.
+    What YouTube states about the Audio Library is confined to claims asserted
+    through the Content ID system, and is now reproduced with an express
+    statement that it is not a guarantee against copyright disputes, takedown
+    requests, legal claims or licensing errors. (Review correction 3.)
+ 9. Section 11.1 — category 4 rewritten. YouTube documents two licence types in
+    the Audio Library, one requiring no attribution and one Creative Commons
+    licence requiring that the artist be credited in the video's description.
+    Ten per-track record fields are now required, including licence type,
+    whether attribution is required, the exact attribution text, and
+    confirmation that it was placed in the published description. Publication
+    without a required attribution is stated to breach the licence.
+    (Review correction 2.)
+10. Section 11.1 — category 5 rewritten to separate three things that v1.10
+    ran together: restrictions arising from particular music-partner
+    agreements, track-specific conditions, and the absence of a universal
+    commercial-use guarantee for the library as a whole. The documentation
+    establishes neither that every track carries the personal, non-commercial
+    restriction nor that any track is commercially cleared. The conservative
+    operational default is unchanged: UNVERIFIED / NOT CLEARED, with the owner's
+    explicit confirmation required. The section now states expressly that it
+    does not assert categorical prohibition. (Review correction 1.)
+11. Section 11.1 — the C1 mobile path is split into three documented workflows:
+    gallery import of an already-edited video, multi-clip building inside the
+    creation interface, and direct recording. The fifteen-second figure was
+    located and its scope corrected: it belongs to YouTube Create, a separate
+    editing application, where library music is removed on export of a video
+    longer than 15 seconds. It is not a music-length limit in the Shorts camera,
+    and the 15-second value on the record screen is a duration selector for the
+    Short. The review's placement of this limit was not adopted. Values that
+    YouTube leaves unreconciled are recorded as UNVERIFIED and routed to direct
+    testing. (Review correction 5.)
+12. Section 11.1 — the citation for the personal, non-commercial sentence is
+    corrected. The page cited on 18 December 2026 now returns HTTP 404; the
+    sentence was located on the renumbered "Enhance your Shorts" page and is
+    re-cited to it. All eight platform sources are listed with the 20 December
+    2026 re-verification date.
+13. Section 11.1 — category 2 extended with the per-item fields the audio
+    investigation identified, and with an express statement of adoption status:
+    AUDIO RIGHTS FINDINGS v2.2 is an investigation, the operational sheet derived
+    from it remains PROPOSAL — NOT INSTALLED, and the owner has adopted no audio
+    policy. Provider terms bind by contract regardless; no unresolved question is
+    converted into a permission. (Review correction 7, implemented within the
+    limits of what has actually been adopted.)
+14. Section 11.10 — owner risk acceptance is expressly separated from legal
+    permission. Owner approval may authorize proceeding with a disclosed risk; it
+    does not create a licence, override a rights holder's restrictions, waive a
+    contractual condition, or establish permission for uncleared material. The
+    owner's authority under Section 1.4 is undiminished. (Review correction 6.)
+15. Section 10 — version markers updated, and the two open issues referred to the
+    owner recorded explicitly.
+16. Section 8.1 — the sentence recording where Gate 1 and Gate 3 decisions are
+    kept now points to the permanent owner decision record in "05-decision",
+    which is where Section 8.2 places them, instead of to the Project State file
+    alone. This inconsistency was created by change 4 and was found by the
+    verification pass.
+17. AUDIO-RIGHTS-RECORD.template.md — ElevenLabs citations corrected to §1(c),
+    §4(a), §4(c)(ii), §4(d) and §4(k) per FINDINGS v2.2 §R9, replacing the wrong
+    numbering the template carried; the Music Terms operational duties added; the
+    new per-item fields added; and the question "whether our ElevenLabs account
+    is a paid plan" moved from UNVERIFIED to closed, the owner having confirmed
+    the Creator plan on 19 December 2026.
 
 Change log, v1.9.1 to v1.10:
 
@@ -97,7 +214,11 @@ The system must prioritize factual integrity, intellectual honesty, and narrativ
 
 1.2 Production Format
 
-- Target video duration: 8-15 minutes.
+- Target video duration for long-form documentary productions: 8-15 minutes.
+  This target applies to long-form documentary productions only. It is not
+  imposed on an independently designed Short, whose running time is governed by
+  Section 11. It does not alter the definition of Production Format, nor the
+  separate YouTube Platform Classification rules recorded in Section 11.1.
 - Primary language of narration and scripts: Persian.
 - Internal research, briefs, evidence reports, and production documentation: English.
 - Visual style: cinematic documentary storytelling, potentially using hybrid stickman characters and richly illustrated environments.
@@ -574,20 +695,33 @@ evidence qualifies, the disagreement is preserved, not resolved by majority vote
 or by Claude's preference. Both positions and both evidentiary bases are
 recorded in the Conflict Matrix. Founding Rules 4 and 7 govern.
 
-Provisional treatment while the disagreement stands. The claim carries the more
-cautious of the contested labels, marked PROVISIONAL — DISPUTED, together with a
-pointer to the Conflict Matrix row. The provisional marking is mandatory: an
+Treatment while the disagreement stands. No single label is designated as
+operative. Both contested labels are recorded against the claim, each attributed
+to the position that argues for it, under the marking PROVISIONAL — DISPUTED,
+together with a pointer to the Conflict Matrix row. The marking is mandatory: an
 unresolved classification must never be presented, in the ledger or in the
-script, as though it were settled.
+script, as though it were settled. PROVISIONAL — DISPUTED is a status marking on
+a contested classification, not a fourth label, and it leaves the meaning of (a),
+(b) and (c) untouched.
 
-"The more cautious label" means, precisely: of the labels in contention, the one
-that asserts least about non-occurrence, on Rule 9's own ordering from weakest
-to strongest — (a), then (b), then (c). So a dispute between (a) and (b)
-provisionally carries (a); a dispute between (b) and (c) provisionally carries
-(b). Caution here means claiming less than the evidence might support, never
-more. It does not mean choosing the label that is more convenient for the
-narrative, and it is not a new label: PROVISIONAL — DISPUTED is a status marking
-on one of the three official labels, not a fourth label.
+Why no interim label is designated. Labels (a), (b) and (c) differ in meaning,
+not merely in degree of confidence. Rule 9 does order them by strength, but it
+supplies no rule for selecting between two of them while a dispute is open, and
+this specification does not supply one either. To designate one would require
+either a general ranking applied to labels that assert different things, or an
+amendment to the binding standard; both exceed this specification's authority.
+A standing default to (a) would additionally collide with this section's own
+mandatory rule that positive evidence of non-occurrence must not be classified
+as a mere absence of evidence. The question is recorded as an open issue for
+owner decision and is listed in Section 10.
+
+Consequences while a classification is unresolved. The claim may not be used in
+the script in any way that presupposes either contested label, and may not carry
+a load-bearing role in the answer to the central question, per Founding Rules 4,
+10 and 15. Where the subject requires the claim to be addressed, the disagreement
+itself is reported. The dispute is resolved when the members agree on the
+evidence, when new evidence settles it, or by the owner's decision under
+Section 1.4 — never by majority vote and never by Claude's preference.
 
 The provisional treatment ends only when the members agree on the evidence, new
 evidence settles it, or the owner decides. The resolution, and the label before
@@ -711,9 +845,11 @@ Claude must preserve meaningful differences between the researchers' findings.
 
 It must not merge claims merely because they appear similar.
 
-Tier 1 sources that support a claim recorded in the Fact Ledger are archived at
-this stage, per Section 8.4, and the ledger cites both the original URL and the
-archive identifier.
+Tier 1 sources that support a claim recorded in the Fact Ledger are first
+archived at this stage, per Section 8.4, and the ledger cites both the original
+URL and the archive identifier. Archiving is an event-based obligation, not one
+discharged solely here: a qualifying source introduced at any later stage is
+archived when it enters the record.
 
 Stage 4 — Disagreement Audit
 
@@ -1170,7 +1306,7 @@ Folder | What is archived there | Stage or Gate
 02-ledger | The official Fact Ledger, and the archived Tier 1 sources it cites, per Section 8.4 | Stage 3
 03-conflicts | The Conflict Matrix and the disagreement audit | Stage 4
 04-structures | Proposed narrative structures and openings | Stage 5
-05-decision | The owner's recorded narrative decision | Gate 2
+05-decision | The owner's recorded narrative decision, and the project's permanent owner decision record (OWNER_DECISIONS.md), per Section 8.2 | Gate 2, and every owner decision in the project
 06-script | The script as first written | Stage 6
 07-reviews | Member reviews of the script | Stage 7
 rewrite-drafts | Script drafts produced by the rewrite, including superseded drafts | Stage 8
@@ -1188,8 +1324,9 @@ descriptively rather than numerically so that it cannot be mistaken for
 
 A superseded draft is kept, not overwritten. Stage 0 and Gates 1 and 3 have no
 archive folder of their own: Stage 0 precedes the project archive, and the
-decisions at Gates 1 and 3 are recorded in the Project State file under
-Section 8.2.
+decisions at Gates 1 and 3 are recorded in the permanent owner decision record
+required by Section 8.2, which is kept in "05-decision", with the current
+position shown in the Project State file.
 
 8.2 Project State File
 
@@ -1217,6 +1354,37 @@ It must contain:
 The Project State file is a navigation and status document.
 
 It must not duplicate the full Fact Ledger, Conflict Matrix, or research reports.
+
+The permanent owner decision record
+
+Field 4 records the latest owner approval or decision. On its own that is a
+rolling value: each new decision overwrites the one before it, so the history of
+the three approval gates would not survive in the state file.
+
+Every project therefore also keeps "OWNER_DECISIONS.md", in its "05-decision"
+folder, created from the master template "OWNER_DECISIONS.template.md". It is
+append-only. An entry is never edited and never deleted; a decision later changed
+is recorded as a new entry that supersedes the earlier one, with both remaining
+visible. Each entry records:
+
+- the date of the decision;
+- the subject of the decision;
+- the exact decision, in the owner's own terms;
+- any condition or limitation the owner attached;
+- the document and version the decision was made against;
+- the stage or gate it belongs to.
+
+It must record, at minimum, the Stage 0 decision, the Gate 1, Gate 2 and Gate 3
+decisions, and every other consequential owner approval or rejection.
+
+The two records do not compete for authority. OWNER_DECISIONS.md is the
+authoritative history; Project State field 4 shows the current position and
+field 10 carries the path to the record. Where the two differ,
+OWNER_DECISIONS.md governs and the state file is corrected from it. No decision
+is held in both as an independent authority.
+
+This provision renames and removes no archive folder, and Project State still
+contains exactly the ten data fields listed above.
 
 Claude must read Project State before continuing an existing project.
 
@@ -1252,14 +1420,30 @@ and the wording relied on then becomes unverifiable. This section defines a
 limited archiving procedure so that the evidence behind a recorded claim remains
 checkable.
 
-Scope — deliberately narrow
+Scope — two classes of source, deliberately narrow in both
 
-Archive only a Tier 1 source that is actually used to support a finding or claim
-recorded in the Fact Ledger.
+Class 1, research evidence. A Tier 1 source that is actually used to support a
+finding or claim recorded in the Fact Ledger.
 
-A source that was merely opened, discovered, searched or consulted without
-supporting a recorded claim is NOT archived. Archiving every source consulted
-would be work without benefit.
+Class 2, standing operational authority. An authoritative source that governs how
+production is carried out rather than what is factually true: a platform rule, a
+provider's terms, a licence, or a comparable operational requirement the project
+relies on.
+
+A source that was merely opened, discovered, searched or consulted, without
+either supporting a recorded claim or being relied on as operational authority,
+is NOT archived. Archiving every source consulted would be work without benefit.
+
+The two classes share this archiving procedure and nothing else. A Class 2 source
+is not entered in the Fact Ledger merely because it has been archived, and
+archiving it does not turn it into subject-matter research. Section 11.1 governs
+this directly for platform rules: a platform-rule verification is
+production-configuration research, recorded in the project's production
+documentation and never in the Fact Ledger. Archiving the page and recording the
+verification are two separate acts with two separate destinations, and neither
+implies the other. The distinction between factual research evidence and
+operational authority is preserved throughout. No source tier is changed, created
+or reinterpreted by this section.
 
 Required metadata
 
@@ -1294,9 +1478,38 @@ folder, under a "sources" subfolder. Each archived file carries a unique
 identifier so that sources from different projects cannot be confused with one
 another.
 
-A source that is not specific to one project — a standing contract, a platform
-rule, a provider's terms — is archived once at "studio/sources/" and cited by
-every project that relies on it, rather than copied into each.
+A Class 2 standing source — a contract, a platform rule, a provider's terms — is
+archived once at "studio/sources/". Every project that relies on it references
+that single archived copy; no project holds a duplicate. Where such a source is
+itself replaced by a new version, the superseded copy is retained alongside the
+current one, because a decision taken under the earlier wording was taken under
+that wording and must remain checkable against it.
+
+When a source is archived
+
+The obligation is event-based. It is not confined to one stage.
+
+A Class 1 source is archived at the moment it is incorporated into the official
+research record — that is, when the claim it supports is entered in the Fact
+Ledger or an existing row is amended to rest on it. Stage 3 is where this
+ordinarily happens first, but it is not the only occasion. A qualifying source
+may also be introduced by the arbitration research of Stage 4, by later
+fact-checking, by the Stage 9 re-check, by any revision, or during
+production-stage verification. Wherever it enters, it is archived at that point,
+not retrospectively at the end of the project.
+
+A Class 2 source is archived when it is first adopted or relied on. It is
+archived again when the source itself changes and the project relies on the new
+wording, the superseded copy being retained. Later projects reference the
+existing archive; the same standing source is never duplicated per project.
+
+Responsibility. Claude maintains the official Fact Ledger under Section 4.3, and
+is consequently responsible for ensuring that any source supporting a ledger row
+has been archived, whenever it was introduced and by whichever member. A member
+introducing a qualifying source supplies the citation and a retrievable
+reference; carrying out the archiving and recording its metadata is Claude's.
+This paragraph allocates a duty that already follows from existing ledger
+ownership. It creates no new role, responsibility or authority.
 
 Copyright and access
 
@@ -1365,8 +1578,9 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.10 (implemented, awaiting owner acceptance)
-- Previous specification: v1.9.1 (approved by owner; preserved at SYSTEM-SPEC-EN-v1.9.1.md)
+- Current system specification: v1.11 (implemented, awaiting owner acceptance)
+- Previous specifications: v1.10 (preserved at SYSTEM-SPEC-EN-v1.10.md), v1.9.1
+  (approved by owner; preserved at SYSTEM-SPEC-EN-v1.9.1.md)
 - Current workflow stage: Stage 0
 - Topic selection: Open
 - Factual research: Not started
@@ -1375,6 +1589,24 @@ At the adoption of this specification:
 - Production: Not started
 
 No previous project stage should be assumed complete unless its completion is documented in the relevant project archive.
+
+Open issues referred to the owner
+
+These are recorded here so that they are not mistaken for settled questions.
+Neither is resolved by this specification.
+
+1. Section 5.5 — interim labelling of a disputed classification. Where members
+   disagree over which of the official labels (a), (b) or (c) applies and the
+   disagreement cannot be resolved from the evidence, no interim operative label
+   is designated. COMMON RESEARCH STANDARD v1.2 Rule 9 provides no selection
+   rule, and supplying one here would require either a general ranking of labels
+   that differ in meaning or an amendment to the binding standard. The owner
+   decides each such case, or decides a standing rule.
+2. Section 11.1 — the exact sixty-second case. YouTube's blocking rule is worded
+   for a Short "over one minute" and its relieving clause for one "less than one
+   minute"; a Short of exactly sixty seconds falls inside neither. Pending a
+   change in YouTube's wording, the case is treated operationally as the
+   higher-risk band.
 
 ---
 
@@ -1485,8 +1717,23 @@ Primary source: YouTube Help, "Understand three-minute YouTube Shorts",
 https://support.google.com/youtube/answer/15424877
 Supporting source: YouTube Help, "Music eligibility for YouTube Shorts",
 https://support.google.com/youtube/answer/13486873
-Verified: 18 December 2026, by direct retrieval. Neither page shows a
-last-updated date.
+Further sources, for the audio and creation-workflow values recorded below:
+YouTube Help, "Use music and sound effects from the YouTube Audio Library",
+https://support.google.com/youtube/answer/3376882; "Enhance your Shorts",
+https://support.google.com/youtube/answer/16215842; "Create YouTube Shorts",
+https://support.google.com/youtube/answer/10343433; "Add & edit audio",
+https://support.google.com/youtube/answer/13521394; "Tips to create YouTube
+Shorts", https://support.google.com/youtube/answer/12948448
+
+Verified: 18 December 2026, by direct retrieval. Re-verified: 20 December 2026,
+by direct retrieval of all eight pages above. No page shows a last-updated date;
+each carries only a copyright year.
+
+One page cited by the 18 December retrieval,
+https://support.google.com/youtube/answer/12325579, returned HTTP 404 on
+20 December 2026. Its content was located on the renumbered pages listed above
+and is re-cited to them. A quotation in this section whose page could not be
+re-retrieved is marked where it occurs.
 
 Classification
 
@@ -1521,32 +1768,75 @@ a claim its own label creates automatically, where a 1-3 minute Short uses the
 label's music synced offline. Release of such a claim is obtained from the
 label.
 
-Shorts of one minute or less - what the threshold does and does not mean
+The sixty-second boundary - stated exactly, not resolved beyond the documentation
 
-YouTube states, verbatim:
+YouTube's two clauses do not meet. The blocking rule is worded in terms of a
+Short that is "over one minute" or "longer than one minute". The relieving clause
+is worded differently, verbatim:
 
   "There are no changes in limitations for Shorts that are less than one minute
   in length."
 
-This means the additional global-block restriction above does not apply. It
-does not mean such Shorts are exempt from copyright.
+A Short of exactly sixty seconds is neither over one minute nor less than one
+minute. On the documentation's own wording it falls inside neither clause, and
+YouTube does not address the case. This specification does not resolve it by
+preferring one reading, because preferring one would mean asserting a platform
+rule the platform has not stated.
 
-A Short of one minute or less remains fully subject to ordinary copyright law
-and to YouTube's ordinary enforcement: Content ID claims may still be asserted,
-with whatever consequences the claimant's policy carries; copyright removal
-requests may still be filed; and copyright strikes may still be issued. Nothing
-in the one-minute threshold reduces the rights of a rights-holder or the
-obligations of this production.
+Operational bands, conservative where the documentation is silent:
+
+- Under 60 seconds. Not subject to the additional over-one-minute blocking rule
+  as YouTube currently describes it.
+- Exactly 60 seconds. A boundary case. It is NOT classified as confirmed exempt.
+  Before publication, the current wording of the pages above is re-verified and
+  the result recorded with its date. Where the documentation is still silent or
+  ambiguous, the case is treated operationally as the higher-risk band and the
+  production proceeds on that footing.
+- Over 60 seconds and up to three minutes. The additional blocking-risk
+  procedure in this section applies in full.
+
+A review premise examined and not adopted. It has been put to this system that
+one YouTube page describes the affected range as "one to three minutes", which
+would make the exact-sixty-second case clearly affected. Direct retrieval on
+20 December 2026 does not support that reading. The "1-3 minutes" wording occurs
+on the music-eligibility page as a statement about upload categorization - "all
+new vertical videos that are 1-3 minutes in length will be categorised as
+Shorts" - and not as the threshold of the blocking rule. The two pages are
+consistent with each other on the blocking threshold itself. The ambiguity is
+therefore not a conflict between pages; it is a gap at exactly sixty seconds,
+which neither page closes. Recorded as found, and treated as the higher-risk band
+by the rule above.
+
+A difference in the scope of the claim, recorded rather than averaged. The same
+page states the blocking rule once for "an active copyright claim of any type,
+including manual claims" and once, in its own FAQ, for "an active Content ID
+claim"; the music-eligibility page states it for "an active copyright claim". The
+wider wording is the one this system plans against. The pages also differ on the
+remedy's effect: one states that the Short becomes viewable and eligible for
+monetization once the claim is resolved, the other states only that it becomes
+viewable.
+
+What the threshold does not mean. A Short under one minute remains fully subject
+to ordinary copyright law and to YouTube's ordinary enforcement: Content ID
+claims may still be asserted, with whatever consequences the claimant's policy
+carries; copyright removal requests may still be filed; copyright strikes may
+still be issued. Nothing in the one-minute threshold reduces a rights-holder's
+rights or this production's obligations.
 
 The threshold narrows one specific additional restriction. It is not a safe
 harbour, and must never be presented to the owner as one.
 
-Audio rights and risk - no category is guaranteed claim-free
+Audio rights and risk - no category is guaranteed free of copyright disputes
 
-No audio category is described as universally immune to copyright claims unless
-YouTube explicitly establishes that status. At the verification date, YouTube
-explicitly establishes it for exactly one category: YouTube Audio Library
-royalty-free music.
+No audio category is treated as immune to copyright claims. At the verification
+date YouTube makes a statement about Content ID for exactly one category, the
+YouTube Audio Library, and that statement is narrow: it addresses claims asserted
+through the Content ID system, and nothing wider.
+
+The word "claim-free" is not used in this specification as a description of any
+category, because it invites a reading the documentation does not support. What
+YouTube states about the Audio Library is set out verbatim under category 4,
+together with what it does not state.
 
 A licence establishes permission under its terms. It does not by itself prevent
 a Content ID claim, because claims are asserted through Content ID by
@@ -1569,15 +1859,49 @@ The five categories, each with its documentation duty:
 
 2. AI-generated music
 
-   NOT established as claim-free. YouTube's pages on Dream Track and on
-   AI-generated Shorts features contain no statement about Content ID or
-   copyright claims, and YouTube states that creators remain responsible for
-   content created with AI tools.
+   No Content ID statement exists for this category. YouTube's pages on Dream
+   Track and on AI-generated Shorts features contain no statement about Content
+   ID or copyright claims, and YouTube states that creators remain responsible
+   for content created with AI tools.
 
-   Document: provider and model, generation date, the provider's licence and
-   output-ownership terms, whether commercial use is granted, and whether the
-   provider offers any indemnity. Record the absence of a YouTube claim-free
-   statement as a standing limitation.
+   Document: provider and service; product or model, with its version where the
+   provider exposes one; generation date; the account plan active at the
+   generation date; the provider's terms or policy version relied on; output
+   type (music, narration or sound effect); the provider's licence and
+   output-ownership terms; whether commercial use is granted; any required
+   attribution or AI disclosure; the result of the clearance review; whether any
+   indemnity is offered; and the remaining limitations and unresolved questions.
+   Record the absence of a YouTube Content ID statement as a standing limitation.
+
+   The per-item record is kept on the template at
+   "studio/AUDIO-RIGHTS-RECORD.template.md". Where that template already carries
+   a field, it is used; no parallel field is created for the same thing.
+
+   Provider-side obligations, and their adoption status
+
+   A provider's terms may impose duties on how audio is produced, independently
+   of anything YouTube requires: restrictions on what a generation may be
+   prompted with, a duty to review output for clearance before publication, a
+   restriction on redistributing output as a library, and a duty to comply with
+   the publishing platform's AI-disclosure requirements. Where such a duty
+   applies to a service this project uses, it is recorded in the per-item audio
+   record and observed in production.
+
+   What has and has not been adopted, stated exactly. AUDIO RIGHTS FINDINGS v2.2
+   is an investigation report, not a policy; it says so on its face. The AUDIO &
+   MUSIC OPERATIONAL SHEET derived from it carries the status PROPOSAL — NOT
+   INSTALLED. As at the date of this revision the owner has adopted no audio
+   policy. Consequently:
+
+   - No obligation is recorded here as owner-adopted policy, because none is.
+   - Provider terms bind this project as a matter of contract whether or not a
+     policy is adopted, and the per-item record captures them per item at the
+     generation date, since those terms can change prospectively.
+   - Every question the investigation left open remains UNVERIFIED and is not
+     converted into a permission by being referenced here.
+   - Adopting the operational sheet, in whole or in part, is the owner's
+     decision. This specification neither adopts it nor pre-empts it, and
+     nothing in this section amends the investigation or its legal conclusions.
 
 3. Music licensed specifically for the project
 
@@ -1590,48 +1914,131 @@ The five categories, each with its documentation duty:
    required and has been obtained. An unobtained clearance is recorded as an
    open risk, not as a cleared track.
 
-4. YouTube Audio Library royalty-free tracks
+4. YouTube Audio Library tracks
 
-   The only category for which YouTube states a claim-free status, verbatim and
-   on two separate pages:
-
-     "The royalty-free music won't receive a Content ID claim."
-
-   Document: track title, artist and the date obtained from the YouTube Studio
-   Audio Library.
-
-5. Shorts Audio Library music
-
+   This is the only category for which YouTube makes any statement about Content
+   ID, and the statement must be reproduced as narrowly as it is written.
    YouTube states, verbatim:
 
-     "To avoid copyright claims, you can use the music available in the Shorts
-     Audio Library. Depending on the song, you may be able to add up to 90
-     seconds of music in your 3 minutes Short when using YouTube tools.
-     Selecting an audio will show you how many seconds the music will cover."
+     "Copyright-safe music and sound effects downloaded from the Audio Library
+     won't be claimed by a rights holder through the Content ID system."
 
-   This is a risk reduction tied to a usage method, not a guarantee, and the
-   duration allowance varies by track. The page carrying these criteria also
-   carries the note that its content "applies only to music partners who have a
-   Shorts agreement with YouTube."
+   What that sentence promises is one thing: that the rights holder will not
+   assert a claim through the Content ID system. It is not a universal guarantee
+   against copyright disputes, takedown requests, legal claims, licensing errors,
+   or any other rights-related issue, and it is never restated as one. How it is
+   presented to the owner is governed by Section 11.10.
 
-   A further restriction applies to this category and is independent of
-   workflow. YouTube states, verbatim, of the in-app library reached by "Add
-   sound":
+   The same page states that monetization is available, verbatim: "If you're in
+   the YouTube Partner Program, you can monetize videos with music and sound
+   effects from the Audio Library."
 
-     "The music and sounds found in our library are free of charge to use, but
-     only for personal, non-commercial use, unless you have the appropriate
-     licenses."
+   Licence conditions are not uniform across the library. YouTube documents two
+   licence types: "a standard YouTube Audio Library license that doesn't require
+   attribution", and a Creative Commons licence. For a Creative Commons track,
+   YouTube states that "you must credit the artist in your video's description",
+   and the page supplies the attribution text to be copied, directing that "You
+   can now paste this info in your video's description."
 
-   A monetized documentary channel is commercial use. On the face of this
-   wording, the in-app library is therefore not available to this channel for
-   its ordinary purposes without appropriate licenses, whatever the workflow.
-   Whether "our library" here is the same catalogue as the "Shorts Audio
-   Library" named on the three-minute page is not established by the
-   documentation and is recorded as UNVERIFIED.
+   No track is therefore assumed to carry the same conditions as another track
+   from the same library. The licence of each track is read at the point of
+   download and recorded.
 
-   Document: track, the per-track duration the tool displays at selection, the
-   usage method per the clause below, the commercial-use position, and the
-   date.
+   Document, per track:
+
+   - track title;
+   - artist;
+   - download date;
+   - the source URL or YouTube Studio reference it was obtained from;
+   - licence type;
+   - attribution required: YES / NO;
+   - where required, the exact attribution text as YouTube supplies it;
+   - confirmation that the attribution text was placed in the published video's
+     description;
+   - any further licence restriction carried by that specific track;
+   - the supporting evidence or reference, where one is available.
+
+   Where a track requires attribution, publishing without the supplied
+   attribution text in the description breaches the licence the track was
+   obtained under. Placing that text in the description is a production
+   responsibility and is mandatory, not advisory. The confirmation field records
+   that it was done; an unconfirmed attribution is an open item, never a
+   completed one.
+
+   A wording discrepancy, recorded. The 18 December 2026 retrieval recorded the
+   sentence "The royalty-free music won't receive a Content ID claim." The
+   20 December 2026 retrieval of the Audio Library page returns the longer
+   sentence quoted above in its place. Both are confined to Content ID and
+   neither is wider than that, so no production rule turns on the difference.
+   Which wording is live on which page is recorded as UNVERIFIED until the next
+   verification.
+
+5. Shorts Audio Library, and the in-app library reached by "Add sound"
+
+   Three separate things are kept apart here. Conflating them produces either a
+   false clearance or a false prohibition, and this category has in the past been
+   stated more broadly than the documentation supports.
+
+   (i) Restrictions arising from particular music-partner agreements. YouTube
+   states, verbatim: "To avoid copyright claims, you can use the music available
+   in the Shorts Audio Library." The page carrying the Shorts music criteria also
+   carries the note, verbatim: "This content applies only to music partners who
+   have a Shorts agreement with YouTube." A restriction or permission stated on
+   that page is therefore, on its face, a statement about partner-agreement
+   music. Whether the note governs the whole article or only part of it is not
+   stated, and is recorded as UNVERIFIED.
+
+   (ii) Track-specific licensing and usage conditions. Permission and duration
+   vary by track, and the tool states the figure at the moment of selection.
+   Verbatim: "Depending on the song, you may be able to add up to 90 seconds of
+   music in your Shorts up to 3 minutes when using YouTube tools"; "Selecting an
+   audio will show you how many seconds the music will cover"; and "some tracks
+   may be limited to 60 or 30 seconds." No per-track list is published, so the
+   condition of a specific track is knowable only at selection.
+
+   (iii) The absence of a universal commercial-use guarantee for the library as a
+   whole. The page describing the in-app library reached by "Add sound" states,
+   verbatim: "The music and sounds found in our library are free of charge to
+   use, but only for personal, non-commercial use", continuing ", unless you have
+   the appropriate licenses." A monetized documentary channel is commercial use.
+   Source: YouTube Help, "Enhance your Shorts",
+   https://support.google.com/youtube/answer/16215842, retrieved 20 December
+   2026. The page cited for this sentence on 18 December 2026 now returns
+   HTTP 404; the sentence was located on this page and is re-cited to it.
+
+   What is established, and what is not. The documentation does NOT establish
+   that every track in the Shorts Audio Library carries the personal,
+   non-commercial restriction. Neither does it establish that any track is
+   commercially cleared for this channel. YouTube's own naming is unsettled
+   across its pages: the page carrying the restriction calls it "our library" and
+   "our Audio Library"; other pages name a "Shorts Audio Library" and do not carry
+   the restriction; another describes tracks as available "at no charge" and
+   states no use restriction at all. Whether these name one catalogue or several
+   is not established by the documentation and is recorded as UNVERIFIED.
+
+   Use within a Short is not the same permission as use beyond it. A permission to
+   add a track through YouTube's own tools, into a video published as a Short on
+   YouTube, says nothing about using that audio in any other context, on any other
+   platform, or in any other production of this channel. Nothing recorded in this
+   category may be carried across to long-form production or to any external use.
+
+   Operational default. A track is not treated as commercially cleared merely
+   because it appears in the Shorts Audio Library. Until the applicable permission
+   is established for the specific track and the specific use, its commercial-use
+   status is recorded as UNVERIFIED / NOT CLEARED, and the owner's explicit
+   confirmation remains required under the production rule below. This default is
+   unchanged from the previous revision.
+
+   What this section does not assert. It does not assert that the library is
+   categorically prohibited for monetized content. No authoritative source
+   establishes that conclusion, and the restriction's scope across the catalogue
+   is unresolved. The assertion made here is the narrower one the documentation
+   supports: clearance is not established, and an unestablished clearance is not
+   relied on.
+
+   Document: track; the per-track duration the tool displays at selection; the
+   usage method per the clause below; the commercial-use status recorded as above,
+   with the clause relied on and its retrieval date; and the date of use.
 
 Usage method - three paths, examined separately
 
@@ -1666,16 +2073,80 @@ through YouTube's own audio picker.
 This is not Method B merely because the picture was cut externally. It is a
 distinct path, and the documentation treats its variants differently.
 
-C1, mobile app, gallery import: supported, with conditions. The documentation
-describes importing device media into the Shorts creation flow - "tap Add at
-the bottom left corner to access your device's gallery", selecting media from
-photos or videos - and adding audio afterwards: "To add a song or other sound
-bite after you record, tap Sound make your selection", with volume balanced
-"across music, your original video's audio, and voiceover". Imported footage
-carrying its own narration is therefore contemplated. The import controls in
-the documentation name 15-second and 60-second lengths while another page
-allows up to 3 minutes of imported assets; this inconsistency is recorded as
-UNVERIFIED.
+C1, mobile app. Three distinct workflows sit under this heading, and the
+documentation treats them differently. They are separated here because a limit
+documented for one of them does not transfer to the others.
+
+Sources for C1: YouTube Help, "Enhance your Shorts",
+https://support.google.com/youtube/answer/16215842; "Create YouTube Shorts",
+https://support.google.com/youtube/answer/10343433; "Add & edit audio",
+https://support.google.com/youtube/answer/13521394. Retrieved 20 December 2026.
+Each was read in its Android form. The iPhone and iPad forms were not retrieved,
+and any difference in them is UNVERIFIED. One page notes that the Shorts camera
+in the YouTube app "is not available on tablets right now".
+
+C1(a), importing an already-edited video from the device gallery.
+
+- External video import: supported. Verbatim: "While in the record screen, tap
+  the gallery button in the lower-left corner to import clips into your Short or
+  select a longer video to trim to 60 seconds or less."
+- Music: not stated directly for imported footage. The page documents adding
+  audio after recording - "To add a song or other sound bite after you record,
+  tap Sound and then make your selection" - and a gallery-based feature reached
+  by "tap Add at the bottom left corner to access your device's gallery" that
+  syncs selected media to music. That imported footage can take library music is
+  implied by these sections and is nowhere stated. Recorded as UNVERIFIED.
+- Duration: a longer video is trimmed "to 60 seconds or less". The record screen
+  carries a duration control: "Tap the duration (15 seconds or 60 seconds) in the
+  upper-right corner to change the length of your Short." That control sets the
+  length of the Short. It is not a limit on the music. No maximum length for the
+  imported file itself is stated.
+- Availability: documented for the Android app as retrieved. iOS UNVERIFIED.
+
+C1(b), building a Short from several clips inside the creation interface.
+
+- External video import: supported into the same flow, through the gallery
+  control recorded under C1(a).
+- Music: documented. Verbatim: "Add music, apply filters, or use other effects to
+  enhance your recording."
+- Duration: verbatim, "Creating a Short with YouTube's short-form video creation
+  tools allows you to record one or more clips that add up to three minutes."
+- Music length: up to 90 seconds per Short, varying by track, the figure shown at
+  selection, per category 5(ii). This limit falls on the music, not on the video.
+- Availability: Android app as retrieved; not on tablets, per the note above.
+  iOS UNVERIFIED.
+
+C1(c), recording directly in the creation interface.
+
+- External video import: not applicable to the act of recording, though the
+  gallery control remains present in the same screen.
+- Music: documented, both during recording and after it.
+- Duration: the same three-minute clip total, with the 15-or-60-second duration
+  control on the record screen.
+- Availability: as for C1(b).
+
+The fifteen-second figure - located, and its scope corrected. A 15-second music
+limitation does exist in YouTube's documentation, but not in the Shorts camera.
+It belongs to YouTube Create, a separate editing application. Verbatim: "Music
+from the Shorts Audio Library will automatically be removed if you export a video
+that is longer than 15 seconds." The limit is expressed on the exported video's
+length, and its effect is that the music is removed, not shortened. The same page
+states: "Upload directly to YouTube to use longer clips of licensed music up to
+60 seconds."
+
+That figure must not be generalized to any Shorts creation method. The separate
+15-second value on the Shorts record screen is a duration selector for the Short
+itself - a different thing that happens to carry the same number - and the two
+have been conflated before.
+
+Unreconciled by the documentation, recorded rather than averaged: the
+three-minute clip total, the 90-second per-Short music allowance, the 60-second
+trim applied to an imported video, the 15-or-60-second duration selector, and
+YouTube Create's 15-second export behaviour are stated on different pages for
+different tools and are nowhere explained in relation to one another. The
+relationship is UNVERIFIED. Where a production depends on it, the behaviour is
+established by direct testing on the device actually in use, and the result is
+recorded with its date — not inferred from these pages.
 
 C2, desktop upload through YouTube Studio: not established. The documented
 upload steps are to select a file up to 3 minutes with a square or vertical
@@ -1704,10 +2175,13 @@ Our pipeline edits externally by construction. C1 is the only path on which
 Audio Library music could be added through YouTube's tools, and it is a mobile
 path, not the desktop upload path.
 
-Even on C1, the commercial-use restriction recorded under category 5 applies
-and is not a workflow question. Until that restriction is resolved for this
-channel, Shorts Audio Library music is treated as NOT cleared for our Shorts
-regardless of method, and the owner's explicit confirmation remains required.
+Even on C1, the commercial-use question recorded under category 5 is unresolved,
+and it is not a workflow question: no choice of method establishes a permission
+the documentation does not establish. Until the applicable permission is
+established for the specific track and the specific use, Shorts Audio Library
+music is treated as NOT cleared for our Shorts regardless of method, and the
+owner's explicit confirmation remains required. This is a statement about what is
+not established, not a finding that the library is prohibited.
 
 YouTube Audio Library royalty-free tracks are downloadable from YouTube Studio
 by design, carry YouTube's own claim-free statement, and remain the appropriate
@@ -2010,6 +2484,24 @@ blocking, whatever the owner has approved.
 The owner decides whether to accept a disclosed risk. Platform enforcement
 remains outside the owner's control, and no approval recorded in this system
 alters it.
+
+Owner approval is not a licence
+
+Owner approval may authorize the project to proceed with a disclosed operational
+or platform risk. It does not create a copyright licence, override a rights
+holder's restrictions, waive a contractual condition, or establish permission to
+use material that is otherwise not cleared.
+
+The distinction is between two different questions. Whether this project proceeds
+is the owner's to decide, and Section 1.4 is undiminished by this clause. Whether
+the project holds the rights to a given piece of material is a question of
+licence and law, and no decision recorded in this system answers it.
+
+Where an audio item or any other material is recorded as NOT cleared, UNVERIFIED,
+or carrying an unobtained clearance, owner approval records a decision to proceed
+with that status disclosed. It is never recorded, and never reported, as a
+finding that the material is cleared. The recorded rights status of the material
+does not change because the owner approved its use.
 
 ---
 
