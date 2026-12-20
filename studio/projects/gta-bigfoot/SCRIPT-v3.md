@@ -119,8 +119,14 @@ nor is it intended to be, legal advice". Neither is this file.
 WHAT CHANGED IN v3
 ================================================================================
 
-رمز: 11 speaking lines in v2 → 7 in v3, plus one silent beat that costs no audio
-at all. Roughly a 40% reduction in رمز's generated characters.
+رمز: 11 speaking lines in v2 → 8 in v3, plus one silent beat that costs no audio
+at all. Counted, not estimated: رمز now speaks 43 words across 263 characters,
+against ریکی's 131 words across 1,026 characters. رمز is 20% of the script's
+generated characters.
+
+(An earlier draft of this file said "7". That was wrong — the lines were counted
+after the claim was written instead of before it. Corrected here rather than
+left to stand.)
 
 Done by MERGING, not by deleting beats:
  - v2's "تو مه، دنبالِ یه چیزی که ندیده بودنش؟" and "…شنیده بودن؟ یعنی کلِ ماجرا
