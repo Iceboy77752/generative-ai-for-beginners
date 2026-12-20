@@ -1,26 +1,37 @@
-# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 2
+# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 3
 
 **Target:** SYSTEM SPECIFICATION v1.11
 **Status:** PROPOSAL — NOT INSTALLED
 **Owner approval:** NOT GRANTED
 **v1.11:** UNMODIFIED
 
-Incorporates the first independent review (8 corrections), the follow-up
-review (9 points), and the final correction request (10 corrections).
+Incorporates the first independent review (8 corrections), the follow-up review
+(9 points), the final correction request (10 corrections), and the final minor
+corrections (5 corrections).
 
 ---
 
 ## 0. DISPOSITION
 
-**Final correction request: 10 of 10 accepted.** Three corrected errors in my
-own drafting; see the change log at section 3.
+**Final correction request: 10 of 10 accepted. Final minor corrections: 5 of 5
+accepted.** Four corrected errors in my own drafting; see the change logs at
+section 3.
+
+**One of the five found a defect the previous audit had passed.** Correction 2
+identified a sentence in 7.8(b) that fused a YouTube quotation to this project's
+characterisation of it — the same fault the three-class audit had caught once at
+(c)5 and missed here. It is split and marked. The audit's claim of PASS in
+revision 2 was therefore premature in one sentence, and that is stated rather
+than quietly repaired.
 
 **Two new defects found while implementing correction 10, reported not fixed:**
 
 1. **SYSTEM SPECIFICATION v1.11, Section 11.1 contains a counting error.** The
    source block states "Re-verified: 20 December 2026, by direct retrieval of all
-   eight pages above." **Seven** pages are listed above it. v1.11 is not modified
-   here. The correction is referred to the owner.
+   eight pages above." **Seven** pages are listed above it. **Status: OWNER
+   ACTION REQUIRED for the next revision of v1.11.** It is left unresolved here.
+   v1.11 is not modified, no eighth page is invented, and the count is not
+   silently corrected.
 2. **An archive gap.** The three YouTube URLs that returned HTTP 404 were
    recorded as a count, not as identifiers. They cannot now be enumerated. No
    identifier is invented to fill the gap.
@@ -128,12 +139,23 @@ published. It may be produced and reviewed; it is not published.
 where applicable: tool and model name; model or version identifier, or NOT
 EXPOSED; generation or acquisition date; the licence or terms version relied on,
 with its date or NOT PROVIDED; every separately sourced component and its terms;
-input files and the rights status of each; the output file and its original
-location; any required attribution, disclosure or restriction, and confirmation
+input files, each with its rights status recorded as one of three values —
+VERIFIED, NOT VERIFIED, or NOT EXPOSED / NOT INDEPENDENTLY VERIFIABLE; the
+output file and its original location; any required attribution, disclosure or restriction, and confirmation
 that it was carried out; and the clearance review result with its reviewer and
 date. The master template is `GENERATION-RECORD.template.md`. For audio in
 short-form production the audio rights record is used instead, and a field held
 there is not duplicated here.
+
+The three input values are distinct and are not interchangeable. **VERIFIED**
+means the rights status of that input has been established and recorded. **NOT
+VERIFIED** means it has not yet been checked. **NOT EXPOSED / NOT INDEPENDENTLY
+VERIFIABLE** means the information is not available to us at all, as with a
+model's undisclosed training data.
+
+Verifying identifiable workflow inputs does not verify a model's training data. A
+record showing every input VERIFIED makes no statement about training data. The
+scope limitation at (d) governs this record as it governs the verification.
 
 **(h) Two independent status fields,** never collapsed into one another:
 
@@ -185,15 +207,23 @@ by direct retrieval on 20 December 2026 at
 https://support.google.com/youtube/answer/14328491; last-updated date NOT
 PROVIDED.
 
-The general trigger is realism: *"We require creators to disclose AI-generated
-or altered content that seems realistic."* YouTube also states: *"Realistic AI
-content and meaningful changes require disclosure, while non-realistic or minor
-edits don't."*
+YouTube states: *"We require creators to disclose AI-generated or altered
+content that seems realistic."* It also states: *"Realistic AI content and
+meaningful changes require disclosure, while non-realistic or minor edits
+don't."*
 
-Within that framing, disclosure is required where the content *"Makes a real
+This project reads those two sentences as establishing a general realism
+trigger. That reading is this project's interpretation. YouTube does not use the
+word "trigger" and does not state a general test in those terms.
+
+YouTube lists the content that must be disclosed, verbatim: *"Makes a real
 person appear to say or do something they didn't do"*, *"Alters footage of a
-real event or place"*, or *"Generates a realistic scene that didn't actually
+real event or place"*, *"Generates a realistic scene that didn't actually
 occur"*.
+
+This project reads those items as instances of the realism trigger rather than
+as independent requirements standing apart from it. That reading is this
+project's interpretation.
 
 **(b2) Music is addressed separately and is not reconciled with the realism
 trigger.** The same page also states the item *"Creates music that's the main
@@ -240,9 +270,11 @@ AI-generated background, a realistic reconstruction, or materially altered real
 footage exempt. A composite shot is assessed on its realistic component, not on
 its stylized one.
 
-Where a production contains any disclosure-triggering scene or element, the
-production is disclosed. An exempt scene elsewhere in the same production does
-not relieve that.
+**This project's operational rule, not a YouTube quotation.** Where a
+production contains any disclosure-triggering scene or element, the production
+is disclosed, and an exempt scene elsewhere in the same production does not
+relieve that. No quotation recorded in this section states a production-level
+aggregation rule; this one is adopted by this project.
 
 **Interpretive status of this paragraph.** YouTube's criteria are quoted at (b),
 (b2) and (c). The allocation of particular scene types to those criteria is this
@@ -330,8 +362,14 @@ made.
 
 **Amendment of the policy.** Amending or withdrawing a disclosure policy is a
 different act. The owner retains full authority to amend or withdraw any
-disclosure policy in this specification, through an owner-approved revision of
-the governing document, and Section 1.4 is undiminished.
+internal project disclosure policy through an owner-approved revision of the
+governing document. Such amendment does not waive or remove any disclosure
+requirement independently imposed by YouTube or another applicable platform.
+
+Section 1.4 is undiminished. The distinction drawn here is between two kinds of
+obligation, not a limit on the owner's authority. What the owner controls is
+this project's own policy; a platform requirement is not this project's to
+amend.
 
 What approval of an individual item does not do is operate as a silent amendment
 of the policy.
@@ -356,9 +394,12 @@ of the policy.
    agreements. The operational default is UNVERIFIED — NOT CLEARED as a
    risk-control decision, not as a finding of prohibition.
 6. Section 11.1 — the source block states that eight pages were re-verified on
-   20 December 2026 and lists seven. The count is wrong, the list is correct as
-   far as it goes, and the discrepancy is referred to the owner for correction in
-   the next revision.
+   20 December 2026 and lists seven. **Status: OWNER ACTION REQUIRED for the next
+   revision of v1.11.** The discrepancy is left unresolved in this proposal. No
+   eighth page is invented, no page is removed from the list, and the count is
+   not silently corrected. Whether the error lies in the count or in the list
+   cannot be determined from the record, because the 20 December retrieval was
+   recorded as a set and not page by page.
 
 ---
 
@@ -500,10 +541,12 @@ paid-licence phase-out in the future tense on dates of August 2026 and
 This does not establish that the page is obsolete. It establishes that retrieval
 date and effective date are different things.
 
-**Absence of last-updated dates across the YouTube documentation relied on.** No
-YouTube support page relied on in this specification has been found to show a
-publication or last-updated date; each carries only a copyright year. That
-finding is recorded for the following pages, and for those pages only:
+**Absence of last-updated dates — scoped to the pages enumerated below.** Among
+the thirteen specifically enumerated YouTube pages below, none was recorded as
+displaying a publication or last-updated date. Page 17124251 is excluded because
+its metadata was not recorded. No conclusion is made about that page.
+
+The thirteen pages, by the record in which the finding appears:
 
 Recorded in the Section 11.1 source block, retrieved 18 and 20 December 2026
 ("No page shows a last-updated date; each carries only a copyright year"):
@@ -516,11 +559,11 @@ retrieved 20 December 2026 ("Last-updated date shown by the pages: NONE"):
 Recorded in the disclosure retrieval of 20 December 2026: 14328491.
 
 That is thirteen distinct pages. **Two limitations are recorded rather than
-resolved.** A further page, 17124251, was retrieved on 20 December 2026 and
-found to be scoped to music partners; no statement about its metadata was
-recorded, so it is not within the finding. And three URLs returned HTTP 404 on
-20 December 2026; the archive records the count but not their identifiers, so
-they cannot be enumerated, and no identifier is supplied by inference.
+resolved.** Page 17124251, excluded above, was retrieved on 20 December 2026 and
+found to be scoped to music partners; its metadata was never recorded, and none
+is inferred. And three URLs returned HTTP 404 on 20 December 2026; the archive
+records the count but not their identifiers, so they cannot be enumerated, and
+no identifier is supplied by inference.
 
 No general claim is made about YouTube pages outside this list.
 
@@ -559,6 +602,12 @@ in the same class as platform fact — the precise failure the rule exists to
 prevent. Every sentence previously marked P in Section 7.8(d) is reclassified I.
 This is the substance of correction 9 and it was a real defect, not a relabelling.
 
+**Revision 3 adds three further corrections to the audit**, recorded in the
+tables below: the split of (b), the marking of the production-level aggregation
+rule at (d)9, and the confirmation that (g)8 remains class I. Class I is
+preserved for the interpretation concerning synthetic voices and identifiable
+real persons.
+
 ### Section 7.7
 
 | Sentence | Class | Note |
@@ -587,6 +636,11 @@ This is the substance of correction 9 and it was a real defect, not a relabellin
 | (e)4 "Where a provider imposes its own prompt restrictions..." | S | names no specific term |
 | (f)1-2 "Where the licence or commercial-use status..." | R | |
 | (g)1-3 "Each asset carries a record containing..." | S | procedure |
+| (g)4 "The three input values are distinct and are not interchangeable." | S | definitional, revision 3 |
+| (g)5-7 VERIFIED / NOT VERIFIED / NOT EXPOSED definitions | S | definitional, revision 3 |
+| (g)8 "Verifying identifiable workflow inputs does not verify a model's training data." | S | scope limitation, revision 3 |
+| (g)9 "A record showing every input VERIFIED makes no statement about training data." | S | scope limitation, revision 3 |
+| (g)10 "The scope limitation at (d) governs this record..." | S | cross-reference, revision 3 |
 | (h) three Rights Clearance definitions | S | definitional |
 | (h)x "PROHIBITED FOR SPECIFIED USE is used only where..." | S | definitional |
 | (h)y "It does not imply that every possible use..." | S | scope limitation |
@@ -609,9 +663,13 @@ obligation is class R and traceable to a marking sentence.
 | (a)2 "This separation is this project's rule." | R | **marking sentence** |
 | (a)3 "YouTube's documentation does not connect the two..." | I | **was P; reclassified** — a negative observation is a reading, not a statement |
 | (b)1 "Verified by direct retrieval on 20 December 2026..." | S | citation; NOT PROVIDED recorded |
-| (b)2 "The general trigger is realism: 'We require creators...'" | P | quoted, sourced |
-| (b)3 "YouTube also states: 'Realistic AI content...'" | P | quoted |
-| (b)4 "Within that framing, disclosure is required where..." | P | three items quoted |
+| (b)2 "YouTube states: 'We require creators to disclose...'" | P | quoted, sourced |
+| (b)3 "It also states: 'Realistic AI content and meaningful changes...'" | P | quoted |
+| (b)4 "This project reads those two sentences as establishing a general realism trigger." | I | **split out in revision 3** |
+| (b)5 "That reading is this project's interpretation. YouTube does not use the word 'trigger'..." | S | marking for (b)4 |
+| (b)6 "YouTube lists the content that must be disclosed, verbatim: ..." | P | three items quoted |
+| (b)7 "This project reads those items as instances of the realism trigger..." | I | **split out in revision 3** |
+| (b)8 "That reading is this project's interpretation." | S | marking for (b)7 |
 | (b2)1 "The same page also states the item 'Creates music...'" | P | all three quoted |
 | (b2)2 "...which carries no realism qualifier in its own wording" | I | observation about the wording |
 | (b2)3 "These music-related statements are not reconciled..." | I | |
@@ -630,10 +688,11 @@ obligation is class R and traceable to a marking sentence.
 | (d)6 bullet "Treated footage of a real event or place is within..." | I | **was P** |
 | (d)7 "The presence of a stylized or cartoon element does not make..." | I | |
 | (d)8 "A composite shot is assessed on its realistic component..." | I | |
-| (d)9 "Where a production contains any disclosure-triggering scene..." | R | project rule |
-| (d)10 "An exempt scene elsewhere in the same production does not relieve that." | R | |
-| (d)11 "YouTube's criteria are quoted at (b), (b2) and (c)." | S | declares the paragraph's status |
-| (d)12 "The allocation of particular scene types ... is this project's interpretation" | S | **marking sentence for class I** |
+| (d)9 "This project's operational rule, not a YouTube quotation." | R | **marking placed in the text**, revision 3 |
+| (d)10 "Where a production contains any disclosure-triggering scene ... and an exempt scene elsewhere does not relieve that." | R | |
+| (d)11 "No quotation recorded in this section states a production-level aggregation rule..." | S | records an absence in our own record |
+| (d)12 "YouTube's criteria are quoted at (b), (b2) and (c)." | S | declares the paragraph's status |
+| (d)13 "The allocation of particular scene types ... is this project's interpretation" | S | **marking sentence for class I** |
 | (e)1 "Platform disclosure requirements and Founding Rules 11 and 16..." | S | relationship |
 | (e)2 "The platform requirement governs what must be declared..." | S | relationship |
 | (e)3 "Where both apply, both must be satisfied." | R | cumulative, not precedence |
@@ -659,14 +718,25 @@ obligation is class R and traceable to a marking sentence.
 | (i)3 "Every statement in the project's disclosure record identifies itself..." | R | extends the rule, now three-way |
 
 **Result for 7.8.** Every class P sentence carries a quotation resolving to the
-source cited at (b)1. Every class R sentence carries, or sits directly under, an
-explicit marking. Every class I sentence sits under a declared interpretive
-marking at (d)11-12, (b2)4-5, (f)2-4 or (g)4-6. No sentence is both P and R, and
-no sentence is both P and I.
+source cited at (b)1 and nothing else. Every class R sentence carries, or sits
+directly under, an explicit marking. Every class I sentence sits under a declared
+interpretive marking at (b)5, (b)8, (b2)4-5, (d)12-13, (f)2-4 or (g)4-6. No
+sentence is both P and R, and no sentence is both P and I.
 
-**Nine sentences were reclassified from P to I.** Eight of them are in (d), the
-paragraph correction 2 rewrote; one is (a)3. Each was an application or a reading
-of YouTube's wording standing in the same class as a quotation.
+**Nine sentences were reclassified from P to I in revision 2.** Eight of them are
+in (d), the paragraph correction 2 rewrote; one is (a)3. Each was an application
+or a reading of YouTube's wording standing in the same class as a quotation.
+
+**Revision 3 found one more instance of the original fusion defect, in a sentence
+the revision 2 audit had passed.** "The general trigger is realism: 'We require
+creators to disclose AI-generated or altered content that seems realistic.'" was
+a single sentence containing both a YouTube quotation and this project's
+characterisation of it as the general trigger — the same species of fusion as the
+(c)5 defect, and it survived the earlier audit because the quotation was correct
+and the characterisation looked like part of it. It is now split: the quotation
+stands alone as P at (b)2, and the characterisation stands alone as I at (b)4
+with its marking at (b)5. The connective "Within that framing" at the old (b)4
+carried the same fault and is split the same way, at (b)6 to (b)8.
 
 **One defect found by the earlier audit and retained as fixed:** the sentence
 "so an exemption is read narrowly rather than extended by analogy" had been
@@ -754,6 +824,69 @@ and is not fixed here, because v1.11 is not modified by this document.
 
 ---
 
+## 3B. CHANGE LOG — FINAL MINOR CORRECTIONS
+
+**1 — Section 11.10, internal policy versus platform requirement. ACCEPTED.**
+The supplied wording is used verbatim. The amendment power is now expressly
+limited to *internal project* disclosure policy, and a sentence states that such
+amendment does not waive or remove a disclosure requirement independently
+imposed by YouTube or another platform. A following paragraph preserves
+Section 1.4 and states that the distinction is between two kinds of obligation,
+not a limit on the owner's authority: a platform requirement is not this
+project's to amend. Nothing in owner authority is reduced.
+
+**2 — G4 remaining classifications. ACCEPTED, and it found a defect the previous
+audit passed.**
+
+(i) *Section 7.8(b).* "The general trigger is realism: 'We require creators to
+disclose...'" was one sentence carrying both a quotation and this project's
+characterisation of it. Split: the quotation alone is P at (b)2, the
+characterisation alone is I at (b)4, with its marking at (b)5. The same fault in
+the connective "Within that framing, disclosure is required where the content
+..." is split the same way at (b)6 to (b)8. Four new rows, two of them class I.
+
+(ii) *Section 7.8(d).* The production-level aggregation rule now carries its
+marking **in the specification text**, not only in the audit table: "This
+project's operational rule, not a YouTube quotation." A following sentence
+records that no quotation in the section states a production-level aggregation
+rule. Audit rows (d)9 to (d)11 revised, (d)11 and (d)12 renumbered to (d)12 and
+(d)13.
+
+(iii) *Synthetic voices.* (g)8, the interpretation concerning a voice that
+reproduces an identifiable real person, is confirmed as class I and unchanged.
+
+PASS for both sections is stated only after these three were re-audited.
+
+**3 — Section 8.4, scope of the thirteen-page finding. ACCEPTED.** The broad
+statement about "every YouTube support page relied on" is withdrawn. The supplied
+wording is used verbatim and the finding is now limited to the thirteen
+enumerated pages, with 17124251 excluded by name and no conclusion drawn about
+it. The duplicated exclusion later in the paragraph is trimmed to a
+cross-reference. "No general claim is made about YouTube pages outside this list"
+is retained.
+
+**4 — Section 11.1, seven listed versus eight claimed. ACCEPTED.** Classified
+OWNER ACTION REQUIRED for the next revision of v1.11, at open issue 6 and in
+section 0. One sentence is added that the previous draft lacked: whether the
+error lies in the count or in the list **cannot be determined from the record**,
+because the 20 December retrieval was recorded as a set and not page by page. No
+eighth page is invented and v1.11 is not modified.
+
+**5 — Generation record, input verification limitation. ACCEPTED.** The input
+field in Section 7.7(g) now carries three distinct values: VERIFIED, NOT
+VERIFIED, and NOT EXPOSED / NOT INDEPENDENTLY VERIFIABLE, each defined. Two
+sentences state that verifying identifiable workflow inputs does not verify a
+model's training data, and that a record showing every input VERIFIED makes no
+statement about training data. The scope limitation at 7.7(d) is cross-referenced
+as governing the record. `GENERATION-RECORD.template.md` remains proposed and
+not created; it is not represented as existing.
+
+**Everything else in revision 2 is unchanged.** Shorts Audio Library remains
+UNVERIFIED — NOT CLEARED. Insertion 2 remains withheld. Nothing is installed or
+merged into v1.11.
+
+---
+
 ## 4. UNRESOLVED — UNVERIFIED
 
 **Platform**
@@ -775,9 +908,12 @@ and is not fixed here, because v1.11 is not modified by this document.
 10. The currency of every platform value recorded. No page relied on shows a
     last-updated date; see Insertion 11 for the enumerated list and its two
     limitations.
-11. The metadata of page 17124251, retrieved but not recorded.
+11. The metadata of page 17124251, retrieved but not recorded. Excluded by name
+    from the thirteen-page finding; no conclusion is drawn about it.
 12. The identifiers of the three URLs that returned HTTP 404. Not recoverable
     from the archive and not inferred.
+12a. Whether v1.11 Section 11.1's error lies in its count or in its list. Not
+    determinable from the record. OWNER ACTION REQUIRED.
 13. The iPhone and iPad documentation, not retrieved.
 14. The reconciliation of YouTube's duration figures across tools.
 
