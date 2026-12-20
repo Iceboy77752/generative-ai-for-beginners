@@ -5,11 +5,13 @@ Reviewed by: Claude, coordinator
 Submitted by: the owner, drafted by Gemini
 Status: REVIEW — NOT APPROVED
 
-Characters, now recorded for the first time in any project document:
-  ریکی — the detective. Narrates, reveals, drives. Says "من کارآگاهم، کارم اینه".
-  رمز — the sceptic. Short reactions and questions. Shares the channel's name.
-No project document held these before this file. They are recorded here from the
-owner's own drafts, not invented.
+CORRECTION NOTICE, added 20 December 2026, after the owner supplied the real
+character definitions. This review originally described رمز as "the sceptic".
+That was inferred from the drafts and it was wrong: رمز is a mischievous tsundere
+robot and THE COMEDY IS HIS JOB. Section 3's recommendation to replace his jokes
+is withdrawn and replaced — see the correction at the end of section 3 and the
+full cast in studio/CHARACTERS.md. The original wording is left below so the
+error is on the record rather than quietly removed.
 
 ================================================================================
 1. VERDICT FIRST
@@ -144,6 +146,22 @@ a viewer. In the cliff window, رمز should be asking things the video has not 
 answered — and ریکی should be refusing to answer yet. Push the jokes to the
 plateau after second 25, where the data shows the audience is already committed.
 
+  >>> WITHDRAWN. The paragraph above was written before the owner supplied the
+  >>> cast. رمز is a tsundere robot who CARRIES the comedy; removing his jokes
+  >>> deletes the character. The observation survives in a narrower form:
+  >>>
+  >>>   A joke that ANSWERS the open question closes the beat, and a closed beat
+  >>>   is an exit. A joke that DISMISSES the question leaves it open, and the
+  >>>   viewer stays to watch ریکی overturn the dismissal. Both are in character.
+  >>>   Only one costs retention.
+  >>>
+  >>>   closes it  — "هیولا یا یه باگ چاق؟"      (supplies an explanation)
+  >>>   keeps it   — "تمام؟ این بود راز بزرگت؟"  (refuses to accept one)
+  >>>
+  >>> The second form is already in the owner's own drafts. Use more of it in the
+  >>> cliff window. Do not take رمز out of it. Full reasoning in
+  >>> studio/CHARACTERS.md.
+
 OPENINGS, RANKED AGAINST THE RECOGNITION FINDING
 
   DRAFT 1 — "راکستار هیچ پاگنده‌ای نساخته بود… اما گیمرها کاری کردن که مجبور شه
@@ -183,7 +201,9 @@ Not a fourth draft from scratch. A merge:
 
   OPENING        draft 1's paradox, verbatim in substance.
   CHARACTER      draft 3's sustained case-file discipline, all the way through.
-  6-21 SECONDS   replace رمز's jokes with unanswered questions; ریکی withholds.
+  6-21 SECONDS   keep رمز's jokes — they are his function — but use the kind
+                 that REFUSE an answer rather than supply one, and have ریکی
+                 withhold. See the withdrawal note in section 3.
   PAYOFF         M1, the stomach. This replaces "خطای چشمه" (P3) and is both
                  better sourced and funnier.
   EXTRA BEAT     M2, the fake denial. One line from رمز.
