@@ -1175,8 +1175,9 @@ expressly unresolved. Audit rows (a)9 to (a)11.
 **Unresolved items revised.** Item 18 narrowed to sound effects; new item 19 for
 narration; the carried-forward item renumbered to 20.
 
-**One defect of my own, found by a numbering check while preparing this revision
-and reported rather than quietly patched.** Unresolved item 17 — the applicable
+**Two defects of my own, reported rather than quietly patched.**
+
+**The first, found by a numbering check while preparing this revision.** Unresolved item 17 — the applicable
 terms version and territorial scope required by the new Section 7.7(d) bullet 10
 — was stated in the revision 4 delivery but was **never written into the document
 itself**. The file's list ran 15, 16, then 18, with no item 17 and no record of
@@ -1185,7 +1186,21 @@ underlying cause was that part of the revision 4 delivery was composed for
 delivery and not mirrored into the file; the same cause produced two other
 omissions corrected earlier in this revision, namely the explicit status lines in
 section 5 and the "SEE SECTION 4B" note on audit row (d)5. **No numbering gap
-remains:** the list now runs 1 to 20 with 12a and 12b, and nothing is skipped.
+remains:** the list now runs 1 to 20 with 12a and 12b, verified complete.
+
+**The second, found immediately afterwards by checking item 17 against its own
+cited source.** As first written, item 17 stated that an EEA, Switzerland and UK
+version of the ElevenLabs Terms exists, was not retrieved, and that "which
+version governs this account is UNVERIFIED", citing AUDIO RIGHTS FINDINGS v2.2
+section 10 item 11. **That was wrong, and it misdescribed a closed finding as an
+open one.** The findings record the opposite: the owner's residence in Turkey
+places the account outside the EEA, Switzerland and the UK, so the non-EEA terms
+govern, that is the version analysed throughout, and item 11 is marked **closed**
+on exactly that basis. Treating it as open would also have reopened the audio
+investigation, which this proposal is forbidden to do. Item 17 is corrected to
+state that the territorial question is settled for ElevenLabs and open only for
+services whose terms have not yet been checked. **The closed audio investigation
+is not reopened and its conclusions are not altered.**
 
 **Nothing else is changed.** Every other revision 5 correction is preserved and
 not reopened.
@@ -1427,13 +1442,14 @@ corrections 3 and 2 of the change log rather than made silently.
 16. Whether any separately sourced component is in use at all, and on what terms.
     Unanswerable for the same reason as 15.
 17. The applicable terms version and territorial scope for each service and
-    account, now required by Section 7.7(d) bullet 10. Not established for any
-    tool. The owner resides in Turkey, which makes the EEA, Switzerland and UK
-    question live for at least one provider: AUDIO RIGHTS FINDINGS v2.2 records
-    at its section 10 item 11 that an EEA, Switzerland and UK version of the
-    ElevenLabs Terms of Service exists and was not retrieved, and that the
-    version analysed was the non-EEA one. Which version governs this account is
-    UNVERIFIED.
+    account, now required by Section 7.7(d) bullet 10. **Established for
+    ElevenLabs and not reopened:** AUDIO RIGHTS FINDINGS v2.2 records that the
+    owner resides in Turkey, which is not in the EEA, Switzerland or the UK, so
+    the non-EEA Terms of Service govern — the version retrieved and analysed
+    throughout — and its unresolved item 11 is **closed** on that basis. **Not
+    established for any other service**, including vidIQ and any tool adopted
+    later. Bullet 10 is a standing documentation duty, discharged per service and
+    per account, and for ElevenLabs it is discharged by the existing record.
 
 **Specification**
 
