@@ -1,4 +1,4 @@
-# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 5
+# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 6
 
 **Target:** SYSTEM SPECIFICATION v1.11
 **Status:** PROPOSAL — NOT INSTALLED
@@ -8,7 +8,8 @@
 Incorporates the first independent review (8 corrections), the follow-up review
 (9 points), the final correction request (10 corrections), the final minor
 corrections (5 corrections), the revision 4 correction request (6 corrections),
-and the limited correction request (4 points).
+the limited correction request (4 points), and the follow-up review of
+Section 7.7(a) (3 points).
 
 ---
 
@@ -92,6 +93,13 @@ an asset in one of those categories, the existing audio rights record at
 Every audio asset outside those five categories, and every audio asset in a
 production that is not short-form, is governed by this section. No audio asset
 falls outside both.
+
+Where it is uncertain whether a short-form audio asset falls within one of those
+five categories, the asset is recorded once, on the audio rights record at
+`AUDIO-RIGHTS-RECORD.template.md`, and the uncertainty is noted in that record
+with the category or categories in question. This settles which record is used
+and prevents both a duplicate record and an asset recorded nowhere. It does not
+settle the category question, which is referred to the owner under Section 10.
 
 **(b) Local execution establishes nothing about rights.** Running a model on the
 owner's own GPU, computer or phone is a fact about where computation happened.
@@ -669,6 +677,9 @@ real persons.
 | (a)6 "For an asset in one of those categories, the existing audio rights record ... is used and no parallel record is created." | R | |
 | (a)7 "Every audio asset outside those five categories, and every audio asset in a production that is not short-form, is governed by this section." | R | |
 | (a)8 "No audio asset falls outside both." | S | states that no gap is created |
+| (a)9 "Where it is uncertain whether a short-form audio asset falls within one of those five categories, the asset is recorded once..." | R | tie-break added in revision 6 |
+| (a)10 "This settles which record is used and prevents both a duplicate record and an asset recorded nowhere." | S | states the effect |
+| (a)11 "It does not settle the category question, which is referred to the owner under Section 10." | S | records non-resolution |
 | (b)1 "Running a model on the owner's own GPU..." | S | fact about computation |
 | (b)2 "It is not a licence, not a commercial-use permission..." | R | |
 | (b)3 "A locally produced file and a hosted one stand..." | R | |
@@ -1125,6 +1136,142 @@ accepted correction and closed finding is preserved.
 
 ---
 
+## 3E. CHANGE LOG — FOLLOW-UP REVIEW OF SECTION 7.7(a)
+
+**1 — AI-generated narration and category 1. VERIFIED. NOT EXPLICITLY COVERED.
+REPORTED AS A SEPARATE UNRESOLVED AMBIGUITY.** No wording of Section 11.1 is
+changed. See the findings at section 4D.
+
+**2 — AI-generated sound effects, unresolved item 18. RETAINED.** The
+specification provides no definitive answer. The item is retained and narrowed to
+sound effects alone, with narration moved to its own item.
+
+**3 — Coverage of the revised Section 7.7(a). CONFIRMED, WITH ONE ADDITION.**
+The division is exhaustive and creates no gap: an asset inside one of the five
+categories is recorded on the audio rights record under Section 11.1, and an
+asset outside them is governed by Section 7.7. However, the rule keys off
+category membership, and category membership is precisely what is ambiguous for
+generated narration and generated sound effects. A well-formed rule with an
+uncertain trigger can still produce two records or none in practice.
+
+**One sentence group added, declared here.** *Location: Insertion 3, paragraph
+(a), after "No audio asset falls outside both."* **Exact added wording:**
+
+> Where it is uncertain whether a short-form audio asset falls within one of
+> those five categories, the asset is recorded once, on the audio rights record
+> at `AUDIO-RIGHTS-RECORD.template.md`, and the uncertainty is noted in that
+> record with the category or categories in question. This settles which record
+> is used and prevents both a duplicate record and an asset recorded nowhere. It
+> does not settle the category question, which is referred to the owner under
+> Section 10.
+
+The audio rights record is the destination either way: Section 11.1 directs its
+five categories to that template, and Section 7.7(g) already states that for
+audio in short-form production the audio rights record is used instead of the
+generation record. The addition therefore changes no destination. It makes the
+operational outcome determinate while leaving the specification's ambiguity
+expressly unresolved. Audit rows (a)9 to (a)11.
+
+**Unresolved items revised.** Item 18 narrowed to sound effects; new item 19 for
+narration; the carried-forward item renumbered to 20.
+
+**Nothing else is changed.** Every other revision 5 correction is preserved and
+not reopened.
+
+---
+
+## 4D. FINDINGS — AI-GENERATED NARRATION AND CATEGORY 1
+
+Source inspected: `studio/SYSTEM-SPEC-EN.md`, SYSTEM SPECIFICATION v1.11,
+Section 11.1, audio-rights block, on 20 December 2026. Every occurrence of the
+word "narration" within Section 11 was located and examined: four occurrences, at
+the category 1 title, inside category 1's risk paragraph, inside category 2's
+documentation field, and in Method C of the usage-method block, which concerns
+production workflow and not rights categories.
+
+### The complete text of category 1, verbatim
+
+> **1. Original narration produced for the project**
+>
+> YouTube makes no statement specific to this category. Risk is lowest because
+> no third party holds the sound recording, but it is not zero: an erroneous
+> match is possible, and any third-party audio quoted or embedded inside the
+> narration carries its own rights.
+>
+> Document: who or what produced it, with which tool and on what date, and a
+> confirmation that no third-party audio is embedded.
+
+### Finding: AI-generated narration is NOT explicitly covered
+
+**The wording that points toward inclusion.** The documentation duty reads "who
+**or what** produced it, **with which tool** and on what date". "Or what"
+contemplates a producer that is not a person, and "with which tool" contemplates
+production by means of a tool. This is a genuine textual indication and it is
+recorded as such.
+
+**Why it is nonetheless not explicit.** A tool is not necessarily a generative
+model. A microphone, a recorder and an editing application are tools, and a
+human-recorded narration is produced "with a tool" in exactly that sense. The
+phrase is consistent with AI generation but does not state it. The category title
+says "Original narration produced for the project" and does not distinguish how
+it was produced. **Nothing in Section 11.1 states that AI-generated narration
+belongs to category 1.**
+
+**A counter-indication inside category 1 itself.** Category 1's risk rationale
+reads: "Risk is lowest because **no third party holds the sound recording**." For
+narration generated by a hosted provider, that premise does not hold in the same
+way. AUDIO RIGHTS FINDINGS v2.2 records that under the ElevenLabs terms the user
+retains rights in the output at §4(c)(ii) while granting ElevenLabs a licence at
+§4(d). A third party therefore holds rights in the output, even if not ownership
+of the recording as such. Category 1's stated reason for treating the risk as
+lowest was evidently written for a recording that no third party touched. This is
+a substantive reason to doubt that category 1 was drafted with generated
+narration in view, and it is reported rather than treated as decisive.
+
+**The pull in the other direction, recorded and not relied on.** The field that
+accepts "narration" as an output type sits inside **category 2**, the
+AI-generated category, not inside category 1. That placement hints that generated
+narration was expected to be recorded under category 2. Per the review's
+instruction, category membership is **not** inferred from a documentation field,
+and this is recorded as an observation only. It is not used to decide the
+question, and it points the opposite way from the "who or what" wording above.
+
+**Conclusion.** The specification contains textual material pointing in both
+directions and states nothing decisive. The question is reported as a separate
+unresolved ambiguity at item 19. **Section 11.1 is not modified, and no category
+membership is assigned here.**
+
+### Relationship to item 18
+
+The two ambiguities are related but distinct and are kept as separate items.
+
+- **Item 18, sound effects.** A mismatch *within* category 2: its title says
+  "AI-generated music" while its own documentation field accepts "sound effect".
+- **Item 19, narration.** A question about category 1's *scope*, complicated by a
+  counter-indication in category 1's risk rationale and by the fact that the
+  field accepting "narration" sits under category 2.
+
+A single revision of Section 11.1 could resolve both, most simply by stating
+whether category 2 covers AI-generated audio generally rather than music alone,
+and whether category 1 is confined to human-produced narration. That is the
+owner's decision and is not drafted here.
+
+### Coverage confirmation
+
+With the tie-break added at Section 7.7(a), coverage is complete and
+single-valued in every case:
+
+| Case | Governed by | Record |
+|---|---|---|
+| Short-form, clearly in one of the five categories | Section 11.1 | audio rights record |
+| Short-form, uncertain which category or whether any | Section 11.1 route, by the tie-break | audio rights record, uncertainty noted |
+| Short-form audio outside the five categories | Section 7.7 | audio rights record, per 7.7(g) |
+| Audio in a production that is not short-form | Section 7.7 | generation record |
+
+No asset is recorded twice. No asset is recorded nowhere.
+
+---
+
 ## 4C. VERIFICATION RECORD AND NEW FINDING
 
 ### Verification performed for point 1 — the scope of Section 11.1
@@ -1271,15 +1418,26 @@ corrections 3 and 2 of the change log rather than made silently.
 **Specification**
 
 18. Whether Section 11.1 category 2, titled "AI-generated music", covers an
-    AI-generated sound effect. Its documentation duty records output type as
+    AI-generated **sound effect**. Its documentation duty records output type as
     "music, narration or sound effect", which the title does not match. Ambiguous
     in v1.11, not resolved here, and drafted around at Section 7.7(a) so that no
     gap arises either way. Reported at section 4C. OWNER ACTION REQUIRED for the
     next revision of v1.11.
+19. Whether Section 11.1 category 1, "Original narration produced for the
+    project", covers **AI-generated narration**. Its documentation duty says "who
+    or what produced it, with which tool", which contemplates a non-human
+    producer but does not state generative production; its risk rationale, "no
+    third party holds the sound recording", does not hold in the same way for a
+    hosted provider whose terms retain a licence in the output; and the field
+    that accepts "narration" as an output type sits under category 2, not
+    category 1. Nothing in Section 11.1 is decisive. Reported at section 4D.
+    OWNER ACTION REQUIRED for the next revision of v1.11. **This one is
+    operationally live: the project's narration is produced by a hosted provider,
+    so the question affects a real asset and not a hypothetical one.**
 
 **Carried forward**
 
-19. Every UNVERIFIED item in AUDIO RIGHTS FINDINGS v2.2 section 10. Nothing here
+20. Every UNVERIFIED item in AUDIO RIGHTS FINDINGS v2.2 section 10. Nothing here
     resolves any of them.
 
 ---
@@ -1287,11 +1445,11 @@ corrections 3 and 2 of the change log rather than made silently.
 ## 5. STATUS
 
 **SYSTEM SPECIFICATION v1.11 remains unmodified.**
-**Revision 5 is a proposal only.**
+**Revision 6 is a proposal only.**
 **No change has been installed or merged.**
 **Owner approval has not been granted.**
 
-Revision 5 is not final, not approved, not implemented and not operational.
+Revision 6 is not final, not approved, not implemented and not operational.
 
 Not changed and not proposed to be changed: the twelve stages, Stage 0 to
 Stage 11; the three owner approval gates; team roles and responsibilities,
