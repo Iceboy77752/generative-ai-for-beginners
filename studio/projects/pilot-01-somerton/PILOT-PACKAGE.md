@@ -532,3 +532,111 @@ WHAT IS STILL UNTESTED
 OPEN QUESTION CARRIED FORWARD
 F19 must be re-checked within 48 hours of any upload. If the coroner has ruled,
 the closing line changes.
+
+================================================================================
+PART 8 — SCRIPT REVISION 2, AFTER THE CHANNEL DATA
+================================================================================
+
+Added 20 December 2026, after CHANNEL-READ-2026-12-20.md.
+The Part 4 script is NOT deleted. It stands above as the record of what was
+drafted before the channel's own numbers were consulted.
+
+WHY IT CHANGED. Two measured facts from the channel, not opinions:
+ - Both breakout Shorts lose about 58% of their audience between second 6 and
+   second 21, and sit in the bottom 15% of comparable videos across exactly that
+   window. The Part 4 script placed "تمام شد", its best moment, at second 33.
+ - The three videos that reached ~1,200 views all open on a subject the viewer
+   already recognises. The nine that reached 1-58 views all have to introduce
+   their subject first. "The Somerton Man" is unrecognised. "خیام" is not.
+
+WHAT DID NOT CHANGE. No Fact Ledger entry. No claim tier. No source. No rights
+position. No excluded claim was readmitted. This is running order and framing.
+
+WHAT WAS ADDED. One new beat, the five lines of lettering in the back of the
+book, drawn from F13 and F14, both already in the ledger and unused until now.
+It earns its place because it is a second unresolved question and it sits in the
+stretch the data says needs density rather than explanation.
+
+--- BEGIN SCRIPT, REVISION 2 ---
+
+این تکه کاغذ، یک مصرع از خیام است.
+«تمام شد.»
+داخل جیبی مخفی، دوخته‌شده در شلوارِ یک جنازه، پیدا شد.          [F9, F10]
+
+همهٔ برچسب‌های لباسش را بریده بودند.
+نه کیف پول. نه کارت شناسایی. نه نام.
+هفتاد و هشت سال.                                                    [F2]
+
+۱ دسامبر ۱۹۴۸. ساحل سامرتون، استرالیا.
+تکیه داده به دیوار ساحلی. کفش‌هایش تازه واکس‌خورده.                   [F1]
+
+کالبدشکافی: طحال، سه برابرِ طبیعی.
+و هیچ سمی پیدا نشد.                                             [F4, F5]
+
+کاغذ از آخرین صفحهٔ رباعیات خیام کنده شده بود.                 [F10, F12]
+پشت همان کتاب، پنج سطر حروف بزرگ.
+تا امروز هیچ‌کس نخوانده‌شان.                                   [F13, F14]
+
+۲۰۲۲: از موی داخل ماسک گچیِ صورتش DNA گرفتند.
+گفتند نامش کارل وب بوده.                                       [F15, F16]
+
+اما پلیسِ جنوب استرالیا هنوز تأییدش نکرده.
+ژوئیهٔ ۲۰۲۶ — تنها جملهٔ رسمی:
+«تحقیقات پیچیده و در جریان است.»                                   [F18]
+
+پروندهٔ او هنوز باز است.                                           [F18]
+
+--- END SCRIPT, REVISION 2 ---
+
+LENGTH. 120 words, verified by count: 50 s brisk, 55 s measured, 60 s at a slow
+delivery with heavy pauses. The same hard constraint as Part 4 applies — the
+rendered audio must MEASURE under 60 seconds, not be estimated at it. If it runs
+over, "تکیه داده به دیوار ساحلی. کفش‌هایش تازه واکس‌خورده." is cut first: the
+polished shoes belong to the body-was-moved theory, which is excluded at X3, so
+the line carries atmosphere here and no argument.
+
+TIMING MAP, against the measured curve
+
+  0.0 - 6.5s   the scrap, Khayyam, the hidden pocket, the unnamed body.
+               Recognition and mystery both inside the window the channel's
+               curves show is strong on every video it has.
+  6.5 - 18s    three facts, no connective tissue between them. This is the
+               stretch that bleeds. The trailer, which is the channel's best
+               performer at 54.1%, has no setup section at all; this imitates
+               that.
+  18 - 30s     the scene and the autopsy. The audience that survives second 21
+               stays to second 75 on both measured videos, so the explanatory
+               material goes here, not earlier.
+  30 - 42s     the book and the uncracked lettering — a second open question,
+               placed in the plateau.
+  42 - 58s     the 2022 name, the 2026 refusal to confirm, the open file.
+
+WORDING DECISIONS CARRIED FORWARD FROM PART 4, ALL STILL IN FORCE
+ 1. "گفتند نامش کارل وب بوده" — reported speech. F16 is capped at Tier B.
+ 2. The closing line is "his file is still open", not "no ruling has been made".
+    F19 is label (a) evidence and must not be spoken as label (c).
+ 3. The 99.99 per cent figure stays cut.
+ 4. No line states a cause of death.
+ 5. "تمام شد" is delivered with silence on both sides. In revision 2 it is the
+    third line rather than the midpoint, and the silence matters more, not less:
+    it is the first thing the viewer hears after the first image.
+
+NEW WORDING DECISION
+ 6. "هفتاد و هشت سال." stands alone as a sentence at the end of the hard-facts
+    block. It is the only line in the script whose job is pressure rather than
+    information. 78 years is computed from 1 December 1948 to December 2026 and
+    is checkable; it is not a rhetorical round number.
+
+VISUAL SHEET CONSEQUENCE
+Part 5's shot order is superseded for this revision. S6, the full-frame
+"تمام شد", moves to the opening. S5, the hand opening the seam, moves with it
+and plays under the first line. S1 (the body against the seawall) moves to the
+18-second mark. S2, S3, S4, S7, S8, S9 keep their content and their order
+relative to one another. One new shot is required between S7 and S8: the five
+lines of capital letters as faint indentations, second line struck through. The
+do-not-draw list is unchanged and still binding.
+
+STILL OPEN
+ - Owner approval. Nothing here is approved.
+ - F19 re-check within 48 hours of any upload.
+ - No audio generated, no video generated, nothing uploaded.
