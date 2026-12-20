@@ -1,15 +1,71 @@
-SYSTEM SPECIFICATION v1.11
+SYSTEM SPECIFICATION v1.12
 
 Documentary Production System
 
 Status: IMPLEMENTED — AWAITING OWNER ACCEPTANCE
 Implemented: 2026-12-20
-Supersedes: SYSTEM SPECIFICATION v1.10 (preserved at SYSTEM-SPEC-EN-v1.10.md)
-Earlier version preserved: v1.9.1 (SYSTEM-SPEC-EN-v1.9.1.md)
+Supersedes: SYSTEM SPECIFICATION v1.11 (preserved at SYSTEM-SPEC-EN-v1.11.md)
+Earlier versions preserved: v1.10 (SYSTEM-SPEC-EN-v1.10.md), v1.9.1
+(SYSTEM-SPEC-EN-v1.9.1.md)
 Binding documents, unchanged by this revision: COMMON RESEARCH STANDARD v1.2,
 ChatGPT ROLE BRIEF v1.3, Gemini ROLE BRIEF v1.3, Meta AI ROLE BRIEF v1.6.
 
-Revision note: v1.11 is a controlled corrective revision of v1.10. It implements
+Revision note: v1.12 is a controlled revision of v1.11 implementing one owner
+decision taken on 20 December 2026, together with the administrative records
+that decision requires. Its substantive effect is confined to the two audio
+category definitions in Section 11.1. No stage, gate, team member, claim tier,
+source tier, evidence status or approval authority was added, removed or
+altered. No archive folder was renamed or removed. COMMON RESEARCH STANDARD
+v1.2 and every role brief are untouched. No platform value was re-verified in
+this revision and none was changed: every platform value and citation carries
+forward from v1.11 with its 20 December 2026 verification date unaltered.
+
+Change log, v1.11 to v1.12:
+
+ 1. Section 11.1, category 1 — confined to narration recorded from a human
+    voice, and retitled accordingly. Narration produced by a text-to-speech or
+    voice-generation service is expressly excluded from this category and placed
+    in category 2. (Owner decision, 20 December 2026. This closes the two open
+    items that asked where generated narration is recorded.)
+ 2. Section 11.1, category 1 — the rationale "no third party holds the sound
+    recording" is qualified. It holds for the owner's own voice. It does not
+    hold without more where the human speaker is someone other than the owner,
+    whose rights in the performance are a separate question from the project's
+    rights in the recording. That question is not settled here: the permission
+    actually obtained is recorded, and anything unobtained is recorded as an
+    open risk. This qualification was not part of the owner's decision as put to
+    the owner. It is stated because the decision, by defining the category as
+    human-recorded, brings a hired or volunteer performer squarely within it,
+    and the unqualified rationale would then be inaccurate. It is reported here
+    rather than made silently.
+ 3. Section 11.1, category 2 — retitled "AI-generated audio - music, narration
+    and sound effects", and its scope stated expressly to cover every
+    AI-generated audio output, generated narration and sound effects included.
+    The per-item documentation fields are unchanged: they already recorded
+    output type as music, narration or sound effect. (Owner decision,
+    20 December 2026.)
+ 4. Section 11.1, category 2 — the absence of a YouTube Content ID statement is
+    stated as an absence for the category as a whole, with an express note that
+    the YouTube pages cited address music features, and that the absence is not
+    read as a statement about generated narration or sound effects in
+    particular.
+ 5. Section 10 — version markers updated, and the platform source-count
+    discrepancy in Section 11.1 recorded as a third open issue referred to the
+    owner.
+ 6. The eight-versus-seven source discrepancy in Section 11.1 is NOT corrected
+    in this revision, by owner decision of 20 December 2026. The sentence
+    stating that all eight pages were re-verified, and the list of seven URLs
+    beneath it, both stand exactly as v1.11 left them. No source list, no count
+    and no citation was altered.
+
+Nothing else in the specification was changed. Section 11.1's production rule
+continues to assemble Short audio from categories 1, 2 and 4 by number. The
+retitling moves generated narration from category 1 to category 2, and both are
+in that permitted set, so no audio that was permitted becomes prohibited and
+none that was prohibited becomes permitted.
+
+Revision note carried forward, v1.11: v1.11 is a controlled corrective revision
+of v1.10. It implements
 eleven of the twelve corrections of the independent review, implements the
 twelfth in part on verified evidence that contradicts part of its premise, and
 reverses one element installed by v1.10. Every platform value it touches was
@@ -1578,9 +1634,10 @@ The owner makes the final decision.
 
 At the adoption of this specification:
 
-- Current system specification: v1.11 (implemented, awaiting owner acceptance)
-- Previous specifications: v1.10 (preserved at SYSTEM-SPEC-EN-v1.10.md), v1.9.1
-  (approved by owner; preserved at SYSTEM-SPEC-EN-v1.9.1.md)
+- Current system specification: v1.12 (implemented, awaiting owner acceptance)
+- Previous specifications: v1.11 (preserved at SYSTEM-SPEC-EN-v1.11.md), v1.10
+  (preserved at SYSTEM-SPEC-EN-v1.10.md), v1.9.1 (approved by owner; preserved
+  at SYSTEM-SPEC-EN-v1.9.1.md)
 - Current workflow stage: Stage 0
 - Topic selection: Open
 - Factual research: Not started
@@ -1593,7 +1650,7 @@ No previous project stage should be assumed complete unless its completion is do
 Open issues referred to the owner
 
 These are recorded here so that they are not mistaken for settled questions.
-Neither is resolved by this specification.
+None of them is resolved by this specification.
 
 1. Section 5.5 — interim labelling of a disputed classification. Where members
    disagree over which of the official labels (a), (b) or (c) applies and the
@@ -1607,6 +1664,20 @@ Neither is resolved by this specification.
    minute"; a Short of exactly sixty seconds falls inside neither. Pending a
    change in YouTube's wording, the case is treated operationally as the
    higher-risk band.
+3. Section 11.1 — the platform source count. The re-verification sentence in
+   Section 11.1 states that all eight pages listed above it were re-verified by
+   direct retrieval on 20 December 2026, and seven URLs are listed beneath it.
+   Either the stated count is wrong or a page was dropped from the list. Which of
+   the two it is cannot be determined from the document alone, and no eighth
+   identifier is invented here. The owner decided on 20 December 2026 that the
+   discrepancy be recorded and not corrected pending verification, and neither
+   the sentence nor the list was altered. Until it is resolved, the seven listed
+   pages are the traceable sources for this section; an eighth page, if one
+   existed, is unidentified. What is in doubt is the completeness of the source
+   list, not the platform values themselves: those were re-verified by direct
+   retrieval on 20 December 2026, as the revision note for v1.11 records. Whether
+   every individual value in this section is attributed in the text to a named
+   page has not been audited, and is not asserted here.
 
 ---
 
@@ -1847,22 +1918,50 @@ plan, not an exception to it.
 
 The five categories, each with its documentation duty:
 
-1. Original narration produced for the project
+1. Narration recorded from a human voice
+
+   This category covers narration performed and recorded by a person: the owner,
+   a hired narrator, or any other human speaker. Narration produced by a
+   text-to-speech or voice-generation service is not in this category. It is
+   AI-generated audio and falls under category 2, whatever the voice sounds like
+   and whoever wrote the words. (Owner decision, 20 December 2026.)
 
    YouTube makes no statement specific to this category. Risk is lowest because
    no third party holds the sound recording, but it is not zero: an erroneous
    match is possible, and any third-party audio quoted or embedded inside the
    narration carries its own rights.
 
-   Document: who or what produced it, with which tool and on what date, and a
-   confirmation that no third-party audio is embedded.
+   Where the human speaker is someone other than the owner, the premise that no
+   third party holds the sound recording does not hold without more. The
+   performer's rights in the performance are a separate question from the
+   project's rights in the recording, and this specification does not settle it.
+   The permission actually obtained from the performer is recorded; anything
+   unobtained is recorded as an open risk, not as a cleared recording.
 
-2. AI-generated music
+   Document: who performed it and who recorded it, with which equipment or
+   software and on what date; the permission obtained from the performer where
+   the performer is not the owner; and a confirmation that no third-party audio
+   is embedded.
+
+2. AI-generated audio - music, narration and sound effects
+
+   This category covers every audio output produced by an AI service, whatever
+   the output is: music, narration or synthetic speech of any kind, and sound
+   effects. Narration generated by a text-to-speech or voice-generation service
+   is in this category and not in category 1, because a third party, the
+   provider, supplies the model and sets the terms on which the output may be
+   used. (Owner decision, 20 December 2026. The decision settles where generated
+   narration is recorded. It does not establish that any generated narration is
+   cleared for commercial use, which remains governed by the provider's terms
+   and by the clearance review required below.)
 
    No Content ID statement exists for this category. YouTube's pages on Dream
    Track and on AI-generated Shorts features contain no statement about Content
    ID or copyright claims, and YouTube states that creators remain responsible
-   for content created with AI tools.
+   for content created with AI tools. Those pages address music features. The
+   absence of a Content ID statement is recorded as an absence for this category
+   as a whole, and is not read as a statement by YouTube about generated
+   narration or sound effects in particular.
 
    Document: provider and service; product or model, with its version where the
    provider exposes one; generation date; the account plan active at the
