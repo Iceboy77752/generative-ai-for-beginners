@@ -26,7 +26,9 @@ Change log, v1.9.1 to v1.10:
     fields Section 8.2 requires, verified field by field. The distinction
     between the master template and a project's live state file is stated both
     in the template and, after the verification pass found the omission, in
-    Section 8.2 itself.
+    Section 8.2 itself. Wording corrected in the final pass: the template holds
+    the ten required data fields "plus its title and brief usage instructions",
+    which the earlier "and nothing else" wording contradicted.
  3. Section 8.1 — explicit folder-to-stage mapping table added. Existing folder
     names are preserved unchanged; they were not renumbered.
  4. Section 8.1 — archive destination defined for Stage 8 (rewrite drafts):
@@ -34,6 +36,8 @@ Change log, v1.9.1 to v1.10:
     existing "08-recheck" folder.
  5. Section 8.4 — Tier 1 source archiving procedure added, project-aware, with
     required metadata and Fact Ledger citation rules. Stage 3 references it.
+    The compatibility statement now names the exact copy of COMMON RESEARCH
+    STANDARD v1.2 inspected, with its length and hash, and explains the check.
  6. Section 11 — SHORT-FORM CONTENT POLICY v1.4 installed, sub-sections 11.1
     to 11.10 preserved exactly as approved.
  7. Section 12 — the former Section 11, FINAL OPERATING PRINCIPLE, relocated
@@ -41,7 +45,15 @@ Change log, v1.9.1 to v1.10:
  8. Section 1.2 — reference to the installed short-form policy added.
  9. Section 5.5 — the counter-evidence exception in mapping row 3 given an
     explicit operational procedure. The exception itself is retained; no
-    evidence tier, label or research standard was changed.
+    evidence tier, label or research standard was changed. Refined in the final
+    correction pass: label selection is now tied to Rule 9's own distinction
+    between (a), (b) and (c); a disagreeing source alone is stated not to
+    produce (b) or (c); "the more cautious label" is defined as the label
+    asserting least about non-occurrence on Rule 9's ordering; and an
+    unresolved classification carries the mandatory marking
+    PROVISIONAL — DISPUTED, which is a status on an official label and not a
+    fourth label. The threshold Rule 9 does not fix is preserved as a stated
+    limitation and routed to the owner, not supplied by this specification.
 10. Section 7.6 — authority to set and change Production Status made explicit:
     the owner decides, Claude may recommend and records.
 11. Section 4.3 — "in the case described in Section 5.1" corrected to "as
@@ -517,10 +529,40 @@ supporting evidence; a researcher's judgement that a claim seems unlikely; an
 unsourced assertion; or a source that cannot be located from the citation
 offered.
 
+Which official label applies. Where specific counter-evidence genuinely
+qualifies, the label is chosen according to the actual distinction Rule 9 draws
+between the three, and by nothing else:
+
+- (a) NO EVIDENCE FOUND — Rule 9 calls this the weakest: the document may exist
+  and we missed it. This remains the label wherever the search simply did not
+  produce support.
+- (b) EVIDENCE AGAINST THE CLAIM — Rule 9: it "weakens it". The evidence tells
+  against the claim without demonstrating that the event did not occur.
+- (c) POSITIVE EVIDENCE THE EVENT DID NOT OCCUR — Rule 9 calls this the
+  strongest and "a finding in its own right". It requires affirmative evidence
+  of non-occurrence, not merely evidence that cuts against the claim.
+
+The mere existence of a source that disagrees with a claim does not by itself
+produce label (b) or (c). A disagreeing source is a starting point, not a
+conclusion. The evidence must meet the threshold the binding standard sets for
+the label chosen, and Rule 9's closing instruction governs throughout: never
+state (a) in language that implies (c).
+
+A boundary the binding standard does not fix, preserved rather than invented.
+COMMON RESEARCH STANDARD v1.2 Rule 9 describes the three labels and orders them
+by strength. It does not state a quantitative or procedural threshold at which
+evidence ceases to be an absence of support and becomes evidence against a
+claim. This specification does not supply one, because supplying one would
+amend the binding standard. Where a particular case sits on that boundary and
+cannot be resolved from Rule 9, the case is recorded as a boundary question in
+the Conflict Matrix and put to the owner. It is not settled by Claude's
+judgement, and no member may treat the gap as licence to choose freely.
+
 How the exception is recorded. A researcher invoking it must state, in the
-deliverable: that row 3's exception is being invoked; the official label
-applied instead of (a); the counter-evidence itself, quoted, with its citation
-and source tier; and why that evidence bears against the claim.
+deliverable: that row 3's exception is being invoked; which of the three
+official labels is applied in place of (a), and why that label rather than the
+adjacent one; the counter-evidence itself, quoted, with its citation and source
+tier; and why that evidence bears against the claim.
 
 How it is inspected and challenged. The invocation is recorded in the Fact
 Ledger against the claim, so every member can retrieve the cited evidence and
@@ -528,11 +570,28 @@ test it. Any member may dispute the invocation. A dispute is a factual
 disagreement and enters the Conflict Matrix under Section 4.4.
 
 How unresolved disagreement is recorded. If members do not agree on whether the
-exception applies, the disagreement is preserved, not resolved by majority
-vote or by Claude's preference. Both positions and both evidentiary bases are
-recorded in the Conflict Matrix, and the claim carries the more cautious label
-until the owner decides or new evidence settles it. Founding Rules 4 and 7
-govern.
+evidence qualifies, the disagreement is preserved, not resolved by majority vote
+or by Claude's preference. Both positions and both evidentiary bases are
+recorded in the Conflict Matrix. Founding Rules 4 and 7 govern.
+
+Provisional treatment while the disagreement stands. The claim carries the more
+cautious of the contested labels, marked PROVISIONAL — DISPUTED, together with a
+pointer to the Conflict Matrix row. The provisional marking is mandatory: an
+unresolved classification must never be presented, in the ledger or in the
+script, as though it were settled.
+
+"The more cautious label" means, precisely: of the labels in contention, the one
+that asserts least about non-occurrence, on Rule 9's own ordering from weakest
+to strongest — (a), then (b), then (c). So a dispute between (a) and (b)
+provisionally carries (a); a dispute between (b) and (c) provisionally carries
+(b). Caution here means claiming less than the evidence might support, never
+more. It does not mean choosing the label that is more convenient for the
+narrative, and it is not a new label: PROVISIONAL — DISPUTED is a status marking
+on one of the three official labels, not a fourth label.
+
+The provisional treatment ends only when the members agree on the evidence, new
+evidence settles it, or the owner decides. The resolution, and the label before
+and after it, remain visible in the Fact Ledger.
 
 An invoked exception must never silently change an established classification.
 The prior label, the new label, and the reason for the change must all remain
@@ -1136,11 +1195,11 @@ Section 8.2.
 
 Every active project must have a concise "PROJECT_STATE.md" file.
 
-It is created from the master template "PROJECT_STATE.template.md", which holds
-the ten required fields and nothing else. The template is never used as a live
-state file: each project receives its own copy inside its archive. Until a
-project exists there is correctly no PROJECT_STATE.md anywhere — only the
-template.
+It is created from the master template "PROJECT_STATE.template.md". The
+template contains exactly the ten required data fields listed below, plus its
+title and brief usage instructions. The template is never used as a live state
+file: each project receives its own copy inside its archive. Until a project
+exists there is correctly no PROJECT_STATE.md anywhere — only the template.
 
 It must contain:
 
@@ -1252,10 +1311,27 @@ never recorded as though the source had been captured.
 
 Relationship to the binding standard
 
-This procedure was checked against COMMON RESEARCH STANDARD v1.2 and no conflict
-was found. It changes no source tier, no claim tier, no label and no rule. It
-adds a storage and citation practice for sources the standard already requires
-to be cited. COMMON RESEARCH STANDARD v1.2 is not modified by this section.
+Compatibility check against the binding standard
+
+Version inspected: COMMON RESEARCH STANDARD v1.2, as reproduced verbatim in
+STUDIO CHARTER Appendix A ("پیوست الف — استاندارد مشترک تحقیق"), inside the
+fenced block beginning "# COMMON RESEARCH STANDARD — v1.2". This is the
+project's authoritative copy; no separate standalone file exists. The block
+inspected is 5799 characters, sha256 prefix 42360624f3689cb2.
+
+What was checked, and why no conflict arises. The standard governs what must be
+cited, how sources are tiered (its source-tier rules), whether sources are
+independent (Rule 7), and how absence of evidence is labelled (Rule 9). This
+section governs only where a copy of an already-cited source is stored and how
+that copy is referenced alongside the original citation. It introduces no source
+tier, no claim tier, no label, and no evidentiary threshold; it does not change
+what qualifies as a Tier 1 source, and it does not make archiving a condition of
+any tier. A claim's classification is identical whether or not its source has
+been archived. Because the two documents act on different objects — the standard
+on evidence, this section on storage — no provision of either contradicts the
+other.
+
+COMMON RESEARCH STANDARD v1.2 is not modified by this section.
 
 ---
 
