@@ -640,3 +640,126 @@ STILL OPEN
  - Owner approval. Nothing here is approved.
  - F19 re-check within 48 hours of any upload.
  - No audio generated, no video generated, nothing uploaded.
+
+================================================================================
+PART 9 — SCRIPT REVISION 3: REGISTER
+================================================================================
+
+Added 20 December 2026, on the owner's correction.
+
+THE OWNER'S CORRECTION, as given: the tone and the characters were not carried
+over, and the channel's successful videos — تاج‌محل and GTA — open with
+expressions such as "پشمام" or "مطمئنم نمی‌دونستی", which produce both
+excitement and curiosity.
+
+A CONFLICT BETWEEN A BINDING DOCUMENT AND THE CHANNEL'S OWN RESULTS. Recorded,
+not resolved, because resolving it is the owner's decision.
+
+  STUDIO CHARTER line 23 records: "لحن: روایت مستند سینمایی" — cinematic
+  documentary narration. SYSTEM SPECIFICATION v1.12 line 280 records the same
+  for visual style.
+
+  The Part 4 and Part 8 scripts complied with that line. Both were written in
+  formal written Persian.
+
+  The channel's two breakout Shorts do not comply with it. Per the owner they
+  open in colloquial spoken Persian with an exclamation. The channel's own
+  titles corroborate this independently of anything the owner said: "GTA فقط به
+  خاطر یه باگ ساخته شد؟" and "شاه‌جهان دست سازنده‌های تاج‌محل رو قطع کرد؟" both
+  use spoken forms — "یه", "رو" — not written ones.
+
+  So the Charter's tone line describes something the channel's successful
+  output does not do. Either the line needs amending or the videos depart from
+  it deliberately. THAT IS THE OWNER'S CALL. Flagged for Section 9 change
+  control. Nothing in the Charter is edited here.
+
+WHAT I DID NOT HAVE AND DID NOT INVENT. I have not heard or read the openings of
+تاج‌محل or GTA. Revision 3 is written from the owner's description of them, not
+from the videos. Pulling the two transcripts costs vidIQ credits and the balance
+is zero; it should be done before this register is treated as matched rather
+than approximated.
+
+CHARACTERS: NOT RECORDED ANYWHERE. The project documents describe the visual
+convention — stickman figures in richly illustrated environments — and nothing
+else. If this channel has specific recurring characters with established names,
+personalities or running roles, no project document contains them, and I will not
+invent them. Open question put to the owner.
+
+WHAT CHANGED IN REVISION 3. Register only, throughout — not only the hook. If
+the first line is colloquial and the rest is formal, the shift is audible and
+reads as two different videos. One new line was added, a direct address to the
+viewer, which is the "مطمئنم نمی‌دونستی" device.
+
+WHAT DID NOT CHANGE. No Fact Ledger entry. No claim tier. No source. No rights
+position. No excluded claim readmitted. The running order from revision 2 is
+kept exactly.
+
+THE HEDGES SURVIVE THE REGISTER CHANGE — this was the risk and it was checked
+line by line. Colloquial excitement flattens qualifications, which is precisely
+the TIER INFLATION failure the Charter names at line 581 as the commonest way
+documentary video distorts. Specifically:
+  - "گفتن اسمش کارل وب بوده" stays reported speech. F16 remains Tier B.
+  - "هیچ سمی پیدا نشد" is still what the record says. No colloquial
+    intensifier was added to make it sound like an undetectable poison.
+  - The closing line still says the file is open, not that no ruling exists.
+  - The excitement is in the delivery and the direct address, not in any claim.
+
+--- BEGIN SCRIPT, REVISION 3 ---
+
+پشمام! این تکه کاغذ، یه مصرع از خیامه.
+
+«تمام شد.»
+
+توی جیبِ مخفیِ شلوارِ یه جنازه پیداش کردن.                      [F9, F10]
+
+مطمئنم نمی‌دونستی معروف‌ترین جنازهٔ بی‌نامِ تاریخِ استرالیا،
+کلیدش یه شعر فارسیه.
+
+همهٔ برچسب‌های لباسشو بریده بودن.
+نه کیف پول. نه کارت شناسایی. نه اسم.
+هفتاد و هشت سال.                                                    [F2]
+
+اول دسامبر ۱۹۴۸، ساحل سامرتون.
+تکیه داده به دیوار ساحلی، کفشاش تازه واکس‌خورده.                      [F1]
+
+کالبدشکافی: طحالش سه برابرِ حالت طبیعی.
+و هیچ سمی پیدا نشد.                                             [F4, F5]
+
+کاغذ از آخرین صفحهٔ رباعیات خیام کنده شده بود.                 [F10, F12]
+پشتِ همون کتاب، پنج سطر حروف بزرگ.
+تا امروز هیچ‌کس نخونده‌شون.                                    [F13, F14]
+
+۲۰۲۲: از موی داخل ماسک گچیِ صورتش DNA گرفتن.
+گفتن اسمش کارل وب بوده.                                        [F15, F16]
+
+ولی پلیسِ جنوب استرالیا هنوز تأییدش نکرده.
+ژوئیهٔ ۲۰۲۶، تنها جملهٔ رسمی:
+«تحقیقات پیچیده و در جریانه.»                                       [F18]
+
+پروندهٔ این مرد، هنوز بازه.                                         [F18]
+
+--- END SCRIPT, REVISION 3 ---
+
+LENGTH. 126 words, verified by count: 52 s brisk, 57 s measured, 63 s slow. This is LONGER than
+revision 2 and the slow reading now exceeds one minute, which is the band
+Section 11.1 avoids. The colloquial forms cost words. Cut order if the rendered
+audio measures over 60 s:
+  first  — "تکیه داده به دیوار ساحلی، کفشاش تازه واکس‌خورده." (atmosphere; the
+           polished shoes belong to the excluded X3 theory)
+  second — "اول دسامبر ۱۹۴۸، ساحل سامرتون." reduced to "۱۹۴۸، استرالیا."
+Measure, do not estimate.
+
+ONE NOTE ON "پشمام". It is used because the owner named it as what their
+breakout videos do. It is strong slang. Whether it suits a death and an
+unidentified body — as opposed to a GTA bug or a Taj Mahal legend — is a
+judgement about the channel's voice that belongs to the owner, not to me. The
+alternative, if it is too much for this subject, is to keep the direct address
+and drop the exclamation: open on "مطمئنم نمی‌دونستی..." instead.
+
+STILL OPEN
+ - Owner approval of the register, and of "پشمام" on this subject specifically.
+ - The recurring characters, if any exist.
+ - The Charter tone line, which this revision contradicts.
+ - Transcripts of تاج‌محل and GTA, to match the register instead of
+   approximating it. Blocked on credits.
+ - F19 re-check within 48 hours of any upload.
