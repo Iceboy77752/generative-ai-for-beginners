@@ -468,3 +468,208 @@ licences of any generation tools/models intended for production."
    is drafted on the assumption that it does.
 4. **Insertion 2 is withheld** pending question 1. Every other insertion is
    independent of it and can be approved separately.
+
+---
+
+# ADDENDUM — INVESTIGATION OF THE COMMERCIAL-USE RESTRICTION
+
+**Added:** 2026-12-20, on the owner's instruction: keep option 1, investigate the
+restriction first.
+**Status:** still **PROPOSAL — NOT INSTALLED.** v1.11 remains unmodified.
+**Source archived at:** `studio/sources/youtube-shorts-audio-library-commercial-use-2026-12-20.md`
+(Class 2 standing source, Section 8.4), sha256 prefix `415ca42615481cab`.
+
+## 9.1 The question, and the answer
+
+The question was whether the "personal, non-commercial use" restriction reaches
+the Shorts Audio Library catalogue, and whether the "appropriate licenses" the
+same sentence refers to can actually be obtained.
+
+**Both are now answered, and one of v1.11's UNVERIFIED items can be closed.**
+
+### Finding 1 — the restriction is partner-derived. ESTABLISHED.
+
+YouTube Help, "Common uploading errors",
+https://support.google.com/youtube/answer/10383400, under the heading "Shorts
+Audio Library commercial use and branded content", states verbatim that the
+errors "are a result of our agreements with some music partners" which "restrict
+use of music in Shorts to personal and non-commercial uses."
+
+**Some music partners.** Not the library. v1.11's refusal to state that the
+library is categorically prohibited was correct, and this page confirms it from
+YouTube's own documentation rather than from the absence of a contrary statement.
+
+**Proposed effect on v1.11:** the UNVERIFIED item asking whether the restriction
+covers every track moves to ESTABLISHED — NOT LIBRARY-WIDE. Which partners and
+which tracks remains unestablished.
+
+### Finding 2 — there is a per-track test, and it is visual. ESTABLISHED.
+
+The same page gives an operational test inside the audio picker. Verbatim:
+
+> "Green album artwork that says "YouTube Audio Library""
+> "The YouTube logo."
+> "If the search results meet this criteria, they don't require you to clear
+> rights beforehand."
+> "If the search results don't meet this criteria, they may not be cleared for
+> use."
+
+**This is the most useful thing the investigation found.** It means YouTube Audio
+Library tracks are reachable *inside* the Shorts creation tools, identifiable by
+sight, and expressly do not require rights to be cleared beforehand. A cleared
+path through the official tools therefore exists — it is category 4 reached
+through the Shorts picker, not category 5.
+
+### Finding 3 — the licence route does not reach Shorts. ESTABLISHED.
+
+The "unless you have the appropriate licenses" escape clause cannot be satisfied
+through YouTube's own licensing product. "Understand Creator Music usage
+details", https://support.google.com/youtube/answer/11611019, states verbatim,
+twice:
+
+> "Tracks available for licensing or revenue sharing through Creator Music can
+> only be used in long-form videos, not Shorts or live streams."
+
+Creator Music is also limited to "U.S. creators in the YouTube Partner Program",
+and the owner resides in Turkey.
+
+**Consequence for option 3.** The licensing path the owner asked me to
+investigate is closed, for two independent reasons: the product excludes Shorts,
+and we are outside its territory. Option 3 cannot be completed by obtaining a
+licence through YouTube. It could in principle be completed only by licensing
+directly from a rights holder, which is category 3 of Section 11.1 and a separate
+undertaking.
+
+### Finding 4 — a defect in v1.11, found by this investigation
+
+v1.11 Section 11.1, category 5(iii), states flatly:
+
+> A monetized documentary channel is commercial use.
+
+**That is our interpretation, and v1.11 presents it as established fact.** The
+documentation does not support the flat form:
+
+- The only example YouTube gives of a commercial purpose is "including Shorts
+  with branded content". Ordinary advertising monetization is not named.
+- No page retrieved defines "commercial purposes".
+- "YouTube Shorts monetization policies",
+  https://support.google.com/youtube/answer/12504220, describes monetizing
+  creators uploading Shorts "with music in it" and sets out the revenue split
+  without mentioning any commercial-use restriction.
+
+This does not mean ad monetization falls outside the restriction. It means we do
+not know, and v1.11 asserts that we do. That is the same class of error the audio
+investigation corrected repeatedly: stating an interpretation in the voice of a
+finding.
+
+**Recommended correction, Insertion 7 below. I recommend this one regardless of
+anything else, because it is an inaccuracy in a live document.**
+
+### Finding 5 — enforcement happens at upload
+
+The restriction surfaces as an upload error, not as a silent exposure. A Short
+that breaches it is refused at upload with a stated remedy, rather than published
+and claimed later. The remedy of adding music "outside of the Shorts creation
+tools" carries its own clearance duty, verbatim: "make sure you have cleared all
+the necessary rights with the copyright owner or owners", failing which the Short
+"could be subject to enforcement, including copyright takedowns and other legal
+actions."
+
+### Finding 6 — a date anomaly, recorded and not resolved
+
+The Creator Music page states the paid-licence phase-out in the future tense with
+dates of August 2026 and 10 August 2026. Both are past as at the retrieval date
+of 20 December 2026. Whether paid licences still exist is **UNVERIFIED**. No page
+shows a last-updated date, so the page's currency cannot be established.
+
+## 9.2 Net effect on option 1
+
+**Option 1 is confirmed as the right operating position, and is now better
+supported than when it was chosen.**
+
+Category 4, YouTube Audio Library, remains the cleared music source — and is now
+known to be reachable both by download from Studio for external editing and by
+the green-artwork test inside the Shorts picker. Category 5 remains
+UNVERIFIED — NOT CLEARED, but the reason is narrower and better evidenced: not
+"the library may be prohibited", but "some partner agreements restrict some
+tracks, the affected set is not published, and the licence route that would cure
+it does not cover Shorts or our territory."
+
+No change to the production rule is needed. The clearance position is unchanged.
+
+## 9.3 Additional proposed insertions
+
+### Insertion 7 — Section 11.1, category 5(iii). RECOMMENDED REGARDLESS.
+
+**Point:** replace the sentence "A monetized documentary channel is commercial
+use."
+
+**Wording:**
+> Whether this channel is within "commercial purposes" is an interpretation, not
+> an established platform statement. YouTube does not define the term on any page
+> retrieved. The only example it gives is branded content, and its Shorts
+> monetization page describes monetizing creators uploading Shorts with music
+> without stating any commercial-use restriction. A monetized documentary channel
+> may well be within the term, and this system plans on that assumption because
+> it is the conservative one; but the assumption is recorded as an
+> interpretation and never reported as YouTube's statement.
+
+### Insertion 8 — Section 11.1, category 5, "What is established"
+
+**Point:** replace the sentence beginning "The documentation does NOT establish
+that every track in the Shorts Audio Library carries the personal,
+non-commercial restriction."
+
+**Wording:**
+> The restriction is partner-derived, and this is now established from YouTube's
+> own documentation rather than inferred. YouTube Help, "Common uploading
+> errors", https://support.google.com/youtube/answer/10383400, retrieved
+> 20 December 2026, states that the upload errors "are a result of our agreements
+> with some music partners" which "restrict use of music in Shorts to personal
+> and non-commercial uses." It is therefore not stated of the whole catalogue.
+> Which partners, and which tracks in the picker, is not published and remains
+> UNVERIFIED. Neither does the documentation establish that any particular track
+> is commercially cleared for this channel.
+
+### Insertion 9 — Section 11.1, category 4, new paragraph
+
+**Point:** after the monetization sentence in category 4.
+
+**Wording:**
+> Audio Library tracks are also identifiable inside the Shorts creation tools, by
+> a test YouTube states expressly: "Green album artwork that says "YouTube Audio
+> Library"" together with "The YouTube logo". Of results meeting it, YouTube
+> states: "If the search results meet this criteria, they don't require you to
+> clear rights beforehand." Of results that do not: "If the search results don't
+> meet this criteria, they may not be cleared for use." A cleared route through
+> the official tools therefore exists, and it is this category reached through
+> the Shorts picker — not category 5. The test is applied and the result recorded
+> per track, as with any other track in this category.
+
+### Insertion 10 — Section 11.1, category 5, after Insertion 8
+
+**Wording:**
+> The licence route named in the restriction does not reach Shorts. The clause
+> "unless you have the appropriate licenses" cannot be satisfied through
+> YouTube's own licensing product: "Understand Creator Music usage details",
+> https://support.google.com/youtube/answer/11611019, retrieved 20 December 2026,
+> states twice that "Tracks available for licensing or revenue sharing through
+> Creator Music can only be used in long-form videos, not Shorts or live
+> streams." Creator Music is in any event limited to "U.S. creators in the
+> YouTube Partner Program". A licence for a Short would therefore have to come
+> directly from a rights holder, which is category 3 and a separate undertaking.
+> The status of Creator Music's paid licences is UNVERIFIED: the page states a
+> phase-out in the future tense on dates already past, and shows no last-updated
+> date.
+
+## 9.4 What remains UNVERIFIED after this investigation
+
+1. Whether ordinary advertising monetization is within "commercial purposes".
+   **The central remaining gap.**
+2. Which music partners the agreements cover, and which tracks are affected.
+3. The current status of Creator Music paid licences (date anomaly).
+4. Whether "our library" on the Enhance page and the "Shorts Audio Library" named
+   elsewhere are one catalogue. The uploading-errors page uses "Shorts Audio
+   Library" for the restricted set, which is evidence that they overlap, but the
+   naming across YouTube's pages is still not consistent.
+5. Everything already listed at §7 above.
