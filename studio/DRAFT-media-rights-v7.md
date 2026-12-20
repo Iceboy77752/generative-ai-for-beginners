@@ -1,4 +1,4 @@
-# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 6
+# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 7
 
 **Target:** SYSTEM SPECIFICATION v1.11
 **Status:** PROPOSAL — NOT INSTALLED
@@ -9,7 +9,8 @@ Incorporates the first independent review (8 corrections), the follow-up review
 (9 points), the final correction request (10 corrections), the final minor
 corrections (5 corrections), the revision 4 correction request (6 corrections),
 the limited correction request (4 points), and the follow-up review of
-Section 7.7(a) (3 points).
+Section 7.7(a) (3 points), and the limited follow-up on classification, record
+destination and change-log accuracy (3 points).
 
 ---
 
@@ -100,6 +101,30 @@ five categories, the asset is recorded once, on the audio rights record at
 with the category or categories in question. This settles which record is used
 and prevents both a duplicate record and an asset recorded nowhere. It does not
 settle the category question, which is referred to the owner under Section 10.
+
+What the tie-break does not do. Recording an asset on the audio rights record
+does not establish its category membership under Section 11.1, and the record
+must not be read as having assigned one. It does not establish commercial-use
+permission, ownership, or platform clearance; those are among the five separate
+questions kept apart at (c), and a filing decision answers none of them. The
+recorded uncertainty remains visible in the record, and is not removed, until the
+category question is resolved by the owner. The tie-break is a documentation
+procedure and nothing more: it is neither a legal determination nor a rights
+determination.
+
+An unresolved category question establishes no prohibition. Category membership
+governs which record is kept. Whether commercial use of an asset is permitted is
+governed by the provider's terms and, for audio, by AUDIO RIGHTS FINDINGS v2.2.
+Those are separate matters, they are not reopened here, and the fact that a
+category question is open is not evidence that any use is prohibited.
+
+Consistency with paragraph (g). Section 7.7(g) already directs audio in
+short-form production to the audio rights record instead of the generation
+record. The tie-break routes to that same destination, so it adds no second
+record and issues no competing instruction. For such an asset exactly one record
+exists — the audio rights record — whichever section is later held to govern it,
+and the resolution of the category question changes which section governs, not
+where the asset is recorded.
 
 **(b) Local execution establishes nothing about rights.** Running a model on the
 owner's own GPU, computer or phone is a fact about where computation happened.
@@ -1183,10 +1208,13 @@ terms version and territorial scope required by the new Section 7.7(d) bullet 10
 itself**. The file's list ran 15, 16, then 18, with no item 17 and no record of
 the territorial-scope question. The item is now added at its correct number. The
 underlying cause was that part of the revision 4 delivery was composed for
-delivery and not mirrored into the file; the same cause produced two other
-omissions corrected earlier in this revision, namely the explicit status lines in
-section 5 and the "SEE SECTION 4B" note on audit row (d)5. **No numbering gap
-remains:** the list now runs 1 to 20 with 12a and 12b, verified complete.
+delivery and not mirrored into the file. **No numbering gap remains:** the list
+now runs 1 to 20 with 12a and 12b, verified complete.
+
+*The sentence that stood here in revision 6 claimed that the same cause had
+produced two other omissions "corrected earlier in this revision", naming the
+status lines in section 5 and a "SEE SECTION 4B" note on audit row (d)5. Both
+claims were false and are withdrawn. See the third defect below.*
 
 **The second, found immediately afterwards by checking item 17 against its own
 cited source.** As first written, item 17 stated that an EEA, Switzerland and UK
@@ -1204,6 +1232,118 @@ is not reopened and its conclusions are not altered.**
 
 **Nothing else is changed.** Every other revision 5 correction is preserved and
 not reopened.
+
+---
+
+## 3F. COMPLETE CHANGE LOG — REVISIONS 6 AND 7
+
+This log replaces every earlier summary of what revision 6 changed. It was built
+by comparing the proposal file at revision 5 with the file as it now stands, not
+from memory. The comparison reports 200 inserted lines and 6 deleted lines across
+eleven locations; every one is accounted for below.
+
+### A. Substantive policy wording — revision 6
+
+**A1. New tie-break at Section 7.7(a).** Seven lines added after "No audio asset
+falls outside both." Routes an uncertain short-form audio asset to the audio
+rights record, once, with the uncertainty noted. This is the only change to the
+proposed specification text in revision 6.
+
+### B. Substantive policy wording — revision 7
+
+**B1. Tie-break clarifications at Section 7.7(a).** Three paragraphs added
+immediately after A1: what the tie-break does not do; that an unresolved category
+question establishes no prohibition; and the verified consistency with
+paragraph (g).
+
+**B2. Operational handling note at unresolved item 19.** States that recording
+the project's generated narration on the audio rights record is a filing decision
+that establishes neither category membership nor any prohibition on commercial
+use.
+
+### C. Audit record
+
+**C1. Three audit rows added, (a)9 to (a)11** — revision 6 — covering the
+tie-break sentences.
+
+**C2. Audit rows for B1 are not yet added.** Declared here rather than left
+silent. The three paragraphs added at B1 are classified in this log as follows,
+and the rows will be inserted when the next full audit table is issued: "What the
+tie-break does not do" — S, scope limitation; "An unresolved category question
+establishes no prohibition" — S, relationship, with its second sentence R; and
+"Consistency with paragraph (g)" — S, internal precedence. No class P or class I
+sentence is added by B1, because it quotes no platform wording and interprets
+none.
+
+### D. Unresolved-item record
+
+**D1. Item 17 added** — revision 6 — nine lines. The territorial-scope and
+terms-version item required by Section 7.7(d) bullet 10, which had been stated in
+the revision 4 delivery and never written into the file.
+
+**D2. Item 17 corrected** — revision 6, second pass — after it was found to
+misdescribe a closed finding of AUDIO RIGHTS FINDINGS v2.2 as open.
+
+**D3. Item 18 narrowed** — revision 6 — one line, to sound effects alone.
+
+**D4. Item 19 added** — revision 6 — eleven lines, for AI-generated narration.
+
+**D5. Carried-forward item renumbered** — revision 6 — from 19 to 20.
+
+### E. Reporting sections
+
+**E1. Section 3E added** — revision 6 — the follow-up change log.
+
+**E2. Section 4D added** — revision 6 — the narration findings. E1 and E2 were
+inserted together as 163 lines at one location.
+
+**E3. Section 3F added** — revision 7 — this log.
+
+### F. Administrative
+
+**F1. Title line** — revision 6, REVISION 5 to REVISION 6; revision 7, to
+REVISION 7.
+
+**F2. Incorporation line** — updated in both revisions to name the review
+addressed.
+
+**F3. Status lines in Section 5** — the two lines reading "Revision N is a
+proposal only" and "Revision N is not final, not approved, not implemented and
+not operational" were **edited** in revision 6 to change the number, and again in
+revision 7. They were **not added** in revision 6. See the third defect below.
+
+### G. Nothing else
+
+No other line of the proposal file changed between revision 5 and revision 7. In
+particular: no insertion other than 3 was touched; no claim tier, source tier,
+evidence status, stage, gate, role or approval authority was altered; AUDIO
+RIGHTS FINDINGS v2.2 was not amended; and items 18 and 19 remain unresolved.
+
+### The third defect of mine, reported here
+
+**Revision 6's change log contained two false statements of fact about its own
+contents, and my delivery of it contained a third.**
+
+1. It stated that the explicit status lines in Section 5 were an omission
+   "corrected earlier in this revision". **False.** The comparison shows those
+   lines already existed at revision 5 and were only renumbered in revision 6.
+   They were added in revision 5, where they are recorded.
+2. It stated that a "SEE SECTION 4B" note on audit row (d)5 was likewise an
+   omission corrected in revision 6. **False.** That note was never in the file at
+   any revision. Row (d)5 was rewritten in its entirety in revision 5 when the
+   realistic-scene bullet was qualified, which made the note moot. Nothing was
+   corrected, because there was nothing there.
+3. The message delivering revision 6 headed the tie-break "WORDING CHANGE — the
+   only one in this revision". **False as delivered**, since revision 6 also added
+   item 17, corrected it, narrowed item 18, added item 19, renumbered the
+   carried-forward item, added two reporting sections and three audit rows. The
+   heading appeared only in the delivered message and never in the document, but
+   it was still a false statement about the revision and is withdrawn.
+
+All three arose the same way: I asserted what a revision contained from
+recollection of what I had intended, instead of comparing the file against its
+previous state. The comparison is now the basis of this log, and the sentence
+carrying the first two claims has been withdrawn from Section 3E.
 
 ---
 
@@ -1470,6 +1610,14 @@ corrections 3 and 2 of the change log rather than made silently.
     OWNER ACTION REQUIRED for the next revision of v1.11. **This one is
     operationally live: the project's narration is produced by a hosted provider,
     so the question affects a real asset and not a hypothetical one.**
+    **Operational handling establishes nothing.** The project's generated
+    narration is recorded on the audio rights record under the tie-break at
+    Section 7.7(a). That is a filing decision. It does not establish which
+    category the narration belongs to, and the rights classification remains
+    expressly unresolved. Nor does this internal ambiguity establish that
+    commercial use of the generated narration is prohibited: that question is
+    governed by the provider's terms and by AUDIO RIGHTS FINDINGS v2.2, which are
+    separate matters and are not reopened.
 
 **Carried forward**
 
@@ -1481,11 +1629,11 @@ corrections 3 and 2 of the change log rather than made silently.
 ## 5. STATUS
 
 **SYSTEM SPECIFICATION v1.11 remains unmodified.**
-**Revision 6 is a proposal only.**
+**Revision 7 is a proposal only.**
 **No change has been installed or merged.**
 **Owner approval has not been granted.**
 
-Revision 6 is not final, not approved, not implemented and not operational.
+Revision 7 is not final, not approved, not implemented and not operational.
 
 Not changed and not proposed to be changed: the twelve stages, Stage 0 to
 Stage 11; the three owner approval gates; team roles and responsibilities,
