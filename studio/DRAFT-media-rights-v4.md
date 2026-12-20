@@ -1,4 +1,4 @@
-# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 3
+# CONSOLIDATED MEDIA RIGHTS PROPOSAL — REVISION 4
 
 **Target:** SYSTEM SPECIFICATION v1.11
 **Status:** PROPOSAL — NOT INSTALLED
@@ -6,16 +6,23 @@
 **v1.11:** UNMODIFIED
 
 Incorporates the first independent review (8 corrections), the follow-up review
-(9 points), the final correction request (10 corrections), and the final minor
-corrections (5 corrections).
+(9 points), the final correction request (10 corrections), the final minor
+corrections (5 corrections), and the revision 4 correction request
+(6 corrections).
 
 ---
 
 ## 0. DISPOSITION
 
 **Final correction request: 10 of 10 accepted. Final minor corrections: 5 of 5
-accepted.** Four corrected errors in my own drafting; see the change logs at
-section 3.
+accepted. Revision 4 corrections: 6 of 6 accepted.** Seven corrected errors in my
+own drafting; see the change logs at section 3.
+
+**One new defect is reported and deliberately not repaired, per the instruction
+not to repair silently.** See section 4B. In short: correction 2 withdrew a
+categorical claim on the *exemption* side of 7.8(d), while the *trigger* side
+retains a clause of the same categorical type that the correction expressly told
+me to preserve. The asymmetry is reported for the owner to resolve.
 
 **One of the five found a defect the previous audit had passed.** Correction 2
 identified a sentence in 7.8(b) that fused a YouTube quotation to this project's
@@ -70,13 +77,15 @@ until their terms have been read.
 
 Local execution does not itself provide a licence, a rights review, or a hosted
 provider's checks. The absence of refusal by a local tool is not evidence of
-permission. Platform review and enforcement may still apply after upload,
-regardless of where the asset was generated.
+permission.
 
-The last sentence is this project's expectation, grounded in the platform
-behaviour recorded at Section 11.1, where uploads containing certain music
-produce errors at the platform, and in the penalties YouTube states, recorded at
-Section 7.8(h). It is not quoted from any page as a general rule.
+Platform rules and rights controls may still apply to uploaded content
+regardless of where an asset was generated. This is an operational expectation of
+the project, not a claim that every asset will be reviewed or that every category
+is subject to the same enforcement mechanism.
+
+Nothing in this paragraph implies that local execution creates immunity from
+platform rules or rights controls.
 
 **(c) Five concepts kept apart.** Commercial-use permission, ownership,
 exclusivity, copyright protection, and registration in a platform's claiming
@@ -108,7 +117,9 @@ not used in published work:
 - any restriction on imitation of an artist or deliberate recreation of an
   identifiable existing work;
 - any attribution duty the terms impose, its exact required wording, and where
-  it must appear.
+  it must appear;
+- the applicable terms version and territorial scope, including any regional
+  terms governing the owner's account or intended use.
 
 The third-party material requirement is limited to identifiable material
 introduced into the workflow. Where a model's training data is not exposed, it
@@ -226,11 +237,14 @@ as independent requirements standing apart from it. That reading is this
 project's interpretation.
 
 **(b2) Music is addressed separately and is not reconciled with the realism
-trigger.** The same page also states the item *"Creates music that's the main
-focus of the video"*, which carries no realism qualifier in its own wording;
-separately lists *"AI generated music"*; and separately states that *"For
-AI-generated music or content that is photorealistic, a label in the video
+trigger.** The same page also states: *"Creates music that's the main focus of
+the video"*; separately lists *"AI generated music"*; and separately states:
+*"For AI-generated music or content that is photorealistic, a label in the video
 player may also appear."*
+
+The first music-related item contains no express realism qualifier in its own
+wording. This is an observation about the wording, not a separate statement by
+YouTube.
 
 These music-related statements are not reconciled with the general realism
 trigger — not by YouTube, and not by this specification. The position is
@@ -257,9 +271,10 @@ at (c) is applied to the specific scenes, shots and elements that actually meet
 YouTube's stated criteria, and a single production routinely contains material
 on both sides of the line.
 
-- A stylized, illustrated or visibly non-realistic element, including a stickman
-  figure and a visibly illustrated environment, is within YouTube's
-  non-realistic exemption **for that element**.
+- This project treats a clearly stylized or visibly non-realistic element as
+  non-realistic for its internal scene-level assessment. This is an internal
+  interpretation of YouTube's examples, not an express platform rule that every
+  stylized element is independently exempt.
 - A realistic synthetic scene is within *"Generates a realistic scene that didn't
   actually occur"*, whatever else appears in the same production.
 - Treated footage of a real event or place is within *"Alters footage of a real
@@ -280,6 +295,11 @@ aggregation rule; this one is adopted by this project.
 (b2) and (c). The allocation of particular scene types to those criteria is this
 project's interpretation and is recorded as interpretation, not as an explicit
 platform rule.
+
+Scene-level and element-level assessment is this project's internal method of
+reaching a disclosure decision. It is not an assertion that YouTube assesses
+disclosure independently for each element. Where disclosure is required, it
+applies to the production as a whole.
 
 **(e) Cumulative application with the Founding Rules.** Platform disclosure
 requirements and Founding Rules 11 and 16 have distinct purposes. The platform
@@ -323,9 +343,10 @@ position is UNVERIFIED.
 **This project's policy, stated as policy:** the use of a synthetic narration
 voice is disclosed while the question is unresolved.
 
-A synthetic voice that reproduces an identifiable real person's voice is a
-different matter: it is within the trigger at (b) and is governed also by
-Section 7.7(d)'s likeness and voice restrictions.
+A synthetic voice that reproduces an identifiable real person's voice may fall
+within the trigger at (b), particularly where it makes that person appear to say
+or do something they did not do. The specific application must be assessed in
+context. Section 7.7(d)'s likeness and voice restrictions also apply.
 
 **(h) Consequences YouTube states.** *"Creators who consistently choose not to
 disclose this information may be subject to manual application of a label, or
@@ -364,12 +385,13 @@ made.
 different act. The owner retains full authority to amend or withdraw any
 internal project disclosure policy through an owner-approved revision of the
 governing document. Such amendment does not waive or remove any disclosure
-requirement independently imposed by YouTube or another applicable platform.
+requirement independently imposed by YouTube, another applicable platform, or
+applicable law.
 
 Section 1.4 is undiminished. The distinction drawn here is between two kinds of
 obligation, not a limit on the owner's authority. What the owner controls is
-this project's own policy; a platform requirement is not this project's to
-amend.
+this project's own policy; a requirement imposed by a platform or by applicable
+law is not this project's to amend.
 
 What approval of an individual item does not do is operate as a silent amendment
 of the policy.
@@ -670,11 +692,12 @@ obligation is class R and traceable to a marking sentence.
 | (b)6 "YouTube lists the content that must be disclosed, verbatim: ..." | P | three items quoted |
 | (b)7 "This project reads those items as instances of the realism trigger..." | I | **split out in revision 3** |
 | (b)8 "That reading is this project's interpretation." | S | marking for (b)7 |
-| (b2)1 "The same page also states the item 'Creates music...'" | P | all three quoted |
-| (b2)2 "...which carries no realism qualifier in its own wording" | I | observation about the wording |
-| (b2)3 "These music-related statements are not reconciled..." | I | |
-| (b2)4 "The position is governed by paragraph (f) and is UNVERIFIED." | S | state of knowledge |
-| (b2)5 "Nothing in paragraph (b) or this paragraph decides..." | S | records non-resolution |
+| (b2)1 "The same page also states: 'Creates music...'; separately lists ...; and separately states: ..." | P | three quotations, nothing else; **split in revision 4** |
+| (b2)2 "The first music-related item contains no express realism qualifier in its own wording." | I | **split out in revision 4** |
+| (b2)3 "This is an observation about the wording, not a separate statement by YouTube." | S | marking for (b2)2 |
+| (b2)4 "These music-related statements are not reconciled..." | I | |
+| (b2)5 "The position is governed by paragraph (f) and is UNVERIFIED." | S | state of knowledge |
+| (b2)6 "Nothing in paragraph (b) or this paragraph decides..." | S | records non-resolution |
 | (c)1 "'Creators don't need to disclose non-realistic...'" | P | quoted |
 | (c)2 "Its own example of non-realistic content includes..." | P | quoted |
 | (c)3 "Listed as minor: 'Production assistance...'" | P | quoted |
@@ -683,7 +706,8 @@ obligation is class R and traceable to a marking sentence.
 | (d)1 "The hybrid stickman production format is not exempt as a format." | I | **was P** |
 | (d)2 "The exemption at (c) is applied to the specific scenes..." | R | project procedure |
 | (d)3 "...and a single production routinely contains material on both sides" | I | |
-| (d)4 bullet "A stylized, illustrated or visibly non-realistic element..." | I | **was P** |
+| (d)4 bullet "This project treats a clearly stylized or visibly non-realistic element as non-realistic for its internal scene-level assessment." | I | **rewritten in revision 4**; the categorical "is within YouTube's non-realistic exemption" is withdrawn |
+| (d)4b "This is an internal interpretation of YouTube's examples, not an express platform rule that every stylized element is independently exempt." | S | marking for (d)4, in the same bullet |
 | (d)5 bullet "A realistic synthetic scene is within..." | I | **was P** |
 | (d)6 bullet "Treated footage of a real event or place is within..." | I | **was P** |
 | (d)7 "The presence of a stylized or cartoon element does not make..." | I | |
@@ -693,6 +717,9 @@ obligation is class R and traceable to a marking sentence.
 | (d)11 "No quotation recorded in this section states a production-level aggregation rule..." | S | records an absence in our own record |
 | (d)12 "YouTube's criteria are quoted at (b), (b2) and (c)." | S | declares the paragraph's status |
 | (d)13 "The allocation of particular scene types ... is this project's interpretation" | S | **marking sentence for class I** |
+| (d)14 "Scene-level and element-level assessment is this project's internal method..." | R | added in revision 4 |
+| (d)15 "It is not an assertion that YouTube assesses disclosure independently for each element." | S | records what is not claimed |
+| (d)16 "Where disclosure is required, it applies to the production as a whole." | R | |
 | (e)1 "Platform disclosure requirements and Founding Rules 11 and 16..." | S | relationship |
 | (e)2 "The platform requirement governs what must be declared..." | S | relationship |
 | (e)3 "Where both apply, both must be satisfied." | R | cumulative, not precedence |
@@ -711,7 +738,9 @@ obligation is class R and traceable to a marking sentence.
 | (g)5 "Whether a generic synthetic narration voice requires disclosure is not addressed" | S | records the gap |
 | (g)6 "The position is UNVERIFIED." | S | |
 | (g)7 "This project's policy, stated as policy: the use of..." | R | **marked in the sentence** |
-| (g)8 "A synthetic voice that reproduces an identifiable real person's voice..." | I | application of the quoted trigger |
+| (g)8 "A synthetic voice that reproduces an identifiable real person's voice **may** fall within the trigger at (b), particularly where it makes that person appear to say or do something they did not do." | I | **qualified in revision 4**; the categorical "is within the trigger" is withdrawn |
+| (g)9 "The specific application must be assessed in context." | S | records that it is not universal |
+| (g)10 "Section 7.7(d)'s likeness and voice restrictions also apply." | R | |
 | (h)1-2 "'Creators who consistently choose not to disclose...'" | P | quoted |
 | (h)3 "YouTube may also apply a label itself..." | P | quoted in part |
 | (i)1-2 "The disclosure position is settled before publication..." | R | procedure |
@@ -720,8 +749,9 @@ obligation is class R and traceable to a marking sentence.
 **Result for 7.8.** Every class P sentence carries a quotation resolving to the
 source cited at (b)1 and nothing else. Every class R sentence carries, or sits
 directly under, an explicit marking. Every class I sentence sits under a declared
-interpretive marking at (b)5, (b)8, (b2)4-5, (d)12-13, (f)2-4 or (g)4-6. No
-sentence is both P and R, and no sentence is both P and I.
+interpretive marking at (b)5, (b)8, (b2)3, (b2)5-6, (d)4b, (d)12-13, (d)15,
+(f)2-4, (g)4-6 or (g)9. No sentence is both P and R, and no sentence is both P
+and I.
 
 **Nine sentences were reclassified from P to I in revision 2.** Eight of them are
 in (d), the paragraph correction 2 rewrote; one is (a)3. Each was an application
@@ -744,7 +774,10 @@ fused to the end of YouTube's *"is not exhaustive"* quotation, making one
 sentence both a platform fact and a project rule. It is a separate marked line at
 (c)5.
 
-**The audit is complete for both sections. PASS.**
+**The audit is complete for both sections.** The revised text and the audit
+tables were checked against one another sentence by sentence after the revision 4
+corrections were applied, and the sentence references were renumbered to match
+the revised text. **PASS.**
 
 ### Three policy sentences, listed because they bind without platform support
 
@@ -887,6 +920,114 @@ merged into v1.11.
 
 ---
 
+## 3C. CHANGE LOG — REVISION 4 CORRECTIONS
+
+**1 — Section 7.8(b2), platform statements separated from interpretation.
+ACCEPTED.** *Location: Insertion 4, paragraph (b2), first paragraph.* The
+supplied P wording and I wording are used verbatim. The clause "which carries no
+realism qualifier in its own wording" is removed from the quotation sentence and
+becomes its own sentence, with its own marking. The unresolved status and every
+cross-reference to paragraph (f) are retained. Nothing infers whether the realism
+qualifier applies to music. Audit rows (b2)1 to (b2)6 revised; two new rows, one
+class I and one class S.
+
+**2 — Section 7.8(d), element-level exemption no longer overstated. ACCEPTED.**
+*Location: Insertion 4, paragraph (d), first bullet.* The supplied wording is
+used verbatim, replacing the bullet that asserted a stylized element "is within
+YouTube's non-realistic exemption for that element". The assessment of realistic
+backgrounds, reconstructions, altered real footage and composite shots is
+preserved unchanged. A paragraph is added to the interpretive-status block
+stating that scene-level and element-level assessment is this project's internal
+method, that it is not an assertion about how YouTube assesses, and that where
+disclosure is required it applies to the production as a whole. Audit rows (d)4,
+(d)4b and (d)14 to (d)16; classification I, with its marking in the same bullet.
+
+**3 — Section 7.7(b), platform enforcement statement narrowed. ACCEPTED.**
+*Location: Insertion 3, paragraph (b).* The sentence and its explanatory
+paragraph are both replaced by the supplied wording, verbatim. The
+cross-references to Section 11.1 and Section 7.8(h) are removed, because those
+records concern particular music-upload errors and particular disclosure
+consequences and do not establish one universal enforcement mechanism. Class I is
+retained and the marking is now carried in the supplied second sentence rather
+than in a separate paragraph of mine. **One sentence added beyond the supplied
+wording, declared here:** "Nothing in this paragraph implies that local execution
+creates immunity from platform rules or rights controls." It is class R and is
+added because removing the grounding paragraph would otherwise leave the point
+implicit. Audit rows (b)6 to (b)8.
+
+**4 — Section 7.8(g), identifiable-voice interpretation qualified. ACCEPTED.**
+*Location: Insertion 4, paragraph (g), final paragraph.* The supplied wording is
+used verbatim. "is within the trigger at (b)" is withdrawn and replaced by "may
+fall within the trigger at (b), particularly where it makes that person appear to
+say or do something they did not do", with the context-assessment sentence.
+Class I is retained and is not converted into a universal platform requirement.
+Audit rows (g)8 to (g)10.
+
+**5 — Section 11.10, applicable law included. ACCEPTED.** *Location:
+Insertion 5, "Amendment of the policy".* The supplied wording is used verbatim:
+"YouTube, another applicable platform, or applicable law". The following
+paragraph is updated consequentially from "a platform requirement is not this
+project's to amend" to "a requirement imposed by a platform or by applicable law
+is not this project's to amend". Owner authority under Section 1.4 to amend this
+project's own internal policies is unchanged and is restated in the same
+paragraph.
+
+**6 — Section 7.7(d), territorial scope and terms version. ACCEPTED.**
+*Location: Insertion 3, paragraph (d), verification list, new final item.* The
+supplied wording is used verbatim as bullet 10: "the applicable terms version and
+territorial scope, including any regional terms governing the owner's account or
+intended use." It is a documentation requirement. No regional terms are assumed
+to apply; which apply is to be established per service and per account. Audit row
+"(d) bullets 1-10".
+
+**7 — G4 re-audit. DONE.** Every affected sentence in Sections 7.7 and 7.8 was
+re-audited. The four classes are preserved. Sentence references in both tables
+were renumbered to match the revised text, and the revised text and the tables
+were checked against one another before PASS was stated. No interpretation is
+classed P because it refers to a correct quotation. No sentence combines a
+platform quotation with a project interpretation.
+
+**Nothing else in revision 3 is changed.** The proposal is not restructured or
+expanded beyond the six corrections and the two declared additions at
+corrections 3 and 2.
+
+---
+
+## 4B. NEWLY DISCOVERED DEFECTS AND UNRESOLVED ISSUES
+
+**One defect is reported and not repaired.**
+
+**An asymmetry created in Section 7.8(d) by correction 2.** The correction
+withdrew a categorical claim from the exemption side of the paragraph: a
+stylized element no longer "is within YouTube's non-realistic exemption", but is
+treated as non-realistic for this project's internal assessment. The same
+paragraph's trigger side retains a clause of exactly the same categorical type:
+
+> "A realistic synthetic scene is within *'Generates a realistic scene that
+> didn't actually occur'*, **whatever else appears in the same production**."
+
+The words "whatever else appears in the same production" assert that context
+cannot affect the classification — the mirror image of the assertion just
+withdrawn from the bullet above it. Correction 2 expressly instructed that "the
+existing assessment of realistic backgrounds, reconstructions, altered real
+footage and composite shots" be preserved, so **the clause is preserved exactly
+as it stands and is not altered here.** The asymmetry is reported instead.
+
+Two things should be noted about it. First, the asymmetry is conservative in its
+direction: the withdrawn claim narrowed what may be treated as exempt, while the
+retained clause widens what triggers disclosure. It therefore does not create a
+risk of under-disclosure. Second, it is nonetheless the same drafting fault, and
+the G4 rule does not have a conservative exception. Whether to qualify the clause
+symmetrically is referred to the owner, with a recommendation that it be
+qualified, since a reader comparing the two bullets will see one standard applied
+twice in opposite ways.
+
+**No other defect was found in this pass.** The six corrections were applied as
+written; the two additions beyond the supplied wording are declared at
+corrections 3 and 2 of the change log rather than made silently.
+
+---
+
 ## 4. UNRESOLVED — UNVERIFIED
 
 **Platform**
@@ -914,6 +1055,9 @@ merged into v1.11.
     from the archive and not inferred.
 12a. Whether v1.11 Section 11.1's error lies in its count or in its list. Not
     determinable from the record. OWNER ACTION REQUIRED.
+12b. Whether the trigger-side clause "whatever else appears in the same
+    production" at Section 7.8(d) should be qualified symmetrically with the
+    exemption side. Reported at section 4B. OWNER DECISION REQUIRED.
 13. The iPhone and iPad documentation, not retrieved.
 14. The reconciliation of YouTube's duration figures across tools.
 
