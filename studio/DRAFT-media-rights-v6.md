@@ -1175,6 +1175,18 @@ expressly unresolved. Audit rows (a)9 to (a)11.
 **Unresolved items revised.** Item 18 narrowed to sound effects; new item 19 for
 narration; the carried-forward item renumbered to 20.
 
+**One defect of my own, found by a numbering check while preparing this revision
+and reported rather than quietly patched.** Unresolved item 17 — the applicable
+terms version and territorial scope required by the new Section 7.7(d) bullet 10
+— was stated in the revision 4 delivery but was **never written into the document
+itself**. The file's list ran 15, 16, then 18, with no item 17 and no record of
+the territorial-scope question. The item is now added at its correct number. The
+underlying cause was that part of the revision 4 delivery was composed for
+delivery and not mirrored into the file; the same cause produced two other
+omissions corrected earlier in this revision, namely the explicit status lines in
+section 5 and the "SEE SECTION 4B" note on audit row (d)5. **No numbering gap
+remains:** the list now runs 1 to 20 with 12a and 12b, and nothing is skipped.
+
 **Nothing else is changed.** Every other revision 5 correction is preserved and
 not reopened.
 
@@ -1414,6 +1426,14 @@ corrections 3 and 2 of the change log rather than made silently.
     named.
 16. Whether any separately sourced component is in use at all, and on what terms.
     Unanswerable for the same reason as 15.
+17. The applicable terms version and territorial scope for each service and
+    account, now required by Section 7.7(d) bullet 10. Not established for any
+    tool. The owner resides in Turkey, which makes the EEA, Switzerland and UK
+    question live for at least one provider: AUDIO RIGHTS FINDINGS v2.2 records
+    at its section 10 item 11 that an EEA, Switzerland and UK version of the
+    ElevenLabs Terms of Service exists and was not retrieved, and that the
+    version analysed was the non-EEA one. Which version governs this account is
+    UNVERIFIED.
 
 **Specification**
 
