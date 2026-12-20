@@ -24,8 +24,9 @@ Change log, v1.9.1 to v1.10:
     line 377, was updated. Contents and git history preserved by git mv.
  2. Section 8.2 — PROJECT_STATE.template.md created, containing exactly the ten
     fields Section 8.2 requires, verified field by field. The distinction
-    between the master template and a project's live state file is stated in
-    the template itself.
+    between the master template and a project's live state file is stated both
+    in the template and, after the verification pass found the omission, in
+    Section 8.2 itself.
  3. Section 8.1 — explicit folder-to-stage mapping table added. Existing folder
     names are preserved unchanged; they were not renumbered.
  4. Section 8.1 — archive destination defined for Stage 8 (rewrite drafts):
@@ -1134,6 +1135,12 @@ Section 8.2.
 8.2 Project State File
 
 Every active project must have a concise "PROJECT_STATE.md" file.
+
+It is created from the master template "PROJECT_STATE.template.md", which holds
+the ten required fields and nothing else. The template is never used as a live
+state file: each project receives its own copy inside its archive. Until a
+project exists there is correctly no PROJECT_STATE.md anywhere — only the
+template.
 
 It must contain:
 
